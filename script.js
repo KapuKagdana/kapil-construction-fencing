@@ -1,6 +1,35 @@
 (function () {
   "use strict";
 
+  function track(eventName, params) {
+    window.dataLayer = window.dataLayer || [];
+    var payload = { event: eventName };
+
+    if (params) {
+      Object.keys(params).forEach(function (key) {
+        payload[key] = params[key];
+      });
+    }
+
+    window.dataLayer.push(payload);
+  }
+
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest ? event.target.closest("a") : null;
+    if (!link) {
+      return;
+    }
+
+    var href = link.getAttribute("href") || "";
+    var linkText = (link.textContent || "").trim().slice(0, 80);
+
+    if (href.indexOf("tel:") === 0) {
+      track("call_click", { link_url: href, link_text: linkText });
+    } else if (href.indexOf("https://wa.me/") === 0) {
+      track("whatsapp_click", { link_url: href, link_text: linkText });
+    }
+  });
+
   var navToggle = document.querySelector(".nav-toggle");
   var nav = document.getElementById("primary-nav");
 
@@ -53,6 +82,8 @@
       if (details) {
         message.push("Details: " + details);
       }
+
+      track("quote_submit", { job_type: job, form_name: "quote_form" });
 
       var url = "https://wa.me/61404584062?text=" + encodeURIComponent(message.join("\n"));
       window.open(url, "_blank", "noopener");
