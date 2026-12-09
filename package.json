@@ -1,0 +1,11 @@
+{
+  "name": "kapil-construction-fencing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static website for Kapil Construction and Fencing",
+  "scripts": {
+    "build": "node tools/build.js",
+    "check": "node tools/check.js",
+    "serve": "node tools/serve.js"
+  }
+}

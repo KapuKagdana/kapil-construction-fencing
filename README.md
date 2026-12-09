@@ -2,23 +2,48 @@
 
 **Live site:** https://kapilconstruction.com.au/
 
-A static one-page website for Kapil Construction and Fencing
-(Southern River, Perth south-east).
+Static website for Kapil Construction and Fencing (Southern River, Perth
+south-east). It includes a homepage, six service pages and a fencing blog for
+local search.
 
-## Files
+## Pages
 
 ```
-index.html      Page content, metadata and GTM container
-styles.css      Layout and design
-script.js       Mobile menu, quote form, analytics events
-sitemap.xml     Search engine sitemap
-robots.txt      Crawler rules
-404.html        Custom not-found page
-CNAME           GitHub Pages custom domain
-assets/         Logo and project photos
+index.html                              Homepage
+services/index.html                     Services overview
+services/<service>/index.html           Six service pages
+blog/index.html                         Blog index
+blog/<article>/index.html               Four fencing guides
+sitemap.xml                             Search engine sitemap
+robots.txt                              Crawler rules
+404.html                                Custom not-found page
+CNAME                                   GitHub Pages custom domain
+styles.css                              Layout and design
+script.js                               Mobile menu, quote form and analytics
+assets/                                 Logo and project photos
 ```
 
-No build step or dependencies. Open `index.html` in a browser to preview.
+The service and blog pages are generated from `tools/build.js`. Edit the copy
+in `tools/build.js` (services, articles and article metadata) or
+`tools/articles.js` (article body content), then rebuild.
+
+## Preview and checks
+
+Requires Node.js.
+
+```powershell
+node tools/build.js
+node tools/serve.js
+```
+
+Open `http://localhost:4173/`. Before publishing, run:
+
+```powershell
+node tools/check.js
+```
+
+The checker verifies internal links, anchors, images, canonical URLs, unique
+page titles and descriptions, JSON-LD, the GTM snippet and sitemap entries.
 
 ## Analytics
 
@@ -34,32 +59,39 @@ The site pushes these events to the GTM data layer:
 | `whatsapp_click` | Any WhatsApp link click |
 | `quote_submit` | Quote form submitted |
 
-To collect them in GA4, create matching GA4 Event tags in GTM, then mark
-the events as key events in GA4.
+Each event needs its own GTM **GA4 Event** tag with a matching **Custom Event**
+trigger. The GA4 Event Name must be exactly `call_click`, `whatsapp_click` or
+`quote_submit` — not the tag name. Mark the events as key events in GA4 once
+they are confirmed in Realtime.
+
+The quote form does not use a server. It opens WhatsApp with the details
+filled in.
 
 ## Publishing with GitHub Pages
 
 The site is published from the `main` branch, root folder. The custom domain
 is set in repo **Settings → Pages** and in the `CNAME` file.
 
-After editing:
-
 ```powershell
-& "C:\Program Files\Git\cmd\git.exe" add .
-& "C:\Program Files\Git\cmd\git.exe" commit -m "Update website"
-& "C:\Program Files\Git\cmd\git.exe" push
+git add .
+git commit -m "Add service pages and fencing guides"
+git push
 ```
 
-GitHub Pages rebuilds automatically.
+GitHub Pages rebuilds automatically. After the build, check the new URLs:
 
-## Editing
+```
+https://kapilconstruction.com.au/services/
+https://kapilconstruction.com.au/blog/
+```
 
-- Phone number appears in `index.html` (search `0404 584 062`) and in `script.js` (search `61404584062`).
-- The quote form does not use a server. It opens WhatsApp with the details filled in.
-- Update `sitemap.xml` when new pages are added.
-- Analytics events are defined in `script.js` in the `track()` calls.
+Submit `https://kapilconstruction.com.au/sitemap.xml` in Google Search Console.
+Google re-reads the same sitemap URL automatically after it has been submitted.
 
-## Content
+## Business details
 
-Business details and service copy are based on the existing Kapil Fencing
-marketing material. No licensing, ABN or review claims are made on the page.
+- Service area: Southern River and Perth’s south-east. The home address is not
+  published.
+- Phone: 0404 584 062
+- Hours: Monday–Saturday, 6am–5pm; Sunday closed.
+- No licensing, ABN or review claims are made on the site.

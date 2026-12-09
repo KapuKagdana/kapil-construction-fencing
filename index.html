@@ -31,29 +31,43 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
-    "name": "Kapil Construction and Fencing",
-    "description": "Fencing and construction services across Southern River and Perth's south-east, including Colorbond, aluminium slat and pool fencing, gates and outdoor works.",
-    "url": "https://kapilconstruction.com.au/",
-    "image": "https://kapilconstruction.com.au/assets/double-gate.jpg",
-    "telephone": "+61404584062",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Southern River",
-      "addressRegion": "WA",
-      "postalCode": "6110",
-      "addressCountry": "AU"
-    },
-    "openingHoursSpecification": [
+    "@graph": [
       {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-        "opens": "06:00",
-        "closes": "17:00"
+        "@type": "HomeAndConstructionBusiness",
+        "@id": "https://kapilconstruction.com.au/#business",
+        "name": "Kapil Construction and Fencing",
+        "description": "Fencing and construction services across Southern River and Perth's south-east, including Colorbond, aluminium slat and pool fencing, gates and outdoor works.",
+        "url": "https://kapilconstruction.com.au/",
+        "image": "https://kapilconstruction.com.au/assets/double-gate.jpg",
+        "logo": "https://kapilconstruction.com.au/assets/logo.png",
+        "telephone": "+61404584062",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Southern River",
+          "addressRegion": "WA",
+          "postalCode": "6110",
+          "addressCountry": "AU"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "06:00",
+            "closes": "17:00"
+          }
+        ],
+        "areaServed": ["Southern River", "Gosnells", "Canning Vale", "Harrisdale", "Piara Waters", "Armadale", "Byford", "Perth south-east"],
+        "priceRange": "$$"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://kapilconstruction.com.au/#website",
+        "url": "https://kapilconstruction.com.au/",
+        "name": "Kapil Construction and Fencing",
+        "inLanguage": "en-AU",
+        "publisher": { "@id": "https://kapilconstruction.com.au/#business" }
       }
-    ],
-    "areaServed": ["Southern River", "Gosnells", "Canning Vale", "Harrisdale", "Piara Waters", "Armadale", "Byford", "Perth south-east"],
-    "priceRange": "$$"
+    ]
   }
   </script>
 </head>
@@ -82,8 +96,9 @@
       </button>
 
       <nav class="primary-nav" id="primary-nav" aria-label="Primary">
-        <a href="#services">Services</a>
+        <a href="/services/">Services</a>
         <a href="#work">Our work</a>
+        <a href="/blog/">Blog</a>
         <a href="#about">Why us</a>
         <a href="#contact">Contact</a>
         <a class="btn btn-small btn-accent" href="tel:+61404584062">0404 584 062</a>
@@ -129,50 +144,58 @@
             <span class="card-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M4 21V7l4-3v17M12 21V7l4-3v17M2 21h20M4 11h4M12 11h4"/></svg>
             </span>
-            <h3>Colorbond fencing</h3>
+            <h3><a href="/services/colorbond-fencing/">Colorbond fencing</a></h3>
             <p>Solid, private boundary and side fencing with a strong, colour-through finish that handles Perth weather.</p>
+            <a class="text-link" href="/services/colorbond-fencing/">Colorbond fencing details</a>
           </article>
 
           <article class="card">
             <span class="card-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M3 6h18M3 10h18M3 14h18M3 18h18M6 4v16M18 4v16"/></svg>
             </span>
-            <h3>Aluminium slat fencing</h3>
+            <h3><a href="/services/aluminium-slat-fencing/">Aluminium slat fencing</a></h3>
             <p>Modern horizontal slats for privacy with airflow — ideal for courtyards, front fences and side passages.</p>
+            <a class="text-link" href="/services/aluminium-slat-fencing/">Slat fencing details</a>
           </article>
 
           <article class="card">
             <span class="card-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M3 6h18M3 6v14M21 6v14M3 20h18M8 6v14M16 6v14M3 11h18"/></svg>
             </span>
-            <h3>Pool fencing</h3>
+            <h3><a href="/services/pool-fencing/">Pool fencing</a></h3>
             <p>Compliant barriers with self-closing, self-latching gates in glass, aluminium or powder-coated finishes.</p>
+            <a class="text-link" href="/services/pool-fencing/">Pool fencing details</a>
           </article>
 
           <article class="card">
             <span class="card-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M4 21V8h6v13M14 21V3h6v18M2 21h20M6 12h2M16 7h2M16 11h2M16 15h2"/></svg>
             </span>
-            <h3>Gates &amp; automation</h3>
+            <h3><a href="/services/gates-automation/">Gates &amp; automation</a></h3>
             <p>Driveway, side and slat gates built to match your fence, with automation-ready frames and hardware.</p>
+            <a class="text-link" href="/services/gates-automation/">Gate and automation details</a>
           </article>
 
           <article class="card">
             <span class="card-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M14.7 6.3a4.5 4.5 0 0 0-6.4 6.4L3 18v3h3l5.3-5.3a4.5 4.5 0 0 0 6.4-6.4l-2.2 2.2-2.1-2.1 2.3-2.1Z"/></svg>
             </span>
-            <h3>Boundary fencing &amp; repairs</h3>
+            <h3><a href="/services/boundary-fencing-repairs/">Boundary fencing &amp; repairs</a></h3>
             <p>New boundary runs, replacement panels, storm damage and leaning fences — tidy repairs that match what is there.</p>
+            <a class="text-link" href="/services/boundary-fencing-repairs/">Boundary and repair details</a>
           </article>
 
           <article class="card">
             <span class="card-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg>
             </span>
-            <h3>Construction &amp; outdoor works</h3>
+            <h3><a href="/services/construction-outdoor-works/">Construction &amp; outdoor works</a></h3>
             <p>Retaining walls, carports, patios and general building projects around the home — one team, one contact.</p>
+            <a class="text-link" href="/services/construction-outdoor-works/">Construction details</a>
           </article>
         </div>
+
+        <p class="section-more"><a class="text-link" href="/services/">See all fencing and construction services</a></p>
       </div>
     </section>
 
@@ -208,6 +231,42 @@
             <figcaption>Gate and fence detail</figcaption>
           </figure>
         </div>
+      </div>
+    </section>
+
+    <section class="guides section" id="guides">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="eyebrow">Fencing guides</p>
+            <h2>Straight answers before you build</h2>
+          </div>
+          <p>Practical guides on materials, pool safety and getting your property ready for a new fence.</p>
+        </div>
+
+        <div class="blog-grid">
+          <article class="post-card">
+            <a href="/blog/colorbond-vs-aluminium-fencing-perth/" class="post-image"><img src="assets/double-gate.jpg" alt="" loading="lazy"></a>
+            <div class="post-content">
+              <p class="post-meta">9 December 2026 · 5 min read</p>
+              <h2><a href="/blog/colorbond-vs-aluminium-fencing-perth/">Colorbond vs Aluminium Fencing in Perth: Which Should You Choose?</a></h2>
+              <p>Compare privacy, strength, maintenance and cost before you choose a boundary material.</p>
+              <a class="text-link" href="/blog/colorbond-vs-aluminium-fencing-perth/">Read guide</a>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <a href="/blog/pool-fencing-safety-checklist-wa/" class="post-image"><img src="assets/slat-gate.jpg" alt="" loading="lazy"></a>
+            <div class="post-content">
+              <p class="post-meta">9 December 2026 · 4 min read</p>
+              <h2><a href="/blog/pool-fencing-safety-checklist-wa/">Pool Fencing in Western Australia: A Homeowner's Safety Checklist</a></h2>
+              <p>Check the gate, gaps and climbable objects before your next pool inspection.</p>
+              <a class="text-link" href="/blog/pool-fencing-safety-checklist-wa/">Read guide</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="section-more"><a class="text-link" href="/blog/">Read all fencing guides</a></p>
       </div>
     </section>
 
@@ -375,7 +434,8 @@
         </div>
       </div>
       <nav aria-label="Footer">
-        <a href="#services">Services</a>
+        <a href="/services/">Services</a>
+        <a href="/blog/">Blog</a>
         <a href="#work">Our work</a>
         <a href="#about">Why us</a>
         <a href="#contact">Contact</a>
