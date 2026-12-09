@@ -427,6 +427,7 @@ ${GTM_HEAD}
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#171b1e">
   <link rel="canonical" href="${url}">
+  <link rel="preload" as="image" href="${imageUrl}" fetchpriority="high">
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:type" content="${type}">
