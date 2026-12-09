@@ -14,7 +14,8 @@
   <meta name="description" content="Colorbond, aluminium slat and pool fencing, gates and construction works across Southern River and Perth's south-east. Free measure and quote. Call 0404 584 062.">
   <meta name="theme-color" content="#171b1e">
   <link rel="canonical" href="https://kapilconstruction.com.au/">
-  <link rel="preload" as="image" href="assets/double-gate.jpg" fetchpriority="high">
+  <link rel="alternate" type="application/rss+xml" title="Kapil Construction &amp; Fencing guides" href="https://kapilconstruction.com.au/feed.xml">
+  <link rel="preload" as="image" href="assets/double-gate.webp" fetchpriority="high">
   <meta property="og:title" content="Kapil Construction &amp; Fencing">
   <meta property="og:description" content="Fencing and construction, done properly. Free measure and quote across Southern River and Perth's south-east.">
   <meta property="og:type" content="website">
@@ -37,11 +38,28 @@
         "@type": "HomeAndConstructionBusiness",
         "@id": "https://kapilconstruction.com.au/#business",
         "name": "Kapil Construction and Fencing",
+        "slogan": "Fencing and construction, done properly.",
         "description": "Fencing and construction services across Southern River and Perth's south-east, including Colorbond, aluminium slat and pool fencing, gates and outdoor works.",
         "url": "https://kapilconstruction.com.au/",
         "image": "https://kapilconstruction.com.au/assets/double-gate.jpg",
         "logo": "https://kapilconstruction.com.au/assets/logo.png",
         "telephone": "+61404584062",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+61404584062",
+          "contactType": "customer service",
+          "areaServed": "Perth south-east",
+          "availableLanguage": "English"
+        },
+        "knowsAbout": [
+          "Colorbond fencing",
+          "Aluminium slat fencing",
+          "Pool fencing and pool barriers",
+          "Driveway and side gates",
+          "Gate automation",
+          "Boundary fence repairs",
+          "Retaining walls and outdoor construction"
+        ],
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Southern River",
@@ -67,6 +85,52 @@
         "name": "Kapil Construction and Fencing",
         "inLanguage": "en-AU",
         "publisher": { "@id": "https://kapilconstruction.com.au/#business" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://kapilconstruction.com.au/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do you provide free quotes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We measure on site and give you a written quote with the scope and inclusions. There is no charge and no obligation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which areas do you cover?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We work across Southern River, Gosnells, Canning Vale, Harrisdale, Piara Waters, Armadale, Byford and nearby suburbs in Perth's south-east."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you remove the old fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Removal and disposal can be included in the quote. We confirm what is being removed, and what is staying, before work starts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does a fence take to install?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A straightforward residential run is often a one-day job. Length, access, removal, sloping ground and gates can add time. The written quote sets out the expected timeframe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you install pool fencing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We install glass, aluminium and powder-coated pool fencing with self-closing, self-latching gates. Pool barrier rules are set by council, so confirm the current requirements with your council or a registered certifier."
+            }
+          }
+        ]
       }
     ]
   }
@@ -98,9 +162,9 @@
 
       <nav class="primary-nav" id="primary-nav" aria-label="Primary">
         <a href="/services/">Services</a>
-        <a href="#work">Our work</a>
+        <a href="/areas/">Areas</a>
         <a href="/blog/">Blog</a>
-        <a href="#about">Why us</a>
+        <a href="/about/">About</a>
         <a href="#contact">Contact</a>
         <a class="btn btn-small btn-accent" href="tel:+61404584062">0404 584 062</a>
       </nav>
@@ -212,23 +276,23 @@
 
         <div class="gallery">
           <figure class="gallery-item gallery-wide">
-            <img src="assets/double-gate.jpg" alt="Double driveway gate installed on a residential property" loading="lazy">
+            <img src="assets/double-gate.webp" alt="Double driveway gate installed on a residential property" loading="lazy">
             <figcaption>Double driveway gate</figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="assets/slat-gate.jpg" alt="Aluminium slat gate matching a slat fence" loading="lazy">
+            <img src="assets/slat-gate.webp" alt="Aluminium slat gate matching a slat fence" loading="lazy">
             <figcaption>Aluminium slat gate</figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="assets/gate.jpg" alt="Custom residential gate and fencing" loading="lazy">
+            <img src="assets/gate.webp" alt="Custom residential gate and fencing" loading="lazy">
             <figcaption>Custom gate</figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="assets/project-3.jpg" alt="Recently installed fencing on a residential block" loading="lazy">
+            <img src="assets/project-3.webp" alt="Recently installed fencing on a residential block" loading="lazy">
             <figcaption>Boundary fencing</figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="assets/project-4.jpg" alt="Fencing and gate installation detail" loading="lazy">
+            <img src="assets/project-4.webp" alt="Fencing and gate installation detail" loading="lazy">
             <figcaption>Gate and fence detail</figcaption>
           </figure>
         </div>
@@ -242,22 +306,32 @@
             <p class="eyebrow">Fencing guides</p>
             <h2>Straight answers before you build</h2>
           </div>
-          <p>Practical guides on materials, pool safety and getting your property ready for a new fence.</p>
+          <p>Costs, height rules, pool safety and material comparisons — written for Perth homeowners, not sales brochures.</p>
         </div>
 
         <div class="blog-grid">
           <article class="post-card">
-            <a href="/blog/colorbond-vs-aluminium-fencing-perth/" class="post-image"><img src="assets/double-gate.jpg" alt="" loading="lazy"></a>
+            <a href="/blog/colorbond-fencing-cost-perth/" class="post-image"><img src="assets/project-3.webp" alt="Colorbond fencing cost guide for Perth" loading="lazy"></a>
             <div class="post-content">
-              <p class="post-meta">9 December 2026 · 5 min read</p>
-              <h2><a href="/blog/colorbond-vs-aluminium-fencing-perth/">Colorbond vs Aluminium Fencing in Perth: Which Should You Choose?</a></h2>
-              <p>Compare privacy, strength, maintenance and cost before you choose a boundary material.</p>
-              <a class="text-link" href="/blog/colorbond-vs-aluminium-fencing-perth/">Read guide</a>
+              <p class="post-meta">9 December 2026 · 7 min read</p>
+              <h2><a href="/blog/colorbond-fencing-cost-perth/">Colorbond Fencing Cost in Perth: What Affects the Price</a></h2>
+              <p>Why per-metre rates vary, what a proper quote includes and how to compare two fencing quotes.</p>
+              <a class="text-link" href="/blog/colorbond-fencing-cost-perth/">Read guide</a>
             </div>
           </article>
 
           <article class="post-card">
-            <a href="/blog/pool-fencing-safety-checklist-wa/" class="post-image"><img src="assets/slat-gate.jpg" alt="" loading="lazy"></a>
+            <a href="/blog/fence-height-rules-wa/" class="post-image"><img src="assets/project-4.webp" alt="Fence height rules in Western Australia" loading="lazy"></a>
+            <div class="post-content">
+              <p class="post-meta">9 December 2026 · 5 min read</p>
+              <h2><a href="/blog/fence-height-rules-wa/">Fence Height Rules in WA: A Homeowner's Guide</a></h2>
+              <p>Boundary fences, front fences, corner blocks, retaining walls and pool barriers — what to check.</p>
+              <a class="text-link" href="/blog/fence-height-rules-wa/">Read guide</a>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <a href="/blog/pool-fencing-safety-checklist-wa/" class="post-image"><img src="assets/slat-gate.webp" alt="Pool fencing safety checklist for WA homes" loading="lazy"></a>
             <div class="post-content">
               <p class="post-meta">9 December 2026 · 4 min read</p>
               <h2><a href="/blog/pool-fencing-safety-checklist-wa/">Pool Fencing in Western Australia: A Homeowner's Safety Checklist</a></h2>
@@ -267,7 +341,32 @@
           </article>
         </div>
 
-        <p class="section-more"><a class="text-link" href="/blog/">Read all fencing guides</a></p>
+        <div class="section-more section-more-split">
+          <a class="btn btn-dark" href="/tools/fence-calculator/">Try the fence cost calculator</a>
+          <a class="text-link" href="/blog/">Read all fencing guides</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="areas section" id="areas">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="eyebrow">Service areas</p>
+            <h2>Local to your suburb</h2>
+          </div>
+          <p>We work across Southern River and Perth's south-east. Find your suburb for local fencing notes and a quote.</p>
+        </div>
+        <ul class="area-chips area-chips-large">
+          <li><a href="/areas/southern-river/">Southern River</a></li>
+          <li><a href="/areas/gosnells/">Gosnells</a></li>
+          <li><a href="/areas/canning-vale/">Canning Vale</a></li>
+          <li><a href="/areas/harrisdale/">Harrisdale</a></li>
+          <li><a href="/areas/piara-waters/">Piara Waters</a></li>
+          <li><a href="/areas/armadale/">Armadale</a></li>
+          <li><a href="/areas/byford/">Byford</a></li>
+          <li><a href="/areas/">All areas</a></li>
+        </ul>
       </div>
     </section>
 
@@ -299,7 +398,7 @@
         </div>
 
         <div class="about-media">
-          <img src="assets/project-2.jpg" alt="Standing gate installation by Kapil Construction and Fencing" loading="lazy">
+          <img src="assets/project-2.webp" alt="Standing gate installation by Kapil Construction and Fencing" loading="lazy">
           <div class="about-badge">
             <strong>Free</strong>
             <span>measure &amp; quote</span>
@@ -331,6 +430,37 @@
             <p>We install to the agreed spec, leave the site tidy and walk you through the finished job.</p>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <section class="faq-section section" id="faq">
+      <div class="container faq-container">
+        <div class="section-head">
+          <p class="eyebrow">Common questions</p>
+          <h2>Before you book a quote</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Do you provide free quotes?</summary>
+            <p>Yes. We measure on site and give you a written quote with the scope and inclusions. There is no charge and no obligation.</p>
+          </details>
+          <details>
+            <summary>Which areas do you cover?</summary>
+            <p>We work across Southern River, Gosnells, Canning Vale, Harrisdale, Piara Waters, Armadale, Byford and nearby suburbs in Perth's south-east. See the <a href="/areas/">service areas</a> page or send us your suburb.</p>
+          </details>
+          <details>
+            <summary>Do you remove the old fence?</summary>
+            <p>Yes. Removal and disposal can be included in the quote. We confirm what is being removed, and what is staying, before work starts.</p>
+          </details>
+          <details>
+            <summary>How long does a fence take to install?</summary>
+            <p>A straightforward residential run is often a one-day job. Length, access, removal, sloping ground and gates can add time. The written quote sets out the expected timeframe.</p>
+          </details>
+          <details>
+            <summary>Do you install pool fencing?</summary>
+            <p>Yes. We install glass, aluminium and powder-coated pool fencing with self-closing, self-latching gates. Pool barrier rules are set by council, so confirm the current requirements with your council or a registered certifier.</p>
+          </details>
+        </div>
       </div>
     </section>
 
@@ -436,10 +566,12 @@
       </div>
       <nav aria-label="Footer">
         <a href="/services/">Services</a>
+        <a href="/areas/">Areas</a>
         <a href="/blog/">Blog</a>
-        <a href="#work">Our work</a>
-        <a href="#about">Why us</a>
+        <a href="/tools/fence-calculator/">Fence calculator</a>
+        <a href="/about/">About</a>
         <a href="#contact">Contact</a>
+        <a href="/privacy/">Privacy</a>
       </nav>
       <p class="footer-copy">&copy; <span id="year">2026</span> Kapil Construction and Fencing. All rights reserved.</p>
     </div>

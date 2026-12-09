@@ -3,6 +3,8 @@
 const fs = require('fs');
 const path = require('path');
 const { BLOGS } = require('./articles');
+const GUIDES = require('./guides');
+const AREAS = require('./areas');
 
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://kapilconstruction.com.au';
@@ -28,10 +30,28 @@ const BUSINESS = {
   '@type': 'HomeAndConstructionBusiness',
   '@id': SITE + '/#business',
   name: 'Kapil Construction and Fencing',
+  slogan: 'Fencing and construction, done properly.',
   description: 'Fencing and construction services across Southern River and Perth\'s south-east, including Colorbond, aluminium slat and pool fencing, gates and outdoor works.',
   url: SITE + '/',
   image: SITE + '/assets/double-gate.jpg',
+  logo: SITE + '/assets/logo.png',
   telephone: TEL,
+  contactPoint: {
+    '@type': 'ContactPoint',
+    telephone: TEL,
+    contactType: 'customer service',
+    areaServed: 'Perth south-east',
+    availableLanguage: 'English'
+  },
+  knowsAbout: [
+    'Colorbond fencing',
+    'Aluminium slat fencing',
+    'Pool fencing and pool barriers',
+    'Driveway and side gates',
+    'Gate automation',
+    'Boundary fence repairs',
+    'Retaining walls and outdoor construction'
+  ],
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'Southern River',
@@ -345,7 +365,8 @@ const ARTICLES = [
     description: 'Compare Colorbond and aluminium fencing for Perth homes: privacy, strength, maintenance, cost and which material suits your block.',
     image: 'assets/double-gate.jpg',
     labels: ['Fencing', 'Perth', 'Colorbond', 'Aluminium'],
-    service: 'colorbond-fencing'
+    service: 'colorbond-fencing',
+    date: '2026-12-09'
   },
   {
     slug: 'pool-fencing-safety-checklist-wa',
@@ -355,7 +376,8 @@ const ARTICLES = [
     description: 'A practical pool fence safety checklist for WA homeowners, covering gates, gaps, climbable objects and monthly checks.',
     image: 'assets/slat-gate.jpg',
     labels: ['Pool Fencing', 'Safety', 'Perth', 'Fencing'],
-    service: 'pool-fencing'
+    service: 'pool-fencing',
+    date: '2026-12-09'
   },
   {
     slug: 'horizontal-slat-fencing-perth',
@@ -365,7 +387,8 @@ const ARTICLES = [
     description: 'Why horizontal slat fencing is popular in Perth, how spacing affects privacy, and aluminium vs timber.',
     image: 'assets/slat-gate.jpg',
     labels: ['Slat Fencing', 'Privacy', 'Perth', 'Fencing'],
-    service: 'aluminium-slat-fencing'
+    service: 'aluminium-slat-fencing',
+    date: '2026-12-09'
   },
   {
     slug: 'preparing-property-for-new-fence',
@@ -375,9 +398,28 @@ const ARTICLES = [
     description: 'A simple checklist to prepare your property for a new fence: boundaries, access, services, pets and old fence removal.',
     image: 'assets/project-2.jpg',
     labels: ['Fencing', 'Home Improvement', 'Perth'],
-    service: 'boundary-fencing-repairs'
+    service: 'boundary-fencing-repairs',
+    date: '2026-12-09'
   }
 ];
+
+// Merge the long-form guides into the article list.
+GUIDES.forEach((guide) => {
+  ARTICLES.push({
+    slug: guide.slug,
+    blog: { content: guide.content },
+    title: guide.title,
+    seoTitle: guide.seoTitle,
+    description: guide.description,
+    image: guide.image,
+    labels: guide.labels,
+    service: guide.service,
+    date: guide.date || TODAY,
+    faqs: guide.faqs || []
+  });
+});
+
+ARTICLES.sort((a, b) => (b.date || TODAY).localeCompare(a.date || TODAY));
 
 function esc(value) {
   return String(value)
@@ -407,12 +449,18 @@ function articleHtml(article) {
   );
 }
 
-function head({ title, description, urlPath, image, schema, type = 'website', published }) {
+function webp(imagePath) {
+  return imagePath ? imagePath.replace(/\.(jpe?g|png)$/i, '.webp') : imagePath;
+}
+
+function head({ title, description, urlPath, image, schema, type = 'website', published, modified }) {
   const url = SITE + urlPath;
   const imageUrl = SITE + '/' + (image || 'assets/double-gate.jpg');
+  const heroUrl = SITE + '/' + webp(image || 'assets/double-gate.jpg');
+  const modifiedDate = modified || published || TODAY;
   const articleMeta = type === 'article' && published
     ? `  <meta property="article:published_time" content="${published}T09:00:00+08:00">
-  <meta property="article:modified_time" content="${published}T09:00:00+08:00">
+  <meta property="article:modified_time" content="${modifiedDate}T09:00:00+08:00">
 `
     : '';
   return `<!DOCTYPE html>
@@ -427,7 +475,8 @@ ${GTM_HEAD}
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#171b1e">
   <link rel="canonical" href="${url}">
-  <link rel="preload" as="image" href="${imageUrl}" fetchpriority="high">
+  <link rel="alternate" type="application/rss+xml" title="Kapil Construction &amp; Fencing guides" href="${SITE}/feed.xml">
+  <link rel="preload" as="image" href="${heroUrl}" fetchpriority="high">
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:type" content="${type}">
@@ -471,9 +520,9 @@ function header() {
 
       <nav class="primary-nav" id="primary-nav" aria-label="Primary">
         <a href="/services/">Services</a>
-        <a href="/#work">Our work</a>
+        <a href="/areas/">Areas</a>
         <a href="/blog/">Blog</a>
-        <a href="/#about">Why us</a>
+        <a href="/about/">About</a>
         <a href="/#contact">Contact</a>
         <a class="btn btn-small btn-accent" href="tel:${TEL}">${PHONE}</a>
       </nav>
@@ -493,10 +542,12 @@ function footer() {
       </div>
       <nav aria-label="Footer">
         <a href="/services/">Services</a>
+        <a href="/areas/">Areas</a>
         <a href="/blog/">Blog</a>
-        <a href="/#work">Our work</a>
-        <a href="/#about">Why us</a>
+        <a href="/tools/fence-calculator/">Fence calculator</a>
+        <a href="/about/">About</a>
         <a href="/#contact">Contact</a>
+        <a href="/privacy/">Privacy</a>
       </nav>
       <p class="footer-copy">&copy; 2026 Kapil Construction and Fencing. All rights reserved.</p>
     </div>
@@ -525,7 +576,7 @@ function breadcrumbs(items) {
 }
 
 function pageHero({ eyebrow, h1, lead, image, crumbs }) {
-  return `<section class="page-hero" style="--page-hero-image:url('/${image}')">
+  return `<section class="page-hero" style="--page-hero-image:url('/${webp(image)}')">
       <div class="container">
         ${breadcrumbs(crumbs)}
         <p class="eyebrow">${esc(eyebrow)}</p>
@@ -550,11 +601,14 @@ function faqList(faqs) {
       </div>`;
 }
 
-function sidebar({ currentService, currentArticle }) {
+function sidebar({ currentService, currentArticle, currentArea }) {
   const related = ARTICLES
     .filter((article) => article.slug !== (currentArticle && currentArticle.slug))
     .sort((a, b) => Number(b.service === currentService) - Number(a.service === currentService))
     .slice(0, 3);
+  const nearby = currentArea
+    ? (currentArea.nearby || []).map((slug) => AREAS.find((area) => area.slug === slug)).filter(Boolean)
+    : [];
   return `<aside class="sidebar">
         <div class="sidebar-card sidebar-quote">
           <p class="eyebrow">Free measure &amp; quote</p>
@@ -570,6 +624,19 @@ function sidebar({ currentService, currentArticle }) {
             ${SERVICES.map((service) => `<li${currentService === service.slug ? ' class="is-current"' : ''}><a href="/services/${service.slug}/">${esc(service.name)}</a></li>`).join('\n            ')}
           </ul>
         </div>
+        <div class="sidebar-card">
+          <h3>Plan your project</h3>
+          <ul class="sidebar-list">
+            <li><a href="/tools/fence-calculator/">Fence cost calculator</a></li>
+            <li><a href="/areas/">Service areas</a></li>
+          </ul>
+        </div>
+        ${nearby.length ? `<div class="sidebar-card">
+          <h3>Nearby areas</h3>
+          <ul class="sidebar-list">
+            ${nearby.map((area) => `<li><a href="/areas/${area.slug}/">Fencing in ${esc(area.name)}</a></li>`).join('\n            ')}
+          </ul>
+        </div>` : ''}
         <div class="sidebar-card">
           <h3>Fencing guides</h3>
           <ul class="sidebar-list">
@@ -591,6 +658,21 @@ function ctaBand() {
           <a class="btn btn-accent" href="/#contact">Request a quote</a>
           <a class="btn btn-ghost" href="tel:${TEL}">Call ${PHONE}</a>
         </div>
+      </div>
+    </section>`;
+}
+
+function areaChips(excludeSlug) {
+  return `<section class="area-strip">
+      <div class="container area-strip-inner">
+        <div>
+          <p class="eyebrow">Local service area</p>
+          <h2>Fencing across Perth&rsquo;s south-east</h2>
+        </div>
+        <ul class="area-chips">
+          ${AREAS.filter((area) => area.slug !== excludeSlug).map((area) => `<li><a href="/areas/${area.slug}/">${esc(area.name)}</a></li>`).join('\n          ')}
+          <li><a href="/areas/">All areas</a></li>
+        </ul>
       </div>
     </section>`;
 }
@@ -669,6 +751,7 @@ function servicePage(service) {
         ${sidebar({ currentService: service.slug })}
       </div>
     </section>
+    ${areaChips()}
     ${ctaBand()}
   </main>
 ` + footer();
@@ -676,6 +759,7 @@ function servicePage(service) {
 }
 
 function articlePage(article) {
+  const published = article.date || TODAY;
   const crumbs = [
     { name: 'Home', path: '/' },
     { name: 'Blog', path: '/blog/' },
@@ -686,7 +770,7 @@ function articlePage(article) {
       '@type': 'BlogPosting',
       headline: article.title,
       description: article.description,
-      datePublished: TODAY + 'T09:00:00+08:00',
+      datePublished: published + 'T09:00:00+08:00',
       dateModified: TODAY + 'T09:00:00+08:00',
       author: { '@type': 'Organization', name: 'Kapil Construction and Fencing', url: SITE + '/' },
       publisher: {
@@ -697,10 +781,12 @@ function articlePage(article) {
       mainEntityOfPage: SITE + `/blog/${article.slug}/`,
       image: SITE + '/' + article.image,
       articleSection: article.labels[0],
-      keywords: article.labels.join(', ')
+      keywords: article.labels.join(', '),
+      inLanguage: 'en-AU'
     },
-    breadcrumbSchema(crumbs)
-  ];
+    breadcrumbSchema(crumbs),
+    faqSchema(article.faqs)
+  ].filter(Boolean);
   const html = head({
     title: article.seoTitle + ' | Kapil Fencing',
     description: article.description,
@@ -708,7 +794,8 @@ function articlePage(article) {
     image: article.image,
     schema: schema(pageSchema),
     type: 'article',
-    published: TODAY
+    published,
+    modified: TODAY
   }) + pageHero({
     eyebrow: 'Fencing guide',
     h1: article.title,
@@ -719,8 +806,9 @@ function articlePage(article) {
     <section class="page-section">
       <div class="container content-layout">
         <article class="prose article-body">
-          <p class="article-meta">Published ${formatDate(TODAY)} · ${readingTime(article.blog.content)} min read · By Kapil Construction and Fencing</p>
+          <p class="article-meta">Published ${formatDate(published)} · ${readingTime(article.blog.content)} min read · By Kapil Construction and Fencing</p>
           ${articleHtml(article)}
+          ${faqList(article.faqs)}
           <div class="article-cta">
             <h2>Need a fence or gate quoted?</h2>
             <p>We measure on site and give you a clear written quote across Southern River and Perth's south-east.</p>
@@ -730,6 +818,7 @@ function articlePage(article) {
         ${sidebar({ currentArticle: article })}
       </div>
     </section>
+    ${areaChips()}
     ${ctaBand()}
   </main>
 ` + footer();
@@ -775,6 +864,11 @@ function servicesIndex() {
             <a class="text-link" href="/services/${service.slug}/">View service</a>
           </article>`).join('\n          ')}
         </div>
+        <p class="section-more">
+          <a class="text-link" href="/areas/">See all service areas</a>
+          &nbsp;·&nbsp;
+          <a class="text-link" href="/tools/fence-calculator/">Estimate a fence cost</a>
+        </p>
       </div>
     </section>
     ${ctaBand()}
@@ -813,9 +907,9 @@ function blogIndex() {
       <div class="container">
         <div class="blog-grid">
           ${ARTICLES.map((article) => `<article class="post-card">
-            <a href="/blog/${article.slug}/" class="post-image"><img src="/${article.image}" alt="" loading="lazy"></a>
+            <a href="/blog/${article.slug}/" class="post-image"><img src="/${webp(article.image)}" alt="${esc(article.title)}" loading="lazy"></a>
             <div class="post-content">
-              <p class="post-meta">${formatDate(TODAY)} · ${readingTime(article.blog.content)} min read</p>
+              <p class="post-meta">${formatDate(article.date || TODAY)} · ${readingTime(article.blog.content)} min read</p>
               <h2><a href="/blog/${article.slug}/">${esc(article.title)}</a></h2>
               <p>${esc(article.description)}</p>
               <a class="text-link" href="/blog/${article.slug}/">Read guide</a>
@@ -829,13 +923,470 @@ function blogIndex() {
 ` + footer();
 }
 
+function areasIndex() {
+  const crumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'Areas', path: '/areas/' }
+  ];
+  const pageSchema = [
+    {
+      '@type': 'CollectionPage',
+      name: 'Fencing service areas',
+      description: 'Fencing, gates and outdoor works across Southern River and Perth\'s south-east.',
+      url: SITE + '/areas/'
+    },
+    breadcrumbSchema(crumbs)
+  ];
+  return head({
+    title: 'Fencing Service Areas | Southern River & Perth South-East',
+    description: 'Fencing service areas across Southern River, Gosnells, Canning Vale, Harrisdale, Piara Waters, Armadale and Byford. Local quotes and installs.',
+    urlPath: '/areas/',
+    image: 'assets/project-4.jpg',
+    schema: schema(pageSchema)
+  }) + pageHero({
+    eyebrow: 'Where we work',
+    h1: 'Fencing service areas',
+    lead: 'We install fencing, gates and outdoor works across Southern River and Perth\'s south-east. Find your suburb below.',
+    image: 'assets/project-4.jpg',
+    crumbs
+  }) + `
+    <section class="page-section">
+      <div class="container">
+        <div class="service-links">
+          ${AREAS.map((area) => `<article class="service-link-card">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            </span>
+            <h2><a href="/areas/${area.slug}/">${esc(area.name)}</a></h2>
+            <p>${esc(area.lead)}</p>
+            <p class="area-meta">${esc(area.lga)} · ${esc(area.postcode)}</p>
+            <a class="text-link" href="/areas/${area.slug}/">Fencing in ${esc(area.name)}</a>
+          </article>`).join('\n          ')}
+        </div>
+        <p class="section-more">Not sure if we cover your suburb? <a class="text-link" href="/#contact">Send us your suburb</a> and we will confirm.</p>
+      </div>
+    </section>
+    ${ctaBand()}
+  </main>
+` + footer();
+}
+
+function areaPage(area) {
+  const crumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'Areas', path: '/areas/' },
+    { name: area.name, path: `/areas/${area.slug}/` }
+  ];
+  const pageSchema = [
+    {
+      '@type': 'Service',
+      name: `Fencing and gates in ${area.name}`,
+      serviceType: 'Fencing, gates and outdoor works',
+      description: area.description,
+      url: SITE + `/areas/${area.slug}/`,
+      image: SITE + '/' + area.image,
+      provider: { '@id': SITE + '/#business' },
+      areaServed: [
+        { '@type': 'Place', name: `${area.name}, WA ${area.postcode}` },
+        'Perth south-east'
+      ],
+      inLanguage: 'en-AU'
+    },
+    breadcrumbSchema(crumbs),
+    faqSchema(area.faqs)
+  ].filter(Boolean);
+  return head({
+    title: area.title,
+    description: area.description,
+    urlPath: `/areas/${area.slug}/`,
+    image: area.image,
+    schema: schema(pageSchema)
+  }) + pageHero({
+    eyebrow: `Service area · ${area.lga}`,
+    h1: `Fencing in ${area.name}`,
+    lead: area.lead,
+    image: area.image,
+    crumbs
+  }) + `
+    <section class="page-section">
+      <div class="container content-layout">
+        <article class="prose">
+          ${area.body}
+          ${faqList(area.faqs)}
+        </article>
+        ${sidebar({ currentArea: area })}
+      </div>
+    </section>
+    ${ctaBand()}
+  </main>
+` + footer();
+}
+
+function calculatorPage() {
+  const crumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'Fence calculator', path: '/tools/fence-calculator/' }
+  ];
+  const faqs = [
+    ['How accurate is the fence cost calculator?', 'It gives a broad ballpark for planning only. The final price depends on the site measure, access, removal, ground conditions, gates and the exact specification.'],
+    ['What is not included in the estimate?', 'Retaining walls, permits, engineering, electrical work for automation, asbestos removal and any repairs to services are not included. These are quoted separately when needed.'],
+    ['Why is aluminium slat fencing more than Colorbond?', 'Slat fencing uses more individual components and takes longer to set out and assemble. It is usually chosen for the look and airflow rather than the lowest cost per metre.'],
+    ['Do you charge for a site measure?', 'No. We measure on site and give you a written quote with the scope and inclusions, with no obligation.']
+  ];
+  const pageSchema = [
+    {
+      '@type': 'WebPage',
+      name: 'Fence cost calculator Perth',
+      description: 'A ballpark fencing cost calculator for Colorbond, aluminium slat and pool fencing in Perth.',
+      url: SITE + '/tools/fence-calculator/',
+      inLanguage: 'en-AU',
+      isPartOf: { '@id': SITE + '/#website' }
+    },
+    breadcrumbSchema(crumbs),
+    faqSchema(faqs)
+  ];
+  return head({
+    title: 'Fence Cost Calculator Perth | Ballpark Fencing Prices',
+    description: 'Estimate a ballpark cost for Colorbond, aluminium slat or pool fencing in Perth. Enter the length, gates and removal for an indicative range.',
+    urlPath: '/tools/fence-calculator/',
+    image: 'assets/project-3.jpg',
+    schema: schema(pageSchema)
+  }) + pageHero({
+    eyebrow: 'Planning tool',
+    h1: 'Fence cost calculator',
+    lead: 'Get a ballpark range for your fence before the site measure. Adjust the length, material and extras to see how the numbers move.',
+    image: 'assets/project-3.jpg',
+    crumbs
+  }) + `
+    <section class="page-section">
+      <div class="container content-layout">
+        <article class="prose">
+          <p class="note"><strong>This is a planning guide, not a quote.</strong> Fencing prices depend on the site measure, access, removal, ground conditions, gates and the exact specification. We confirm the real number on site.</p>
+
+          <form class="calculator" id="fence-calculator">
+            <div class="calculator-grid">
+              <div class="field">
+                <label for="calc-material">Fence type</label>
+                <select id="calc-material" name="material">
+                  <option value="colorbond">Colorbond boundary fence</option>
+                  <option value="aluminium">Aluminium slat fence</option>
+                  <option value="pool-glass">Glass pool fence</option>
+                  <option value="pool-aluminium">Aluminium pool fence</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="calc-length">Fence length (metres)</label>
+                <input type="number" id="calc-length" name="length" min="1" max="500" step="1" value="20" required>
+              </div>
+              <div class="field">
+                <label for="calc-gates">Number of gates</label>
+                <input type="number" id="calc-gates" name="gates" min="0" max="10" step="1" value="0">
+              </div>
+              <div class="field field-check">
+                <label><input type="checkbox" id="calc-removal" name="removal"> Remove and dispose of the old fence</label>
+              </div>
+              <div class="field field-check">
+                <label><input type="checkbox" id="calc-access" name="access"> Difficult access, slope or extra site work</label>
+              </div>
+            </div>
+            <button class="btn btn-accent" type="submit">Estimate ballpark cost</button>
+            <p class="form-note">Indicative Perth south-east pricing, reviewed December 2026. Includes GST. Excludes retaining, permits, engineering and electrical work.</p>
+          </form>
+
+          <div class="calculator-result" id="calculator-result" role="status" aria-live="polite">
+            <p class="eyebrow">Indicative range</p>
+            <p class="calculator-total" id="calculator-total">$0 – $0</p>
+            <ul class="calculator-breakdown" id="calculator-breakdown"></ul>
+            <p class="form-note">Every site is different. Book a free measure for a fixed written quote.</p>
+            <a class="btn btn-accent" href="/#contact">Get a fixed quote</a>
+          </div>
+
+          <h2>What the calculator includes</h2>
+          <ul>
+            <li>Supply and install of the selected fence type at a standard residential height.</li>
+            <li>Concrete footings, posts, rails and panels or slats.</li>
+            <li>Standard pedestrian or driveway gate allowance, if selected.</li>
+            <li>Removal and disposal allowance, if selected.</li>
+            <li>A planning allowance for difficult access or slope, if selected.</li>
+          </ul>
+
+          <h2>What it does not include</h2>
+          <p>Retaining walls, engineering, permits, asbestos removal, electrical work for automation, repairs to underground services, landscaping and painting are not included. These are priced separately when they apply.</p>
+
+          <h2>How to use the range</h2>
+          <p>Use the range to compare materials and decide whether a project is worth pursuing, not to choose an installer on price alone. A cheap quote that leaves out removal, footings or gates is not comparable with a complete quote. Read <a href="/blog/colorbond-fencing-cost-perth/">what affects the cost of a Colorbond fence</a> for a fuller explanation.</p>
+          ${faqList(faqs)}
+        </article>
+        ${sidebar({})}
+      </div>
+    </section>
+    ${areaChips()}
+    ${ctaBand()}
+    <script>
+      (function () {
+        var rates = {
+          colorbond: [95, 140],
+          aluminium: [150, 240],
+          'pool-glass': [300, 480],
+          'pool-aluminium': [160, 260]
+        };
+        var form = document.getElementById('fence-calculator');
+        var result = document.getElementById('calculator-result');
+        var total = document.getElementById('calculator-total');
+        var breakdown = document.getElementById('calculator-breakdown');
+        if (!form || !result || !total || !breakdown) return;
+        var money = new Intl.NumberFormat('en-AU', { style: 'currency', currency: 'AUD', maximumFractionDigits: 0 });
+        function round(value) { return Math.round(value / 50) * 50; }
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          var material = document.getElementById('calc-material').value;
+          var length = Math.max(1, Number(document.getElementById('calc-length').value) || 0);
+          var gates = Math.max(0, Math.min(10, Number(document.getElementById('calc-gates').value) || 0));
+          var removal = document.getElementById('calc-removal').checked;
+          var access = document.getElementById('calc-access').checked;
+          var rate = rates[material];
+          var low = length * rate[0];
+          var high = length * rate[1];
+          var lines = [length + ' m of fencing at ' + money.format(rate[0]) + '–' + money.format(rate[1]) + ' per metre'];
+          if (gates) {
+            low += gates * 650;
+            high += gates * 1500;
+            lines.push(gates + ' gate' + (gates === 1 ? '' : 's') + ' at ' + money.format(650) + '–' + money.format(1500) + ' each');
+          }
+          if (removal) {
+            low += length * 20;
+            high += length * 40;
+            lines.push('Old fence removal at ' + money.format(20) + '–' + money.format(40) + ' per metre');
+          }
+          if (access) {
+            low *= 1.1;
+            high *= 1.1;
+            lines.push('10% planning allowance for access, slope or extra site work');
+          }
+          total.textContent = money.format(round(low)) + ' – ' + money.format(round(high));
+          breakdown.innerHTML = lines.map(function (line) { return '<li>' + line + '</li>'; }).join('');
+          result.classList.add('is-visible');
+        });
+      })();
+    </script>
+  </main>
+` + footer();
+}
+
+function aboutPage() {
+  const crumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'About', path: '/about/' }
+  ];
+  const pageSchema = [
+    {
+      '@type': 'AboutPage',
+      name: 'About Kapil Construction and Fencing',
+      description: 'A local fencing and construction business working across Southern River and Perth\'s south-east.',
+      url: SITE + '/about/',
+      inLanguage: 'en-AU',
+      about: { '@id': SITE + '/#business' }
+    },
+    breadcrumbSchema(crumbs)
+  ];
+  return head({
+    title: 'About Kapil Construction & Fencing | Southern River',
+    description: 'Meet the local team behind Kapil Construction and Fencing. Colorbond, slat and pool fencing, gates and outdoor works across Perth\'s south-east.',
+    urlPath: '/about/',
+    image: 'assets/gate.jpg',
+    schema: schema(pageSchema)
+  }) + pageHero({
+    eyebrow: 'Local & independent',
+    h1: 'About Kapil Construction & Fencing',
+    lead: 'A local, independent fencing and construction business working across Southern River and Perth\'s south-east.',
+    image: 'assets/gate.jpg',
+    crumbs
+  }) + `
+    <section class="page-section">
+      <div class="container content-layout">
+        <article class="prose">
+          <p>Kapil Construction and Fencing is a local business based in Southern River. We install fencing, gates and outdoor construction for homeowners, new builds and property owners across Perth's south-east.</p>
+
+          <h2>One team from measure to handover</h2>
+          <p>We keep the process simple. You call or message, we arrange a time to look at the site, and we give you a written quote that sets out the scope. The same team handles the installation and the clean-up, so you are not passed between a salesperson and a subcontractor.</p>
+          <p>If something on site does not match the quote, we raise it before the work starts. If a fence can be repaired instead of replaced, we will say so.</p>
+
+          <h2>What we do</h2>
+          <ul>
+            <li><a href="/services/colorbond-fencing/">Colorbond boundary, side and front fencing</a></li>
+            <li><a href="/services/aluminium-slat-fencing/">Aluminium slat fencing and screens</a></li>
+            <li><a href="/services/pool-fencing/">Pool fencing and self-closing gates</a></li>
+            <li><a href="/services/gates-automation/">Driveway, side and slat gates</a></li>
+            <li><a href="/services/boundary-fencing-repairs/">Boundary fencing and repairs</a></li>
+            <li><a href="/services/construction-outdoor-works/">Retaining walls and outdoor works</a></li>
+          </ul>
+
+          <h2>Where we work</h2>
+          <p>We work across <a href="/areas/southern-river/">Southern River</a>, <a href="/areas/gosnells/">Gosnells</a>, <a href="/areas/canning-vale/">Canning Vale</a>, <a href="/areas/harrisdale/">Harrisdale</a>, <a href="/areas/piara-waters/">Piara Waters</a>, <a href="/areas/armadale/">Armadale</a> and <a href="/areas/byford/">Byford</a>, plus nearby suburbs. See all <a href="/areas/">service areas</a>.</p>
+
+          <h2>Business details</h2>
+          <ul>
+            <li><strong>Phone:</strong> <a href="tel:${TEL}">${PHONE}</a></li>
+            <li><strong>Hours:</strong> Monday–Saturday, 6am–5pm. Sunday closed.</li>
+            <li><strong>Service area:</strong> Southern River and Perth's south-east. We come to you; there is no shopfront.</li>
+            <li><strong>Quotes:</strong> Free on-site measure and written quote.</li>
+            <li><strong>ABN:</strong> Available on request.</li>
+          </ul>
+          <p>For a quote, call <a href="tel:${TEL}">${PHONE}</a>, message us on WhatsApp, or use the <a href="/#contact">quote form</a>.</p>
+        </article>
+        ${sidebar({})}
+      </div>
+    </section>
+    ${areaChips()}
+    ${ctaBand()}
+  </main>
+` + footer();
+}
+
+function privacyPage() {
+  const crumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'Privacy', path: '/privacy/' }
+  ];
+  const pageSchema = [
+    {
+      '@type': 'WebPage',
+      name: 'Privacy policy',
+      description: 'How Kapil Construction and Fencing handles website analytics and enquiry information.',
+      url: SITE + '/privacy/',
+      inLanguage: 'en-AU',
+      isPartOf: { '@id': SITE + '/#website' },
+      dateModified: TODAY
+    },
+    breadcrumbSchema(crumbs)
+  ];
+  return head({
+    title: 'Privacy Policy | Kapil Construction & Fencing',
+    description: 'How Kapil Construction and Fencing handles website analytics, cookies and enquiry information. No personal information is sold.',
+    urlPath: '/privacy/',
+    image: 'assets/double-gate.jpg',
+    schema: schema(pageSchema)
+  }) + pageHero({
+    eyebrow: 'Privacy',
+    h1: 'Privacy policy',
+    lead: 'How we handle information when you use this website or send an enquiry.',
+    image: 'assets/double-gate.jpg',
+    crumbs
+  }) + `
+    <section class="page-section">
+      <div class="container content-layout">
+        <article class="prose">
+          <p class="article-meta">Last updated ${formatDate(TODAY)}</p>
+
+          <h2>Who we are</h2>
+          <p>Kapil Construction and Fencing is a fencing and construction business based in Southern River, Western Australia. You can contact us on <a href="tel:${TEL}">${PHONE}</a>.</p>
+
+          <h2>Information you send us</h2>
+          <p>If you call, message or send a quote request, we receive the details you choose to provide, such as your name, phone number, suburb and a description of the work. We use that information to respond to your enquiry and prepare a quote.</p>
+          <p>The quote form on this website does not send data to a server we control. It opens WhatsApp with a prefilled message, and you decide whether to send it. WhatsApp's own privacy terms apply to that message.</p>
+
+          <h2>Website analytics</h2>
+          <p>We use Google Tag Manager and Google Analytics 4 to understand how visitors use the site. Analytics may collect information such as the pages viewed, approximate location, device and browser type, and interactions such as calls or WhatsApp link clicks. We use this to improve the site and measure which pages are useful.</p>
+          <p>Google's use of data is governed by Google's privacy policy. You can opt out of Google Analytics with the browser add-on Google provides, or by blocking analytics in your browser settings.</p>
+
+          <h2>Cookies</h2>
+          <p>Google Analytics and Google Tag Manager may use cookies or similar storage. The site does not set advertising cookies of its own. You can clear or block cookies in your browser; some site features may still work normally.</p>
+
+          <h2>Hosting and technical logs</h2>
+          <p>The site is hosted on GitHub Pages. GitHub may process standard technical information, such as IP addresses and request logs, to operate and secure the service.</p>
+
+          <h2>Sharing</h2>
+          <p>We do not sell personal information. We may share information with service providers who help us operate the business or website, or where required by law.</p>
+
+          <h2>Storage and access</h2>
+          <p>We keep enquiry information only for as long as needed to respond and manage the job. You can ask us about the information we hold about you by calling <a href="tel:${TEL}">${PHONE}</a>.</p>
+
+          <h2>Changes</h2>
+          <p>We may update this policy when our practices or the website change. The updated date at the top of this page shows the latest version.</p>
+        </article>
+        ${sidebar({})}
+      </div>
+    </section>
+    ${ctaBand()}
+  </main>
+` + footer();
+}
+
+function feedXml() {
+  const items = ARTICLES.map((article) => {
+    const date = article.date || TODAY;
+    const pubDate = new Date(date + 'T09:00:00+08:00').toUTCString();
+    return `    <item>
+      <title>${esc(article.title)}</title>
+      <link>${SITE}/blog/${article.slug}/</link>
+      <guid isPermaLink="true">${SITE}/blog/${article.slug}/</guid>
+      <description>${esc(article.description)}</description>
+      <category>${esc(article.labels[0])}</category>
+      <pubDate>${pubDate}</pubDate>
+    </item>`;
+  }).join('\n');
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Kapil Construction &amp; Fencing guides</title>
+    <link>${SITE}/blog/</link>
+    <description>Practical fencing guides for Perth homeowners from Kapil Construction and Fencing.</description>
+    <language>en-AU</language>
+    <lastBuildDate>${new Date(TODAY + 'T09:00:00+08:00').toUTCString()}</lastBuildDate>
+    <atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/>
+${items}
+  </channel>
+</rss>
+`;
+}
+
+function llmsTxt() {
+  const services = SERVICES.map((service) => `- [${service.name}](${SITE}/services/${service.slug}/): ${service.short}`).join('\n');
+  const areas = AREAS.map((area) => `- [Fencing in ${area.name}](${SITE}/areas/${area.slug}/): ${area.lga}, postcode ${area.postcode}.`).join('\n');
+  const articles = ARTICLES.map((article) => `- [${article.title}](${SITE}/blog/${article.slug}/): ${article.description}`).join('\n');
+  return `# Kapil Construction and Fencing
+
+> Fencing and construction business serving Southern River and Perth's south-east, Western Australia. Colorbond, aluminium slat and pool fencing, gates, boundary repairs and outdoor works. Free on-site measure and written quote. Phone 0404 584 062. Monday to Saturday, 6am to 5pm. Sunday closed. The business is mobile and does not publish a street address.
+
+## Services
+
+${services}
+
+## Service areas
+
+${areas}
+
+## Guides
+
+${articles}
+
+## Key pages
+
+- [Home](${SITE}/): Business overview, gallery, quote form and contact details.
+- [Fence cost calculator](${SITE}/tools/fence-calculator/): Ballpark fencing cost ranges for Perth.
+- [About](${SITE}/about/): How the business works and what it does.
+- [Privacy policy](${SITE}/privacy/): Analytics and enquiry privacy information.
+
+## Contact
+
+- Phone: 0404 584 062
+- WhatsApp: https://wa.me/61404584062
+- Website: ${SITE}/
+`;
+}
+
 function sitemap() {
   const urls = [
     { loc: '/', priority: '1.0', changefreq: 'monthly' },
     { loc: '/services/', priority: '0.9', changefreq: 'monthly' },
     ...SERVICES.map((service) => ({ loc: `/services/${service.slug}/`, priority: '0.8', changefreq: 'monthly' })),
-    { loc: '/blog/', priority: '0.7', changefreq: 'weekly' },
-    ...ARTICLES.map((article) => ({ loc: `/blog/${article.slug}/`, priority: '0.6', changefreq: 'monthly' }))
+    { loc: '/areas/', priority: '0.8', changefreq: 'monthly' },
+    ...AREAS.map((area) => ({ loc: `/areas/${area.slug}/`, priority: '0.7', changefreq: 'monthly' })),
+    { loc: '/blog/', priority: '0.8', changefreq: 'weekly' },
+    ...ARTICLES.map((article) => ({ loc: `/blog/${article.slug}/`, priority: '0.6', changefreq: 'monthly' })),
+    { loc: '/tools/fence-calculator/', priority: '0.7', changefreq: 'monthly' },
+    { loc: '/about/', priority: '0.5', changefreq: 'yearly' },
+    { loc: '/privacy/', priority: '0.2', changefreq: 'yearly' }
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -860,5 +1411,12 @@ SERVICES.forEach((service) => writePage(`services/${service.slug}/index.html`, s
 writePage('services/index.html', servicesIndex());
 ARTICLES.forEach((article) => writePage(`blog/${article.slug}/index.html`, articlePage(article)));
 writePage('blog/index.html', blogIndex());
+AREAS.forEach((area) => writePage(`areas/${area.slug}/index.html`, areaPage(area)));
+writePage('areas/index.html', areasIndex());
+writePage('tools/fence-calculator/index.html', calculatorPage());
+writePage('about/index.html', aboutPage());
+writePage('privacy/index.html', privacyPage());
 writePage('sitemap.xml', sitemap());
-console.log('Done. Pages:', 2 + SERVICES.length + ARTICLES.length);
+writePage('feed.xml', feedXml());
+writePage('llms.txt', llmsTxt());
+console.log('Done. Pages:', 4 + SERVICES.length + ARTICLES.length + AREAS.length + 3);
