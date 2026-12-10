@@ -22,7 +22,7 @@ module.exports = [
   <li><strong>Boundary fencing:</strong> Colorbond is the most common choice for privacy and low maintenance. See our <a href="/services/colorbond-fencing/">Colorbond fencing service</a>.</li>
   <li><strong>Front and courtyard fencing:</strong> aluminium slat fencing keeps the front of the house open and modern. See <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a>.</li>
   <li><strong>Pool barriers:</strong> glass or aluminium with a self-closing, self-latching gate. See <a href="/services/pool-fencing/">pool fencing</a>.</li>
-  <li><strong>Gates and repairs:</strong> side gates, driveway gates, leaning posts and storm damage. See <a href="/services/gates-automation/">gates and automation</a> and <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a>.</li>
+  <li><strong>Gates and repairs:</strong> side gates, driveway gates, leaning posts and storm damage. See <a href="/services/colorbond-gates/">Colorbond gates</a> and <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a>.</li>
 </ul>
 
 <h2>Soil, levels and winter water</h2>
@@ -156,9 +156,9 @@ module.exports = [
     postcode: '6112',
     lga: 'City of Armadale',
     image: 'assets/slat-gate.jpg',
-    title: 'Fencing Piara Waters | Kapil Construction & Fencing',
-    description: 'Pool fencing, Colorbond boundary fences, slat screens and gates for Piara Waters homes. Family-friendly, low-maintenance fencing with free quotes.',
-    lead: 'Low-maintenance fencing, pool barriers and gates for Piara Waters families and newer homes.',
+    title: 'Colorbond Fencing & Gates Piara Waters | Kapil',
+    description: 'Pool fencing, Colorbond boundary fences, side gates and slat screens for Piara Waters homes. Family-friendly, low-maintenance fencing with free quotes.',
+    lead: 'Low-maintenance fencing, pool barriers and Colorbond side gates for Piara Waters families and newer homes.',
     body: `
 <p>Piara Waters is a young, family-oriented suburb with a lot of newer housing. Fencing here often has to do several jobs at once: keep the yard private, secure a pool, screen a side passage and stand up to kids, pets and Perth weather without much maintenance.</p>
 
@@ -168,8 +168,10 @@ module.exports = [
 <h2>Colorbond for privacy and security</h2>
 <p>A solid Colorbond boundary gives privacy, keeps pets in and needs very little upkeep. On a newer block, the key is getting the posts and footings right and setting the fence out neatly against the house, shed and paving. See <a href="/services/colorbond-fencing/">Colorbond fencing</a>.</p>
 
-<h2>Slat screens and side gates</h2>
-<p>Aluminium slat fencing works well for bin areas, side passages and small courtyards where a solid wall would feel heavy. It can be matched with a slat gate, including a gate wide enough for bins or a trailer. See <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a> and <a href="/services/gates-automation/">gates and automation</a>.</p>
+<h2>Colorbond side gates and screens</h2>
+<p>Colorbond side gate installation in Piara Waters often comes down to the side passage: it can be narrow, paved and used every day for bins, bikes and the clothesline. A gate built to the measured opening, with the right hinge side and clearance, keeps the passage usable and the back yard secure. We build matching pedestrian gates, custom widths and infill panels to close gaps against the house or a pier. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
+<p>For security, a lockable latch or a keypad lock can be fitted at quote stage. The gate frame needs to suit the hardware, and the gate has to stay aligned so the latch works. See the <a href="/blog/colorbond-gate-locks-keypads-perth/">gate locks and keypads guide</a>.</p>
+<p>Aluminium slat fencing works well for bin areas, side passages and small courtyards where a solid wall would feel heavy. It can be matched with a slat gate, including a gate wide enough for bins or a trailer. See <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a>.</p>
 
 <h2>New-block levels and drainage</h2>
 <p>Newer estates are often flat, but the ground can still hold water after winter rain. Check that the fence line does not trap water against the house or shed, and confirm any retaining or level changes at the boundary. If the block has a retaining wall, the fence and wall should be planned together rather than treated as one job.</p>
@@ -184,7 +186,8 @@ module.exports = [
       ['What is the best pool fence for a family home?', 'Glass gives the clearest view, while aluminium and powder-coated barriers are lighter and often more affordable. The gate and latch matter more than the material.'],
       ['Can you install a pool fence before the landscaping?', 'Plan the barrier with the pool and paving. The fence needs to work with the final levels, and the gate must clear the finished surface.'],
       ['How high should a pool fence be?', 'In WA, pool barriers are generally at least 1.2 metres high, but the details vary. Confirm the current requirements with the City of Armadale or a registered certifier.'],
-      ['Do you build bin screens and side gates?', 'Yes. We build slat and Colorbond screens and gates to suit the space, including gates wide enough for bins.']
+      ['Do you build bin screens and side gates?', 'Yes. We build slat and Colorbond screens and gates to suit the space, including gates wide enough for bins.'],
+      ['Do you install Colorbond side gates in Piara Waters?', 'Yes. We measure the side passage, build the gate to the opening and fit a latch, lock or keypad to suit. See our <a href="/services/colorbond-gates/">Colorbond gates service</a> for details.']
     ],
     nearby: ['harrisdale', 'southern-river', 'armadale']
   },
@@ -209,7 +212,7 @@ module.exports = [
 <p>Read <a href="/blog/sloping-block-fencing-perth/">fencing a sloping block in Perth</a> for the options.</p>
 
 <h2>Gates and access</h2>
-<p>Wide driveways, side access and rural-style entrances all need a gate that is built for its weight and use. We build swing and sliding gates in Colorbond, aluminium and slat styles, and can prepare the frame for automation. See <a href="/services/gates-automation/">gates and automation</a>.</p>
+<p>Wide driveways, side access and rural-style entrances all need a gate that is built for its weight and use. We build swing and sliding gates in Colorbond, aluminium and slat styles, and can prepare the frame for automation. See <a href="/services/colorbond-gates/">Colorbond gates</a> and <a href="/services/gates-automation/">gates and automation</a>.</p>
 
 <h2>Pool barriers</h2>
 <p>Homes with pools need a compliant barrier, and older barriers often need upgrading. We install glass, aluminium and powder-coated pool fencing with self-closing, self-latching gates. See <a href="/services/pool-fencing/">pool fencing</a>.</p>
@@ -247,7 +250,7 @@ module.exports = [
 <p>Parts of Byford are undulating, and some blocks have sandy or gravelly soil. Posts need proper footings, and a slope may need the fence stepped or raked. If the ground level changes sharply at the boundary, plan the retaining separately from the fence. See <a href="/blog/sloping-block-fencing-perth/">fencing a sloping block</a>.</p>
 
 <h2>Gates and pool barriers</h2>
-<p>Wide driveways and side access suit a swing or sliding gate built to match the fence. If you have a pool, the barrier and gate need to meet the current safety requirements. See <a href="/services/gates-automation/">gates and automation</a> and <a href="/services/pool-fencing/">pool fencing</a>.</p>
+<p>Wide driveways and side access suit a swing or sliding gate built to match the fence. If you have a pool, the barrier and gate need to meet the current safety requirements. See <a href="/services/colorbond-gates/">Colorbond gates</a> and <a href="/services/pool-fencing/">pool fencing</a>.</p>
 
 <h2>Nearby suburbs</h2>
 <p>We also work in <a href="/areas/armadale/">Armadale</a> and across Perth’s south-east. See all <a href="/areas/">service areas</a>.</p>

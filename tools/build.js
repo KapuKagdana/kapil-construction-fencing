@@ -11,7 +11,7 @@ const SITE = 'https://kapilconstruction.com.au';
 const PHONE = '0404 584 062';
 const TEL = '+61404584062';
 const WHATSAPP = 'https://wa.me/61404584062';
-const TODAY = '2026-12-09';
+const TODAY = '2026-12-10';
 
 const GTM_HEAD = `  <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -31,7 +31,7 @@ const BUSINESS = {
   '@id': SITE + '/#business',
   name: 'Kapil Construction and Fencing',
   slogan: 'Fencing and construction, done properly.',
-  description: 'Fencing and construction services across Southern River and Perth\'s south-east, including Colorbond, aluminium slat and pool fencing, gates and outdoor works.',
+  description: 'Fencing and construction services across Southern River and Perth\'s south-east, including Colorbond fencing and gates, aluminium slat and pool fencing, and outdoor works.',
   url: SITE + '/',
   image: SITE + '/assets/double-gate.jpg',
   logo: SITE + '/assets/logo.png',
@@ -45,9 +45,14 @@ const BUSINESS = {
   },
   knowsAbout: [
     'Colorbond fencing',
+    'Colorbond gates',
+    'Side access gates',
+    'Pedestrian gates',
+    'Double driveway gates',
+    'Sliding gates',
+    'Gate locks and keypads',
     'Aluminium slat fencing',
     'Pool fencing and pool barriers',
-    'Driveway and side gates',
     'Gate automation',
     'Boundary fence repairs',
     'Retaining walls and outdoor construction'
@@ -94,7 +99,7 @@ const SERVICES = [
 
       <h2>Boundary, side and front fences</h2>
       <p>We install Colorbond fencing for long boundary runs, side access, front boundaries and new builds. If you are replacing an old fence, we can quote removal and disposal as part of the job. If you are sorting out a dividing fence with a neighbour, we can quote the whole run and keep the height and finish consistent.</p>
-      <p>Looking for a lighter, more open look? See our <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a> service. If the fence needs a matching entrance, we also build <a href="/services/gates-automation/">gates and automation</a>.</p>
+      <p>Looking for a lighter, more open look? See our <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a> service. If the fence needs a matching entrance, we build <a href="/services/colorbond-gates/">Colorbond gates</a> for side, pedestrian and driveway access.</p>
 
       <h2>Colours, heights and gates</h2>
       <p>Colour, height and profile are confirmed at the measure and quote, so the fence suits your home and the way the block sits. We can also build a matching gate for driveway or side access, including a frame prepared for automation if you plan to add it later.</p>
@@ -117,6 +122,79 @@ const SERVICES = [
       ['How long does a Colorbond fence take?', 'Timing depends on the length, access, removal and ground conditions. We give you an expected timeframe in the written quote.'],
       ['Can you match an existing Colorbond colour?', 'In most cases, yes, subject to current colour and profile availability. Bring a sample or tell us the colour name at the quote.'],
       ['Do I need a permit for a boundary fence?', 'Most residential boundary fences do not need a building permit, but height and location rules vary. Check with your local council before ordering, especially for front fences and pool barriers.']
+    ]
+  },
+  {
+    slug: 'colorbond-gates',
+    name: 'Colorbond gates',
+    short: 'Side, pedestrian and driveway gates in Colorbond, with custom infill panels and lockable hardware.',
+    title: 'Colorbond Gates Perth | Side, Pedestrian & Driveway Gates',
+    description: 'Colorbond side, pedestrian and driveway gates across Perth\'s south-east. Custom infill panels, lockable latches and keypad locks. Free measure and quote.',
+    eyebrow: 'Colorbond gates & access',
+    h1: 'Colorbond gates',
+    lead: 'Side access, pedestrian and driveway gates built to match your Colorbond fence — with custom widths, infill panels, lockable latches and keypad locks.',
+    image: 'assets/double-gate.jpg',
+    body: `
+      <p>A gate is the part of the fence everyone uses every day. It has to match the fence, clear the ground, close securely and keep working after years of Perth sun and rain. We build Colorbond gates for side access, pedestrian entry and driveways across Southern River and Perth's south-east, and we fit the hardware to suit how the gate will be used.</p>
+
+      <h2>Colorbond side gates and pedestrian gates</h2>
+      <p>A Colorbond side access gate is the walk-through gate into the side passage of the house. It usually matches the boundary fence in height, profile and colour, so the fence line reads as one continuous run. A pedestrian gate does the same job at a front entry, garden wall or separate courtyard.</p>
+      <p>The details that make a side gate work are not glamorous: a stiff frame, hinges that suit the gate weight, a latch that lines up every time and enough clearance over the paving. Side passages are often narrow, so the gate has to open without scraping bins, taps, air-conditioning units or the house wall. We measure the opening and the swing before the gate is built.</p>
+      <p>For a gate that gets constant family use, a spring latch or a self-latching latch is convenient. If the gate needs to be secure, a Colorbond gate with a lockable latch or an integrated keyed lock is the next step. The <a href="/blog/colorbond-gate-locks-keypads-perth/">gate locks and keypads guide</a> explains the differences.</p>
+
+      <h2>Double and sliding Colorbond driveway gates</h2>
+      <p>A double Colorbond driveway gate gives a wide, consistent entrance and can be built to match the boundary fence. Double swing gates need clearance to open, so the driveway layout, slope and parked cars all matter. For a wide opening, a sliding Colorbond gate in Perth is often easier to live with because it does not swing into the driveway.</p>
+      <p>Sliding gates need somewhere to travel. Depending on the site, that can be a ground track or a cantilever system that slides clear of the opening. The posts and frame have to be sized for the gate weight and wind load, and the gate needs to close against a solid stop. If automation is planned now or later, tell us at quote stage so the frame, hinges and posts are built for it. Electrical work for automation is carried out by a qualified electrician where required.</p>
+
+      <h2>Custom Colorbond gates and infill panels</h2>
+      <p>Not every opening is a standard size. A custom Colorbond gate and infill panel can solve the awkward gaps that appear between a gate, a wall, a pier and the end of a fence run. The gate is made to the measured opening, and the infill panel is a fixed section built to match the fence profile and colour, so the finished line looks deliberate rather than patched.</p>
+      <p>Custom work also covers raked gates on a slope, gates that step with the fence, wider side gates for bins or a trailer, and narrower pedestrian gates for a tight passage. Matching the existing Colorbond colour and profile is usually possible, subject to current availability. Bring a colour name or a sample to the measure if the gate has to match an existing fence.</p>
+
+      <h2>Lockable latches, keyed locks and keypads</h2>
+      <p>Gate hardware is a small part of the job that decides how the gate feels every day. The main options are:</p>
+      <ul>
+        <li><strong>Standard latch:</strong> holds the gate closed but does not lock it. Fine for a garden gate that only needs to stay shut.</li>
+        <li><strong>Lockable latch:</strong> a latch with a provision for a padlock. Simple, robust and easy to replace if the padlock is lost.</li>
+        <li><strong>Keyed lock:</strong> a lock built into the gate frame or handle, keyed on one or both sides. Neater than a padlock and good for a pedestrian gate.</li>
+        <li><strong>Keypad lock:</strong> a code-operated lock for a side gate with a keypad, so family, tenants or regular visitors can get in without carrying a key.</li>
+      </ul>
+      <p>A Colorbond gate with a lockable latch is the most straightforward secure option. A side gate with a keypad lock is more convenient, but the gate frame needs a suitable stile for the lock body, the hardware needs to be weather-rated, and the gate must be aligned well enough for the latch to throw cleanly. A keypad does not fix a sagging gate or a post that has moved.</p>
+      <p>If the gate forms part of a pool barrier, safety comes before convenience. Pool gates must self-close and self-latch, and any lock or keypad must not stop that from happening. Confirm the current pool barrier requirements with your council or a registered certifier before changing the gate hardware.</p>
+
+      <h2>Colorbond side gate installation in Piara Waters</h2>
+      <p>We install Colorbond side gates in Piara Waters and the surrounding south-east suburbs. Newer Piara Waters homes often have a narrow side passage, which makes the gate width, swing and hinge side important. A gate that is too wide for the passage, or that binds on the paving, becomes a daily annoyance.</p>
+      <p>For families, a lockable latch or keypad on the side gate is a practical way to keep the back yard secure while still letting the household through. If the property has a pool, the side gate and pool gate should be planned together so the barrier is not compromised. Check any estate colour or front fence guidelines before ordering. See our <a href="/areas/piara-waters/">Piara Waters fencing page</a> for local notes.</p>
+
+      <h2>How we install a gate</h2>
+      <ol>
+        <li>Measure the opening, check the ground and confirm the swing or slide direction.</li>
+        <li>Set the gate posts plumb and at the right depth for the gate weight.</li>
+        <li>Build the frame to the opening and fit the Colorbond infill to match the fence.</li>
+        <li>Hang the gate with the right clearance, then fit the latch, lock or keypad.</li>
+        <li>Test the swing, the latch and the security before handover, and clean up the site.</li>
+      </ol>
+
+      <h2>Rules to check before you order</h2>
+      <p>Front fences and gates can have height and setback rules, and corner blocks often have extra sight-line requirements. Strata and estate guidelines may also control colour and style. Pool gates have their own safety requirements. These rules vary by council and property, so confirm the current requirements before the gate is built. We can point out what needs checking, but we do not provide legal or certifying advice.</p>
+
+      <h2>What affects the quote</h2>
+      <ul>
+        <li>Opening width and height, and whether the gate is single, double or sliding</li>
+        <li>Gate frame, infill profile and colour matching</li>
+        <li>Latch, lock or keypad hardware, and whether keys need to be keyed alike</li>
+        <li>Posts, footings and any changes to the existing fence</li>
+        <li>Automation preparation, power access and safety requirements</li>
+        <li>Removal of the old gate and access to the work area</li>
+      </ul>
+      <p>We measure the opening on site and give you a written quote that sets out the gate, hardware and inclusions. For a planning range before the measure, try the <a href="/tools/fence-calculator/">fence cost calculator</a> or read <a href="/blog/colorbond-fencing-cost-perth/">what affects the cost of a Colorbond fence</a>.</p>
+    `,
+    faqs: [
+      ['Do you make custom-width Colorbond gates?', 'Yes. Gates are made to the measured opening, and custom infill panels can close the gaps between a gate, a wall, a pier and the fence line. Bring the details of any existing fence you need to match.'],
+      ['Can I put a keypad lock on a Colorbond side gate?', 'Often, yes, if the gate frame has a suitable stile and the latch hardware is weather-rated. The gate also needs to be aligned so the lock throws cleanly. We confirm the hardware at the quote.'],
+      ['What is the difference between a side access gate and a pedestrian gate?', 'They are usually the same kind of walk-through gate. "Side access" describes the gate into the side passage of the house; "pedestrian" describes a gate for people rather than vehicles. Side gates are sometimes wider to clear bins.'],
+      ['Can you build a double or sliding Colorbond driveway gate?', 'Yes, subject to the opening width, clearance, gate weight and posts. Sliding gates suit wide driveways where a swing gate would be in the way. Automation can be planned at the same time.'],
+      ['Can you match my existing Colorbond colour?', 'In most cases, yes, subject to the current colour and profile range. A colour name or sample from the existing fence makes the match easier to confirm.'],
+      ['Do you install gates in Piara Waters?', 'Yes. We install Colorbond side, pedestrian and driveway gates in Piara Waters and across Southern River, Gosnells, Canning Vale, Harrisdale, Armadale and Byford.']
     ]
   },
   {
@@ -234,7 +312,7 @@ const SERVICES = [
       <p>Driveway gates can be swing or sliding, single or double, and built in a style that matches the fence. For wide openings, the frame and posts need to be sized for the gate's weight and wind load, especially if automation is planned. We confirm the opening, hinge side and clearance at the measure.</p>
 
       <h2>Side and garden gates</h2>
-      <p>Side gates need to clear paths, bins and garden beds while still closing securely. We build pedestrian gates in Colorbond, aluminium and slat styles, with latches and hinges suited to everyday use.</p>
+      <p>Side gates need to clear paths, bins and garden beds while still closing securely. We build pedestrian gates in Colorbond, aluminium and slat styles, with latches and hinges suited to everyday use. For Colorbond side, pedestrian and driveway gates, including custom infill panels and lockable hardware, see our <a href="/services/colorbond-gates/">Colorbond gates</a> service.</p>
 
       <h2>Slat gates</h2>
       <p>A slat gate looks best when it uses the same profile and spacing as the fence. Because slat fencing is light and rigid, it suits swing and sliding gates, including automated driveway gates. See our <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a> service for the matching fence.</p>
@@ -254,7 +332,7 @@ const SERVICES = [
     `,
     faqs: [
       ['Can you automate an existing gate?', 'Sometimes, if the gate and posts are suitable. We assess the frame, hinges, clearance and power access before recommending automation.'],
-      ['Do you build gates to match Colorbond fencing?', 'Yes. We build gates in Colorbond and other profiles to match the fence line. See our <a href="/services/colorbond-fencing/">Colorbond fencing</a> service.'],
+      ['Do you build gates to match Colorbond fencing?', 'Yes. We build gates in Colorbond and other profiles to match the fence line. See our <a href="/services/colorbond-gates/">Colorbond gates</a> service and <a href="/services/colorbond-fencing/">Colorbond fencing</a> service.'],
       ['How wide can a swing gate be?', 'It depends on the frame, posts, wind load and whether automation is used. Wide openings often suit a sliding gate. We confirm the best option at the measure.'],
       ['Do you handle the electrical work?', 'Automation planning includes the power and safety requirements. Electrical work is carried out by a qualified electrician where required.']
     ]
@@ -1214,6 +1292,7 @@ function aboutPage() {
           <h2>What we do</h2>
           <ul>
             <li><a href="/services/colorbond-fencing/">Colorbond boundary, side and front fencing</a></li>
+            <li><a href="/services/colorbond-gates/">Colorbond side, pedestrian and driveway gates</a></li>
             <li><a href="/services/aluminium-slat-fencing/">Aluminium slat fencing and screens</a></li>
             <li><a href="/services/pool-fencing/">Pool fencing and self-closing gates</a></li>
             <li><a href="/services/gates-automation/">Driveway, side and slat gates</a></li>

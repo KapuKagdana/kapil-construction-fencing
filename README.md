@@ -3,7 +3,7 @@
 **Live site:** https://kapilconstruction.com.au/
 
 Static website for Kapil Construction and Fencing (Southern River, Perth
-south-east). It includes a homepage, six service pages, twelve fencing guides,
+south-east). It includes a homepage, seven service pages, thirteen fencing guides,
 seven suburb pages, a fence cost calculator, an about page and a privacy policy.
 
 ## Pages
@@ -11,9 +11,9 @@ seven suburb pages, a fence cost calculator, an about page and a privacy policy.
 ```
 index.html                              Homepage
 services/index.html                     Services overview
-services/<service>/index.html           Six service pages
+services/<service>/index.html           Seven service pages
 blog/index.html                         Blog index
-blog/<article>/index.html               Twelve fencing guides
+blog/<article>/index.html               Thirteen fencing guides
 areas/index.html                        Service-area overview
 areas/<suburb>/index.html               Seven suburb pages
 tools/fence-calculator/index.html       Interactive cost calculator
@@ -21,7 +21,7 @@ about/index.html                        About the business
 privacy/index.html                      Privacy policy
 404.html                                Custom not-found page
 feed.xml                                RSS feed for the guides
-sitemap.xml                             Search engine sitemap (32 URLs)
+sitemap.xml                             Search engine sitemap (34 URLs)
 robots.txt                              Crawler rules
 llms.txt                                Summary for AI search tools
 <indexnow-key>.txt                      IndexNow verification key
@@ -36,7 +36,7 @@ and rebuild; do not edit the generated HTML directly.
 
 - `tools/build.js` — page templates, service copy, calculator and sitemap
 - `tools/articles.js` — the original four guide drafts
-- `tools/guides.js` — eight additional long-form guides
+- `tools/guides.js` - nine additional long-form guides
 - `tools/areas.js` — seven suburb pages
 - `tools/images.js` — generates WebP versions of the project photos
 - `tools/check.js` — link, schema, canonical and sitemap checker
@@ -89,7 +89,7 @@ filled in. The privacy policy explains the analytics and enquiry handling.
 - One `h1` per page, descriptive titles and meta descriptions.
 - JSON-LD: `HomeAndConstructionBusiness`, `Service`, `FAQPage`,
   `BreadcrumbList`, `BlogPosting`, `AboutPage`, `WebPage` and `WebSite`.
-- 32 URLs in `sitemap.xml`; submit the sitemap in Google Search Console.
+- 34 URLs in `sitemap.xml`; submit the sitemap in Google Search Console.
 - `feed.xml` for RSS readers and syndication.
 - `llms.txt` for AI search and answer engines.
 - WebP project photos with JPG originals kept for social sharing.

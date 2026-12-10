@@ -478,5 +478,87 @@ module.exports = [
       ['What if the boundary pegs are missing?', 'Engage a licensed surveyor to confirm the boundary before the fence is set out. Do not guess from the driveway or temporary fence.'],
       ['Can I install a pool fence before the pool is full?', 'The barrier needs to be planned with the pool and must meet the safety requirements. Check the timing with your pool builder and certifier.']
     ]
+  },
+  {
+    slug: 'colorbond-gate-locks-keypads-perth',
+    title: 'Colorbond Gate Locks and Keypads: A Perth Homeowner’s Guide',
+    seoTitle: 'Colorbond Gate Locks & Keypads Perth',
+    description: 'Lockable latches, keyed locks and keypad access for Colorbond side gates in Perth, and what to check before fitting hardware to a pool or driveway gate.',
+    image: 'assets/gate.jpg',
+    labels: ['Gates', 'Security', 'Perth', 'Hardware'],
+    service: 'colorbond-gates',
+    date: '2026-12-10',
+    content: `
+<p>The lock is a small piece of hardware that decides how a gate feels every day. Get it right and the gate closes with one hand, stays secure and lets the right people through. Get it wrong and the latch misses, the key sticks, or the keypad gives up in the weather.</p>
+
+<p>This guide covers the common options for a Colorbond gate in Perth: a lockable latch, a keyed lock and a keypad lock. It also explains what suits a side access gate, a pedestrian gate, a double driveway gate and a pool gate, and what to check before the hardware is ordered.</p>
+
+<h2>Start with how the gate is used</h2>
+<p>Hardware should follow the job, not the other way around. A side gate used by the family every day has different needs from a gate that is opened once a week, and a pool gate has safety requirements that override convenience.</p>
+<ul>
+  <li><strong>Everyday side access:</strong> easy opening, secure closing and a lock that does not fight the latch.</li>
+  <li><strong>Front pedestrian gate:</strong> a neat keyed lock or keypad, with a solid frame and hinges.</li>
+  <li><strong>Double driveway gate:</strong> one leaf often stays fixed with a drop bolt while the other carries the latch or lock.</li>
+  <li><strong>Sliding gate:</strong> the lock or latch engages in the closed position, and automation needs its own safety planning.</li>
+  <li><strong>Pool gate:</strong> self-closing and self-latching first; any lock must not interfere with the barrier.</li>
+  <li><strong>Rental property:</strong> a keypad can avoid key handovers, but the code needs to be changed when tenants change.</li>
+</ul>
+
+<h2>Lockable latch: the simple, robust choice</h2>
+<p>A Colorbond gate with a lockable latch is the most straightforward secure option. The latch holds the gate closed, and the lockable version has a provision for a padlock. A common example is a D-latch or a pad bolt with a hasp that accepts a padlock.</p>
+<p>The advantages are real: there is no battery, no code to remember and no lock body to fit inside the gate frame. If the padlock is lost, it can be cut off and replaced. The trade-off is that you need to carry a key, and a padlock sitting in the weather will eventually need lubricating or replacing.</p>
+<p>A lockable latch works best on a side gate that is used regularly but does not need keyless access. Use a padlock that suits exterior use, keep the latch aligned, and avoid hanging a heavy lock on a small latch that was not designed for it.</p>
+
+<h2>Keyed locks: neater than a padlock</h2>
+<p>A keyed lock is built into the gate frame or handle rather than hanging on the outside. It can be keyed on one side or both, depending on the lock and how the gate is used. A Colorbond pedestrian gate with a keyed lock looks cleaner than a padlock and is harder to tamper with.</p>
+<p>The catch is the frame. A lock body needs enough room in the gate stile, and the latch or deadbolt has to line up with a strike on the post. On a narrow or lightweight gate, there may not be room for the lock you want. This is worth confirming at quote stage, before the gate is built.</p>
+<p>Keyed locks also raise a key-management question. If several people need access, a keypad may be more practical. If one household key is enough, a keyed lock is simple and reliable.</p>
+
+<h2>Keypad locks: convenience with conditions</h2>
+<p>A side gate with a keypad lock is convenient for a family, a cleaner, a gardener or a tenant. There is no key to hide under a pot, and the code can be changed when access needs to change. Keypads range from mechanical push-button locks to electronic units with a keypad and a backup key.</p>
+<p>Mechanical keypads do not need batteries, but the code is set in the lock and changing it may be less convenient. Electronic keypads need batteries or power, and the batteries will eventually need replacing. Choose a unit rated for exterior use, mount it where it has some shelter from direct rain, and keep the backup key accessible.</p>
+<p>The gate still has to be right. A keypad lock needs a suitable stile, a latch that lines up and a gate that does not sag. If the gate drags on the paving or the post has moved, a new keypad will not fix it. Fix the alignment first, then fit the hardware.</p>
+<p>Keypads are a convenience, not a substitute for a solid gate. Gate height, sheet infill, hinge security and a frame that cannot be easily lifted out of its hinges all matter. A lock only controls the latch; it does not make a flimsy gate secure.</p>
+
+<h2>What suits a Colorbond gate frame</h2>
+<p>Colorbond gate infill is a profiled steel sheet, and the hardware should be fixed into the gate frame, not just the sheet. A lock body, latch and hinges all need solid steel behind them. On a double Colorbond driveway gate, the two leaves meet at a central drop bolt or latch, and the fixed leaf needs a way to stay put when the gate is closed.</p>
+<p>For a sliding Colorbond gate, the lock or latch engages when the gate is closed. The track or cantilever carries the weight, so the lock should not be used to pull the gate into alignment. If the gate is automated, the operator and safety sensors are part of the system, and electrical work is carried out by a qualified electrician where required.</p>
+
+<h2>Pool gates: safety comes first</h2>
+<p>A pool gate must self-close and self-latch from any position, and the latch must stay engaged. Adding a lock or keypad is sometimes possible, but it must not hold the gate open, stop the latch from engaging or make the barrier harder to use correctly. If the gate is part of a pool barrier, confirm the current requirements with your council or a registered certifier before changing the hardware.</p>
+<p>A gate that is hard to open is also a safety risk. The barrier should be secure but still easy enough for an adult to use normally. Do not add a second lock to a pool gate without checking that it still meets the barrier requirements.</p>
+
+<h2>Installation and alignment matter more than the lock</h2>
+<p>A gate that latches properly is a gate that was installed properly. The posts need to be plumb, the hinges need to suit the gate weight, and the gate needs enough clearance to swing without dragging. The latch and strike then line up without force.</p>
+<p>Perth weather is hard on hardware. Dust, UV and winter rain all take a toll. A simple monthly check is enough for most homes:</p>
+<ul>
+  <li>Open and close the gate slowly and listen for scraping or a change in the swing.</li>
+  <li>Check that the latch engages fully without lifting or pushing the gate.</li>
+  <li>Look at the hinges for wear, loose screws or movement in the post.</li>
+  <li>Clear leaves and sand from a sliding track, and check the rollers or cantilever.</li>
+  <li>Replace keypad batteries before they fail, and keep a backup key accessible.</li>
+  <li>Lubricate moving parts with a product suited to exterior hardware.</li>
+</ul>
+<p>If the gate has dropped, fix the hinge or post rather than adjusting the lock. A lock that is forced to compensate for a sagging gate will wear out quickly.</p>
+
+<h2>What to ask at quote stage</h2>
+<p>Tell us how the gate will be used and who needs access. The quote can then include the right gate frame, latch, lock or keypad, and any preparation for automation. Useful details include:</p>
+<ul>
+  <li>The opening width and height, and whether the gate is single, double or sliding.</li>
+  <li>Whether you want a lockable latch, a keyed lock or a keypad.</li>
+  <li>Whether several people need access, or keys should be keyed alike.</li>
+  <li>Whether the gate is part of a pool barrier.</li>
+  <li>Whether automation is planned now or later.</li>
+  <li>Any estate or strata rules about gate style and colour.</li>
+</ul>
+<p>We install <a href="/services/colorbond-gates/">Colorbond side, pedestrian and driveway gates</a> across Southern River and Perth's south-east, including <a href="/areas/piara-waters/">Piara Waters</a>. For a gate and hardware quote, call 0404 584 062 or send a few details through the <a href="/#contact">quote form</a>.</p>
+    `,
+    faqs: [
+      ['Can I add a keypad lock to an existing Colorbond gate?', 'Often, yes, if the gate frame has a suitable stile and the existing latch can be aligned with the new hardware. We assess the gate, frame and clearance before recommending a unit.'],
+      ['Is a lockable latch secure enough for a side gate?', 'It can be, provided the gate and frame are solid and the padlock is suitable for exterior use. A keyed lock or keypad is neater and more convenient, but it is not automatically more secure.'],
+      ['Will a keypad lock work on a pool gate?', 'It may, but the gate must still self-close and self-latch. Any hardware that interferes with the barrier is not suitable. Confirm the requirements with your council or a registered certifier.'],
+      ['What maintenance does gate hardware need?', 'Check the swing and latch monthly, keep hinges and moving parts lubricated, clear a sliding track, tighten loose fixings and replace keypad batteries before they fail.'],
+      ['Do you install gates and locks in Piara Waters?', 'Yes. We install Colorbond side, pedestrian and driveway gates in Piara Waters and nearby suburbs, with lockable latches, keyed locks and keypad options discussed at the quote.']
+    ]
   }
 ];
