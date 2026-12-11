@@ -1220,6 +1220,10 @@ a.contact-line:hover {
   border-radius: var(--radius);
 }
 
+.prose-gallery--portrait img {
+  aspect-ratio: 3 / 4;
+}
+
 .prose-gallery figcaption {
   margin-top: 0.55rem;
   color: var(--muted);

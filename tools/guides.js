@@ -224,6 +224,21 @@ module.exports = [
 <h2>Estate and council guidelines</h2>
 <p>Newer estates often have design guidelines that specify approved fence colours, heights and materials. Some councils also have requirements for front fences or heritage areas. Check the guidelines before you order, especially if you are in a new development or on a corner block.</p>
 
+<h2>Toppers, height and the top line</h2>
+<p>The top of the fence is part of the colour decision. A standard Colorbond panel gives a clean, solid line. A slat or decorative topper adds detail and can lift the effective height without making the whole fence look heavier. On a light fence, a matching topper keeps the line soft; on a dark fence, a lighter topper adds contrast.</p>
+<p>A topper is not just a decorative extra. It adds surface area to the fence, so the posts, frame and fixings still have to suit the height and wind load. Check the height rules and estate guidelines before adding one, because a topper can change the effective height of the fence.</p>
+
+<div class="prose-gallery">
+  <figure>
+    <img src="/assets/colorbond-decorative-topper.webp" alt="Cream Colorbond fence with a decorative perforated aluminium topper above a brick paved side passage" loading="lazy" width="1600" height="1200">
+    <figcaption>A cream Colorbond fence with a decorative topper, viewed along the side passage.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/colorbond-laser-cut-topper.webp" alt="Close-up of a laser-cut decorative topper above a cream Colorbond fence" loading="lazy" width="1600" height="1200">
+    <figcaption>The laser-cut detail in the topper, with the Colorbond panel below.</figcaption>
+  </figure>
+</div>
+
 <h2>How to test a colour</h2>
 <ul>
   <li>Get a physical sample, not just a screen image.</li>
@@ -662,6 +677,169 @@ module.exports = [
       ['Is Monument a good Colorbond fence colour?', 'Monument is a popular dark charcoal that suits brick, render and grey roofs. It hides grime well but can show dust and water marks, so an occasional wash down helps.'],
       ['Do you build fences in Bayswater?', 'We built this Bayswater project and can quote nearby jobs. Our regular service area is Southern River and across Perth, and travel is confirmed at quote stage.'],
       ['How much does a stepped fence on a slope cost?', 'It depends on the length, height, number of steps, plinth heights, access, removal and the fence specification. There is no reliable flat per-metre rate for a sloping block; a site measure is the only way to price it properly.']
+    ]
+  },
+  {
+    slug: 'colorbond-vs-timber-fencing-perth',
+    title: 'Colorbond vs Timber Fencing in Perth: Which Is Better?',
+    seoTitle: 'Colorbond vs Timber Fencing Perth',
+    description: 'Compare Colorbond and timber fencing in Perth: upfront cost, lifespan, maintenance, privacy, wind, termites and resale.',
+    image: 'assets/colorbond-boundary-fence-canning-vale.jpg',
+    labels: ['Colorbond', 'Timber', 'Comparison', 'Perth'],
+    service: 'colorbond-fencing',
+    date: '2026-12-11',
+    content: `
+<p>Colorbond and timber are two of the most common fencing choices for Perth homes, and the right one depends on what you want the fence to do. Both can give you a solid boundary. They differ in how they age, how much maintenance they need and how they look against the house.</p>
+
+<p>This guide compares the practical differences for a Perth block. It is not a substitute for a site measure, because height, access, removal, ground conditions and gates can change the job more than the material itself.</p>
+
+<h2>The short answer</h2>
+<ul>
+  <li><strong>Choose Colorbond</strong> if you want a solid, low-maintenance boundary with consistent colour and a long service life.</li>
+  <li><strong>Choose timber</strong> if you want a natural look, a traditional style, or a fence that can be built and repaired with familiar materials.</li>
+  <li><strong>Compare both</strong> if the upfront price is the main driver. The cheaper quote is not always the cheaper fence once posts, removal and maintenance are included.</li>
+</ul>
+
+<h2>Upfront cost</h2>
+<p>A standard Colorbond fence is usually quoted in the <strong>$95-$115 per metre</strong> range, depending on height, access, removal, ground conditions and gates. Timber pricing varies widely with the species, height, post spacing and treatment. Ask for both quotes on the same height, length and scope so the numbers are comparable.</p>
+<p>The lowest upfront number can leave out removal, footings, gate hardware or disposal. Check what is included before comparing the totals.</p>
+
+<h2>Lifespan and how they age</h2>
+<p>Colorbond is steel with a factory-applied coating. Its service life depends on the coating, the installation, coastal exposure and how well the fence is looked after. A fence with sound posts, correct fixings and reasonable care will normally outlast a timber fence that is left untreated.</p>
+<p>Timber life depends on the species, the treatment, whether it is in ground contact and how often it is maintained. Treated pine and hardwood behave differently, and Perth's sun can dry and split exposed timber. A timber fence can last a long time, but it needs more attention along the way.</p>
+
+<h2>Maintenance</h2>
+<p>Colorbond does not need painting or oiling. Wash it down once or twice a year, check the fixings after strong wind and keep soil and mulch away from the bottom of the sheets.</p>
+<p>Timber needs more regular work. Oiling or staining protects the surface and slows moisture movement. Boards can warp, split or loosen, and posts can rot at ground level. If termites are active in the area, timber needs to be checked and kept away from soil contact.</p>
+
+<h2>Privacy and noise</h2>
+<p>Both materials can create a solid privacy fence. A standard Colorbond panel is a continuous sheet, so it gives a consistent visual barrier. Timber can be built as a solid lap fence or as an open slat or lattice screen, depending on the look you want.</p>
+<p>Neither material is a soundproof wall. A solid fence can take the edge off traffic and neighbour noise, but the result depends on height, gaps, the surface behind it and the source of the sound.</p>
+
+<h2>Wind, footings and installation</h2>
+<p>Perth's summer gusts and winter storms test the installation more than the material brochure. A Colorbond fence has a large solid surface, so the posts, footings and bracing have to be right. Timber can catch wind too, and a long run can rack or lean if the posts are undersized or the ground is soft.</p>
+<p>Ask how the posts will be set, how deep the footings will be and how the fence will handle corners, slopes and gates. The best material will still perform badly on poor footings.</p>
+
+<h2>Termites, fire and insurance</h2>
+<p>Timber can be attacked by termites, especially where it touches soil or sits in a damp area. Colorbond is not a food source for termites. Steel does not ignite like timber, but heat and direct flame can damage the coating, and any fence can be affected by a fire nearby. Check your insurance and bushfire requirements for the specific property rather than relying on a general rule.</p>
+
+<h2>Looks, colour and resale</h2>
+<p>Colorbond gives you a factory colour that runs consistently across panels, gates and infill. Neutral colours suit most Perth homes and are usually the safer choice for resale. Timber gives a natural texture and can suit older homes, garden settings and heritage-style streets.</p>
+<p>Think about the roof, gutters, brick, render and paving. A fence that relates to the house looks deliberate; a fence chosen only from a colour chart can look out of place.</p>
+
+<h2>Which one suits your block?</h2>
+<p>For a long boundary where privacy, low maintenance and a clean line matter, Colorbond is usually the practical choice. For a shorter run, a garden setting or a home where timber is part of the character, timber can be the better fit. On a sloping block, both materials can step or rake, but the framing and set-out need more thought.</p>
+<p>Plenty of Perth properties use both: Colorbond on the boundary and timber or aluminium features closer to the house. You do not have to use one material everywhere.</p>
+
+<h2>What to ask before you choose</h2>
+<ul>
+  <li>What height, profile and colour are included?</li>
+  <li>How are the posts fixed, and how deep are the footings?</li>
+  <li>Is removal and disposal of the old fence included?</li>
+  <li>Are gates, infill panels and hardware included?</li>
+  <li>How will the fence handle the slope, corners and access?</li>
+  <li>What maintenance does the material need, and what warranty applies?</li>
+</ul>
+<p>See our <a href="/services/colorbond-fencing/">Colorbond fencing service</a> for what we install, or read the <a href="/blog/colorbond-fencing-cost-perth/">Colorbond cost guide</a> before you compare quotes.</p>
+
+<p>We measure on site and quote Colorbond fencing across Southern River and Perth. Call <strong>0404 584 062</strong> or send the details through the <a href="/#contact">quote form</a>.</p>
+    `,
+    faqs: [
+      ['Is Colorbond cheaper than timber fencing?', 'Not always. A standard Colorbond run has a predictable per-metre range, while timber varies with species, height and treatment. Compare both quotes on the same length, height, removal and gate scope.'],
+      ['How long does a Colorbond fence last?', 'It depends on the coating, installation, coastal exposure and care. Correct posts, footings and fixings matter as much as the material. Ask about the current product warranty and the workmanship terms in the quote.'],
+      ['Does a timber fence need painting?', 'Timber usually needs oiling or staining to protect it from sun and moisture. The interval depends on the species, exposure and finish. A timber fence also needs checks for loose boards, rot and termites.'],
+      ['Which fence is better for privacy?', 'Both can be private if they are built as a solid screen. A standard Colorbond panel gives a continuous barrier; timber can be solid or open depending on the design. Height, gaps and the site layout also affect privacy.']
+    ]
+  },
+  {
+    slug: 'colorbond-boundary-fence-canning-vale',
+    title: 'Canning Vale Colorbond Boundary Fence: A Clean Side-Access Run',
+    seoTitle: 'Colorbond Boundary Fence Canning Vale',
+    description: 'A recent Colorbond boundary fence in Canning Vale, with notes on narrow side access, panel handling and a clean finish.',
+    image: 'assets/colorbond-boundary-fence-canning-vale.jpg',
+    labels: ['Colorbond', 'Canning Vale', 'Project', 'Fencing'],
+    service: 'colorbond-fencing',
+    date: '2026-12-11',
+    content: `
+<p>This Canning Vale boundary run sits along a narrow side passage, where access is often the hardest part of the job. The finished fence is a dark grey Colorbond run with a straight top line, set against the existing paving and the neighbouring fence.</p>
+
+<figure class="prose-figure prose-figure--portrait">
+  <img src="/assets/colorbond-boundary-fence-canning-vale.webp" alt="Dark grey Colorbond boundary fence along a narrow side passage in Canning Vale" loading="lazy" width="1368" height="1824">
+  <figcaption>The finished boundary run along the side passage in Canning Vale.</figcaption>
+</figure>
+
+<h2>Working in a narrow side passage</h2>
+<p>Canning Vale has a lot of standard-width side access, and many homes have a shed, air-conditioner, tap or garden bed along the fence line. A full-height panel is awkward to carry through a tight passage, and the installer needs room to dig, set posts and fix the sheets without damaging the house or the paving.</p>
+<p>The access is checked at the measure. Photos of the passage help, especially if there are steps, a narrow gate, a retaining wall or a low roof line. The job is planned around what is actually there, not just the fence length.</p>
+
+<h2>Setting out the boundary run</h2>
+<p>The fence line is set out to the existing boundary, with the post positions checked before the holes are dug. On a side passage, a small error in the post line is easy to see because the fence is viewed from close range. The top of the run also needs to stay consistent with the house and the neighbouring fence.</p>
+<p>Posts are set in concrete, and the panels and rails are fixed after the posts are stable. The bottom of the fence is kept clear of soil and garden mulch so the sheets can drain and the finish is not buried.</p>
+
+<h2>Colour and finish</h2>
+<p>This run uses a dark grey Colorbond finish. The exact colour is confirmed against the existing fence, the house or the estate guideline at quote stage. Dark colours look sharp against brick and paving, but they can show dust and water marks, so an occasional wash down helps.</p>
+<p>If the fence has to match an existing Colorbond colour, bring a colour name or a sample to the measure. Availability can change, and a close match is not always the same as an exact match.</p>
+
+<h2>What affects the price</h2>
+<p>A standard Colorbond fence is usually quoted in the <strong>$95-$115 per metre</strong> range, depending on height, access, removal, ground conditions and gates. A narrow side passage, old concrete footings or a sloping line can add time. Removal and disposal of the old fence should be stated clearly in the quote.</p>
+<p>For a planning range, try the <a href="/tools/fence-calculator/">fence cost calculator</a>. For a real number, the fence line and access need to be measured on site.</p>
+
+<h2>Gates and side access</h2>
+<p>If the side passage needs a gate, the opening is measured at the same time as the fence. The gate can be built to match the fence colour and profile, with a lockable latch or keypad where it helps. See the <a href="/services/colorbond-gates/">Colorbond gates service</a> for the hardware options.</p>
+<p>The <a href="/areas/canning-vale/">Canning Vale fencing page</a> covers local access, front fences and slat fencing. We also work in <a href="/areas/southern-river/">Southern River</a> and <a href="/areas/gosnells/">Gosnells</a>.</p>
+
+<p>Need a boundary fence quoted in Canning Vale? Call <strong>0404 584 062</strong> or send the details through the <a href="/#contact">quote form</a>.</p>
+    `,
+    faqs: [
+      ['Do you install Colorbond fences in Canning Vale?', 'Yes. We install Colorbond boundary fences, gates and repairs in Canning Vale and nearby suburbs. The fence line and access are measured on site before the quote.'],
+      ['Can you get panels through a narrow side passage?', 'Usually, yes. The panel handling and post positions are planned around the access. Tell us about steps, sheds, taps or tight corners at the quote.'],
+      ['Can you match an existing Colorbond colour?', 'In most cases, yes, subject to the current colour and profile range. A colour name or sample from the existing fence makes the match easier to confirm.'],
+      ['Is removal of the old fence included?', 'Removal and disposal can be included in the quote. The scope is confirmed before work starts so the old fence and any concrete footings are dealt with properly.']
+    ]
+  },
+  {
+    slug: 'colorbond-backyard-fence-southern-river',
+    title: 'Southern River Backyard Colorbond Fence: A Neat Boundary Replacement',
+    seoTitle: 'Colorbond Fence Southern River Project',
+    description: 'A recent Southern River backyard Colorbond fence, with notes on boundary replacement, paving and working around established gardens.',
+    image: 'assets/colorbond-fence-southern-river.jpg',
+    labels: ['Colorbond', 'Southern River', 'Project', 'Fencing'],
+    service: 'colorbond-fencing',
+    date: '2026-12-11',
+    content: `
+<p>This Southern River backyard boundary was finished in dark grey Colorbond, running across the rear of the block and returning down the side. The fence sits above brick paving, with established trees and gardens on the neighbouring side.</p>
+
+<figure class="prose-figure">
+  <img src="/assets/colorbond-fence-southern-river.webp" alt="Dark grey Colorbond backyard boundary fence above brick paving in Southern River" loading="lazy" width="1600" height="1200">
+  <figcaption>The completed backyard boundary run in Southern River.</figcaption>
+</figure>
+
+<h2>Replacing a backyard boundary</h2>
+<p>A backyard fence has to do more than mark the boundary. It provides privacy, keeps pets in and gives the yard a finished edge. When the old fence is at the end of its life, the replacement needs to deal with the existing posts, the ground levels and whatever is growing along the line.</p>
+<p>This run was set out along the rear boundary and down the side return. The panel tops stay level, and the bottom of the fence meets the paving without burying the sheets. The exact height and colour are confirmed at the measure.</p>
+
+<h2>Working around paving and gardens</h2>
+<p>Established gardens and paved areas make a backyard replacement slower than a clear block. Posts still need proper footings, but the digging has to work around paving, roots, irrigation and any services near the line. Plants may need to be tied back or temporarily moved, and the work area is cleaned at the end of the job.</p>
+<p>If the ground slopes or the paving falls away from the house, the fence line and plinth heights need to be set from the actual levels. A straight fence on a sloping yard can otherwise leave a gap at one end or bury the panels at the other.</p>
+
+<h2>Colour and privacy</h2>
+<p>A dark grey Colorbond fence gives a solid privacy screen and a strong contrast against brick paving and green gardens. It suits both older and newer Southern River homes. Check the estate guidelines if the fence faces a street or park, and confirm the colour against the house and roof.</p>
+<p>For a lighter look, a mid-tone or light neutral can make a small yard feel larger. The <a href="/blog/colorbond-colour-guide-perth/">Colorbond colour guide</a> covers the trade-offs.</p>
+
+<h2>What affects the price</h2>
+<p>A standard Colorbond fence is usually quoted in the <strong>$95-$115 per metre</strong> range, depending on height, access, removal, ground conditions and gates. Paving, established gardens and narrow side access can add time. Removal and disposal of the old fence should be included in the written scope if you want it handled.</p>
+<p>See the <a href="/blog/colorbond-fencing-cost-perth/">Colorbond fencing cost guide</a> for what a quote should cover, or try the <a href="/tools/fence-calculator/">fence cost calculator</a> for a planning range.</p>
+
+<h2>More Southern River fencing</h2>
+<p>The <a href="/areas/southern-river/">Southern River fencing page</a> covers local soil, estate guidelines and Colorbond gates. We also work in <a href="/areas/canning-vale/">Canning Vale</a> and <a href="/areas/gosnells/">Gosnells</a>.</p>
+
+<p>Need a backyard fence quoted in Southern River? Call <strong>0404 584 062</strong> or send the details through the <a href="/#contact">quote form</a>.</p>
+    `,
+    faqs: [
+      ['Do you install Colorbond fences in Southern River?', 'Yes. We install Colorbond boundary fences, gates and repairs in Southern River and nearby suburbs. The fence line, access and levels are measured on site before the quote.'],
+      ['Can you fence around established gardens and paving?', 'Yes, with care. Posts still need proper footings, but the work can be planned around paving, roots and plants. Tell us about anything that needs protecting at the quote.'],
+      ['How much does a Colorbond fence cost in Southern River?', 'A standard fence is usually quoted in the $95-$115 per metre range, depending on height, access, removal, ground conditions and gates. The written quote confirms the price for your block.'],
+      ['Do you remove the old fence?', 'Removal and disposal can be included in the quote. The scope is confirmed before work starts so the old fence and any concrete footings are dealt with properly.']
     ]
   }
 ];

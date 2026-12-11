@@ -9,7 +9,7 @@ module.exports = [
     name: 'Southern River',
     postcode: '6110',
     lga: 'City of Gosnells',
-    image: 'assets/project-3.jpg',
+    image: 'assets/colorbond-fence-southern-river.jpg',
     title: 'Colorbond Gates Southern River | Fencing & Gates | Kapil',
     description: 'Colorbond gates and fencing in Southern River. Side, pedestrian and driveway gates built to match your fence. Free measure and written quote. Call 0404 584 062.',
     h1: 'Colorbond Gates & Fencing in Southern River',
@@ -30,6 +30,14 @@ module.exports = [
 <p>If you are looking for a Colorbond gate in Southern River, the opening usually decides the design. Newer estates often have a narrow side passage, while older blocks may have a wider driveway or an awkward corner. We measure the clear opening, check the ground and confirm which way the gate needs to swing before quoting.</p>
 <p>We build Colorbond side access gates, pedestrian gates and double or sliding driveway gates to match the fence. A lockable latch, keyed lock or keypad can be fitted at quote stage. For a side gate used every day, the frame, hinges and latch matter more than the style of the infill panel.</p>
 <p>See our <a href="/services/colorbond-gates/">Colorbond gates service</a> or read the <a href="/blog/colorbond-gate-locks-keypads-perth/">gate locks and keypads guide</a> before choosing hardware.</p>
+
+<h2>Recent Southern River project</h2>
+<p>This backyard boundary run was finished in dark grey Colorbond above brick paving. The fence was set out along the rear boundary and down the side return, with the panel tops kept level and the bottom of the sheets meeting the paving cleanly.</p>
+<figure class="prose-figure">
+  <img src="/assets/colorbond-fence-southern-river.webp" alt="Dark grey Colorbond backyard boundary fence above brick paving in Southern River" loading="lazy" width="1600" height="1200">
+  <figcaption>The completed backyard boundary run in Southern River.</figcaption>
+</figure>
+<p>See the full <a href="/blog/colorbond-backyard-fence-southern-river/">Southern River backyard fence project</a> for the paving and garden notes.</p>
 
 <h2>Soil, levels and winter water</h2>
 <p>Parts of Southern River are low-lying and close to the river and wetlands. In a wet winter, water can sit near the fence line for longer than it does on higher ground. Posts still need proper concrete footings, and the fence should not block the way water drains across the block. If the ground is soft, sloping or holding water, tell us at the measure so the footings and levels are planned for it.</p>
@@ -91,7 +99,7 @@ module.exports = [
     name: 'Canning Vale',
     postcode: '6155',
     lga: 'City of Canning',
-    image: 'assets/double-gate.jpg',
+    image: 'assets/colorbond-boundary-fence-canning-vale.jpg',
     title: 'Fencing Canning Vale | Kapil Construction & Fencing',
     description: 'Colorbond fence replacement, aluminium slat fencing and gates in Canning Vale. Tidy installs, old fence removal and free written quotes.',
     lead: 'Fence replacement and upgrades for Canning Vale homes, including narrow side access, slat front fences and side gates.',
@@ -101,6 +109,14 @@ module.exports = [
 <h2>Replacing a tired Colorbond fence</h2>
 <p>If the original fence is rusting at the base, leaning or has loose posts, a full run replacement is often more economical than patching panel after panel. We check the fence line, the condition of the footings and the access before quoting. Removal and disposal can be included, and the new fence can be set out to the same boundary with fresh posts and concrete.</p>
 <p>See our <a href="/services/colorbond-fencing/">Colorbond fencing service</a> for heights, colours and gate options.</p>
+
+<h2>Recent Canning Vale project</h2>
+<p>This boundary run sits along a narrow side passage, with the new Colorbond line set out to the existing boundary. The finished fence has a straight top line and a clean base above the paving, with the post positions checked before the holes were dug.</p>
+<figure class="prose-figure prose-figure--portrait">
+  <img src="/assets/colorbond-boundary-fence-canning-vale.webp" alt="Dark grey Colorbond boundary fence along a narrow side passage in Canning Vale" loading="lazy" width="1368" height="1824">
+  <figcaption>The completed boundary run along the side passage in Canning Vale.</figcaption>
+</figure>
+<p>Read the full <a href="/blog/colorbond-boundary-fence-canning-vale/">Canning Vale boundary fence project</a> for the access notes and quote details.</p>
 
 <h2>Narrow side access</h2>
 <p>Many Canning Vale homes have a single side passage with a shed, air-conditioner, paving or garden beds along the fence line. A 1.8 metre panel is awkward to carry through a tight passage, and the crew needs room to dig and set posts. Photos of the access at quote stage help us plan the install and avoid surprises on the day.</p>

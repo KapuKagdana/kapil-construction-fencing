@@ -143,6 +143,19 @@ const SERVICES = [
       <p>The details that make a side gate work are not glamorous: a stiff frame, hinges that suit the gate weight, a latch that lines up every time and enough clearance over the paving. Side passages are often narrow, so the gate has to open without scraping bins, taps, air-conditioning units or the house wall. We measure the opening and the swing before the gate is built.</p>
       <p>For a gate that gets constant family use, a spring latch or a self-latching latch is convenient. If the gate needs to be secure, a Colorbond gate with a lockable latch or an integrated keyed lock is the next step. The <a href="/blog/colorbond-gate-locks-keypads-perth/">gate locks and keypads guide</a> explains the differences.</p>
 
+      <h2>Recent side gate installs</h2>
+      <p>These side gates show how the frame, hinge side and latch work together in a narrow passage. Both gates were built to the measured opening and finished to match the fence.</p>
+      <div class="prose-gallery prose-gallery--portrait">
+        <figure>
+          <img src="/assets/colorbond-side-gate-charcoal.webp" alt="Charcoal Colorbond side gate with a black lockable latch between a brick house and a cream fence" loading="lazy" width="1086" height="1448">
+          <figcaption>Charcoal side gate with a black lockable latch, set between the house and a cream fence.</figcaption>
+        </figure>
+        <figure>
+          <img src="/assets/gate.webp" alt="Cream Colorbond side gate with a black latch in a narrow side passage" loading="lazy" width="1200" height="1600">
+          <figcaption>Cream side gate in a narrow passage, with the latch and hinges set clear of the paving.</figcaption>
+        </figure>
+      </div>
+
       <h2>Double and sliding Colorbond driveway gates</h2>
       <p>A double Colorbond driveway gate gives a wide, consistent entrance and can be built to match the boundary fence. Double swing gates need clearance to open, so the driveway layout, slope and parked cars all matter. For a wide opening, a sliding Colorbond gate in Perth is often easier to live with because it does not swing into the driveway.</p>
       <p>Sliding gates need somewhere to travel. Depending on the site, that can be a ground track or a cantilever system that slides clear of the opening. The posts and frame have to be sized for the gate weight and wind load, and the gate needs to close against a solid stop. If you plan to add automation later, tell us at quote stage so the frame and posts are built for it.</p>
