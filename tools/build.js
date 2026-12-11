@@ -166,6 +166,14 @@ const SERVICES = [
       <p>We install Colorbond side gates in Piara Waters and surrounding suburbs. Newer Piara Waters homes often have a narrow side passage, which makes the gate width, swing and hinge side important. A gate that is too wide for the passage, or that binds on the paving, becomes a daily annoyance.</p>
       <p>For families, a lockable latch or keypad on the side gate is a practical way to keep the back yard secure while still letting the household through. Check any estate colour or front fence guidelines before ordering. See our <a href="/areas/piara-waters/">Piara Waters fencing page</a> for local notes.</p>
 
+      <h2>Colorbond gates in Southern River, Como and Piara Waters</h2>
+      <p>Local access, estate rules and the age of the fencing change what works from suburb to suburb. These local pages cover the gate options and common site issues in more detail:</p>
+      <ul>
+        <li><a href="/areas/southern-river/">Colorbond gates in Southern River</a> — narrow side access, newer estates and colour matching.</li>
+        <li><a href="/areas/como/">Colorbond gates in Como</a> — older blocks, tight side passages and front fence rules.</li>
+        <li><a href="/areas/piara-waters/">Colorbond gates and fencing in Piara Waters</a> — family blocks, side access and estate guidelines.</li>
+      </ul>
+
       <h2>How we install a gate</h2>
       <ol>
         <li>Measure the opening, check the ground and confirm the swing or slide direction.</li>
@@ -194,6 +202,7 @@ const SERVICES = [
       ['What is the difference between a side access gate and a pedestrian gate?', 'They are usually the same kind of walk-through gate. "Side access" describes the gate into the side passage of the house; "pedestrian" describes a gate for people rather than vehicles. Side gates are sometimes wider to clear bins.'],
       ['Can you build a double or sliding Colorbond driveway gate?', 'Yes, subject to the opening width, clearance, gate weight and posts. Sliding gates suit wide driveways where a swing gate would be in the way.'],
       ['Can you match my existing Colorbond colour?', 'In most cases, yes, subject to the current colour and profile range. A colour name or sample from the existing fence makes the match easier to confirm.'],
+      ['Do you install Colorbond gates in Southern River and Como?', 'Yes. We install Colorbond side, pedestrian and driveway gates in Southern River, Como, Piara Waters and across Perth. The local pages cover access, estate rules and common gate types.'],
       ['Do you install gates in Piara Waters?', 'Yes. We install Colorbond side, pedestrian and driveway gates in Piara Waters and across Southern River, Gosnells, Canning Vale, Harrisdale, Armadale, Byford, Bayswater, Como and nearby Perth suburbs.']
     ]
   },
@@ -979,7 +988,7 @@ function areaPage(area) {
     schema: schema(pageSchema)
   }) + pageHero({
     eyebrow: `Service area · ${area.lga}`,
-    h1: `Fencing in ${area.name}`,
+    h1: area.h1 || `Fencing in ${area.name}`,
     lead: area.lead,
     image: area.image,
     crumbs

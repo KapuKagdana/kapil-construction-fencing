@@ -10,9 +10,10 @@ module.exports = [
     postcode: '6110',
     lga: 'City of Gosnells',
     image: 'assets/project-3.jpg',
-    title: 'Fencing Southern River | Kapil Construction & Fencing',
-    description: 'Colorbond, aluminium slat fencing and gates in Southern River. Boundary fences, side gates and repairs from a local team. Free measure and written quote.',
-    lead: 'Local fencing and outdoor construction for Southern River homes, from full boundary runs to slat screens and side gates.',
+    title: 'Colorbond Gates Southern River | Fencing & Gates | Kapil',
+    description: 'Colorbond gates and fencing in Southern River. Side, pedestrian and driveway gates built to match your fence. Free measure and written quote. Call 0404 584 062.',
+    h1: 'Colorbond Gates & Fencing in Southern River',
+    lead: 'Colorbond gates, boundary fencing and repairs for Southern River homes, including narrow side access and estate colour matching.',
     body: `
 <p>Southern River is our home patch. The suburb mixes established family homes with newer estates, so the fencing work varies just as much: long boundary replacements on older blocks, new side gates on recent builds, slat screens around courtyards and repairs after winter weather.</p>
 
@@ -25,6 +26,11 @@ module.exports = [
   <li><strong>Repairs:</strong> leaning posts, storm damage and damaged panels. See <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a>.</li>
 </ul>
 
+<h2>Colorbond gates in Southern River</h2>
+<p>If you are looking for a Colorbond gate in Southern River, the opening usually decides the design. Newer estates often have a narrow side passage, while older blocks may have a wider driveway or an awkward corner. We measure the clear opening, check the ground and confirm which way the gate needs to swing before quoting.</p>
+<p>We build Colorbond side access gates, pedestrian gates and double or sliding driveway gates to match the fence. A lockable latch, keyed lock or keypad can be fitted at quote stage. For a side gate used every day, the frame, hinges and latch matter more than the style of the infill panel.</p>
+<p>See our <a href="/services/colorbond-gates/">Colorbond gates service</a> or read the <a href="/blog/colorbond-gate-locks-keypads-perth/">gate locks and keypads guide</a> before choosing hardware.</p>
+
 <h2>Soil, levels and winter water</h2>
 <p>Parts of Southern River are low-lying and close to the river and wetlands. In a wet winter, water can sit near the fence line for longer than it does on higher ground. Posts still need proper concrete footings, and the fence should not block the way water drains across the block. If the ground is soft, sloping or holding water, tell us at the measure so the footings and levels are planned for it.</p>
 
@@ -35,10 +41,12 @@ module.exports = [
 <p>We also work in <a href="/areas/gosnells/">Gosnells</a>, <a href="/areas/canning-vale/">Canning Vale</a> and <a href="/areas/harrisdale/">Harrisdale</a>. See all <a href="/areas/">service areas</a>.</p>
 `,
     faqs: [
-      ['Do you charge for a quote in Southern River?', 'No. We measure on site and give you a written quote with the scope and inclusions. There is no charge and no obligation.'],
+      ['Do you install Colorbond gates in Southern River?', 'Yes. We build Colorbond side, pedestrian and driveway gates in Southern River, including custom widths and infill panels. We measure the opening and confirm the swing before quoting.'],
+      ['How much does a Colorbond gate cost in Southern River?', 'A standard installed gate is usually in the $750–1,350 range, depending on the width, frame, hardware and access. The written quote confirms the price for your opening.'],
       ['Can you match the fence colour used by the estate?', 'In most cases, yes, subject to the current colour and profile range. Tell us the estate colour or guideline at the quote.'],
       ['Do you remove the old fence?', 'Yes, removal and disposal can be included in the quote. We confirm what is being removed before work starts.'],
-      ['How long does a Southern River fence take?', 'A straightforward run is often a one-day job. Length, access, removal, slopes and gates can add time. The quote sets out the expected timeframe.']
+      ['How long does a Southern River fence take?', 'A straightforward run is often a one-day job. Length, access, removal, slopes and gates can add time. The quote sets out the expected timeframe.'],
+      ['Do you charge for a quote in Southern River?', 'No. We measure on site and give you a written quote with the scope and inclusions. There is no charge and no obligation.']
     ],
     nearby: ['gosnells', 'canning-vale', 'harrisdale']
   },
@@ -156,20 +164,22 @@ module.exports = [
     postcode: '6112',
     lga: 'City of Armadale',
     image: 'assets/slat-gate.jpg',
-    title: 'Colorbond Fencing & Gates Piara Waters | Kapil',
-    description: 'Colorbond boundary fences, side gates and slat screens for Piara Waters homes. Family-friendly, low-maintenance fencing with free quotes.',
-    lead: 'Low-maintenance fencing, slat screens and Colorbond side gates for Piara Waters families and newer homes.',
+    title: 'Colorbond Fencing & Gates Piara Waters | Kapil Construction',
+    description: 'Colorbond fencing and gates in Piara Waters. Boundary fences, side and pedestrian gates, slat screens and free written quotes.',
+    h1: 'Colorbond Fencing & Gates in Piara Waters',
+    lead: 'Colorbond fencing and gates for Piara Waters families, including side access, narrow passages and estate colour matching.',
     body: `
 <p>Piara Waters is a young, family-oriented suburb with a lot of newer housing. Fencing here often has to do several jobs at once: keep the yard private, screen a side passage, secure the back yard and stand up to kids, pets and Perth weather without much maintenance.</p>
 
 <h2>Family fencing that works</h2>
 <p>With busy households, the fence has to be secure and easy to live with. A solid Colorbond boundary keeps pets in and the yard private, while a slat screen can break the wind without closing off the patio. The gate is the part used every day, so we set the hinge side, clearance and latch around the way the family moves through the side passage.</p>
 
-<h2>Colorbond for privacy and security</h2>
-<p>A solid Colorbond boundary gives privacy, keeps pets in and needs very little upkeep. On a newer block, the key is getting the posts and footings right and setting the fence out neatly against the house, shed and paving. See <a href="/services/colorbond-fencing/">Colorbond fencing</a>.</p>
+<h2>Colorbond fencing in Piara Waters</h2>
+<p>Colorbond fencing in Piara Waters usually means a solid boundary that gives privacy, keeps pets in and needs very little upkeep. On a newer block, the key is getting the posts and footings right and setting the fence out neatly against the house, shed and paving. See <a href="/services/colorbond-fencing/">Colorbond fencing</a>.</p>
+<p>As an indicative guide, Colorbond fencing is usually $95–115 per metre installed, and a standard gate is $750–1,350. The site measure confirms the rate for your fence line, access and gate opening.</p>
 
-<h2>Colorbond side gates and screens</h2>
-<p>Colorbond side gate installation in Piara Waters often comes down to the side passage: it can be narrow, paved and used every day for bins, bikes and the clothesline. A gate built to the measured opening, with the right hinge side and clearance, keeps the passage usable and the back yard secure. We build matching pedestrian gates, custom widths and infill panels to close gaps against the house or a pier. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
+<h2>Colorbond gates in Piara Waters</h2>
+<p>For a Colorbond gate in Piara Waters, the side passage usually sets the brief: it can be narrow, paved and used every day for bins, bikes and the clothesline. A gate built to the measured opening, with the right hinge side and clearance, keeps the passage usable and the back yard secure. We build matching pedestrian gates, custom widths and infill panels to close gaps against the house or a pier. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
 <p>For security, a lockable latch or a keypad lock can be fitted at quote stage. The gate frame needs to suit the hardware, and the gate has to stay aligned so the latch works. See the <a href="/blog/colorbond-gate-locks-keypads-perth/">gate locks and keypads guide</a>.</p>
 <p>Aluminium slat fencing works well for bin areas, side passages and small courtyards where a solid wall would feel heavy. It can be matched with a slat gate, including a gate wide enough for bins or a trailer. See <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a>.</p>
 
@@ -183,10 +193,12 @@ module.exports = [
 <p>We also work in <a href="/areas/harrisdale/">Harrisdale</a>, <a href="/areas/southern-river/">Southern River</a> and <a href="/areas/armadale/">Armadale</a>. See all <a href="/areas/">service areas</a>.</p>
 `,
     faqs: [
-      ['What is the best fence for a family home?', 'Colorbond is the usual choice for privacy and security, while aluminium slat fencing suits courtyards and screens. The gate and latch matter as much as the fence.'],
+      ['Do you install Colorbond fencing in Piara Waters?', 'Yes. We install Colorbond boundary, side and front fencing in Piara Waters, including removal and disposal of the old fence where needed. See our <a href="/services/colorbond-fencing/">Colorbond fencing service</a>.'],
+      ['Do you install Colorbond gates in Piara Waters?', 'Yes. We measure the side passage, build the gate to the opening and fit a latch, lock or keypad to suit. We also build pedestrian and driveway gates.'],
+      ['How much does Colorbond fencing cost in Piara Waters?', 'As an indicative guide, Colorbond fencing is usually $95–115 per metre installed, and a standard gate is $750–1,350. The site measure and written quote confirm the price for your block.'],
+      ['Can you match the estate colour in Piara Waters?', 'In most cases, yes, subject to the current colour and profile range. Tell us the estate colour or guideline at the quote.'],
       ['Can you build a gate wide enough for bins?', 'Yes. We measure the side passage and build the gate to suit the clear opening, including wider gates for bins or a trailer.'],
-      ['How private is slat fencing?', 'It depends on the slat width and gap. A wide slat with a small gap gives much more privacy than a narrow slat with a large gap.'],
-      ['Do you install Colorbond side gates in Piara Waters?', 'Yes. We measure the side passage, build the gate to the opening and fit a latch, lock or keypad to suit. See our <a href="/services/colorbond-gates/">Colorbond gates service</a> for details.']
+      ['How private is slat fencing?', 'It depends on the slat width and gap. A wide slat with a small gap gives much more privacy than a narrow slat with a large gap.']
     ],
     nearby: ['harrisdale', 'southern-river', 'armadale']
   },
@@ -268,17 +280,19 @@ module.exports = [
     postcode: '6152',
     lga: 'City of South Perth',
     image: 'assets/project-3.jpg',
-    title: 'Fencing Como | Colorbond, Slat & Gates | Kapil',
-    description: 'Colorbond fencing, aluminium slat screens and gates in Como. Boundary replacements, side access gates and repairs. Free measure and written quote.',
-    lead: 'Fencing and gate work for Como’s older homes, narrow side access and riverside blocks.',
+    title: 'Colorbond Gates Como | Fencing & Gates | Kapil Construction',
+    description: 'Colorbond gates and fencing in Como. Side access, pedestrian and driveway gates, plus boundary fence replacement. Free measure and written quote.',
+    h1: 'Colorbond Gates & Fencing in Como',
+    lead: 'Colorbond gates, boundary fencing and repairs for Como’s older homes, narrow side access and riverside blocks.',
     body: `
 <p>Como sits between the Canning River and the city, with a mix of older character homes, renovated houses and small apartment developments. Fencing here often has to solve a practical problem first: a narrow side passage, a boundary that has moved with age, or a front fence that needs to look right from the street.</p>
 
 <h2>Boundary fencing on established blocks</h2>
 <p>Many Como fences are reaching the end of their life. Rusted bases, leaning posts and patched panels are common, and a full run replacement is often tidier than repairing the same fence every year. We check the boundary, the condition of the footings and the access before quoting, and removal of the old fence can be included. A Colorbond boundary gives solid privacy with very little maintenance. See <a href="/services/colorbond-fencing/">Colorbond fencing</a>.</p>
 
-<h2>Side access and gates</h2>
-<p>Older Como blocks can have tight side passages, established gardens and services close to the fence line. A gate that is built to the measured opening, with the right hinge side and clearance, keeps the passage usable for bins, bikes and garden equipment. We build Colorbond side and pedestrian gates with lockable latches, keyed locks or keypads. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
+<h2>Colorbond gates in Como</h2>
+<p>For a Colorbond gate in Como, the side passage usually sets the brief. Older blocks can have a tight opening, established gardens and services close to the fence line. We measure the clear opening and the swing, then build the gate to suit the passage and the way it is used.</p>
+<p>We build Colorbond side access, pedestrian and driveway gates with lockable latches, keyed locks or keypads. A gate that is too wide, or that swings into a bin or air-conditioner, becomes a daily frustration. The frame, hinges and latch are chosen for the gate width and weight. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
 
 <h2>Front fences and street presentation</h2>
 <p>A front fence changes the way a Como home sits on the street. Aluminium slat fencing keeps the front light and modern, while a low Colorbond or rendered wall can provide more privacy. Front fence height, setback and corner sightlines are controlled by the City of South Perth, so check the current requirements before ordering. See <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a>.</p>
@@ -290,8 +304,10 @@ module.exports = [
 <p>We also work in <a href="/areas/victoria-park/">Victoria Park</a>, <a href="/areas/applecross/">Applecross</a> and <a href="/areas/booragoon/">Booragoon</a>. See all <a href="/areas/">service areas</a>.</p>
 `,
     faqs: [
+      ['Do you install Colorbond gates in Como?', 'Yes. We build Colorbond side access, pedestrian and driveway gates in Como, including custom widths and infill panels. We measure the opening and confirm the swing before quoting.'],
+      ['How much does a Colorbond gate cost in Como?', 'A standard installed gate is usually in the $750–1,350 range, depending on the width, frame, hardware and access. The written quote confirms the price for your opening.'],
+      ['Can you build a gate for a narrow Como side passage?', 'Yes. We measure the clear opening and the swing, then build the gate to suit the passage, bins and any services along the fence line.'],
       ['Do you install Colorbond fencing in Como?', 'Yes. We install Colorbond boundary, side and front fences in Como, including removal and disposal of the old fence where needed.'],
-      ['Can you work with narrow side access?', 'Yes. We plan panel handling, post positions and gate swing around the access. Photos at quote stage help us confirm the approach.'],
       ['Do I need approval for a front fence in Como?', 'Front fence rules vary by height, location and council. Check with the City of South Perth before ordering, especially on a corner block.'],
       ['Can you replace just the gate?', 'Often, yes, if the fence and posts are sound. We assess the gate and quote a replacement or a full run.']
     ],
