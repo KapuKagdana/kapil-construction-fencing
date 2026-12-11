@@ -2,26 +2,26 @@
 
 **Live site:** https://kapilconstruction.com.au/
 
-Static website for Kapil Construction and Fencing (Southern River, Perth
-south-east). It includes a homepage, seven service pages, thirteen fencing guides,
-seven suburb pages, a fence cost calculator, an about page and a privacy policy.
+Static website for Kapil Construction and Fencing (Southern River, Perth). It
+includes a homepage, five service pages, thirteen fencing guides, fifteen suburb
+pages, a fence cost calculator, an about page and a privacy policy.
 
 ## Pages
 
 ```
 index.html                              Homepage
 services/index.html                     Services overview
-services/<service>/index.html           Seven service pages
+services/<service>/index.html           Five service pages
 blog/index.html                         Blog index
 blog/<article>/index.html               Thirteen fencing guides
 areas/index.html                        Service-area overview
-areas/<suburb>/index.html               Seven suburb pages
+areas/<suburb>/index.html               Fifteen suburb pages
 tools/fence-calculator/index.html       Interactive cost calculator
 about/index.html                        About the business
 privacy/index.html                      Privacy policy
 404.html                                Custom not-found page
 feed.xml                                RSS feed for the guides
-sitemap.xml                             Search engine sitemap (34 URLs)
+sitemap.xml                             Search engine sitemap (40 URLs)
 robots.txt                              Crawler rules
 llms.txt                                Summary for AI search tools
 <indexnow-key>.txt                      IndexNow verification key
@@ -35,9 +35,9 @@ The service, guide and suburb pages are generated. Edit the copy in `tools/`
 and rebuild; do not edit the generated HTML directly.
 
 - `tools/build.js` — page templates, service copy, calculator and sitemap
-- `tools/articles.js` — the original four guide drafts
-- `tools/guides.js` - nine additional long-form guides
-- `tools/areas.js` — seven suburb pages
+- `tools/articles.js` — three original guide drafts
+- `tools/guides.js` — ten additional long-form guides
+- `tools/areas.js` — fifteen suburb pages
 - `tools/images.js` — generates WebP versions of the project photos
 - `tools/check.js` — link, schema, canonical and sitemap checker
 
@@ -89,7 +89,7 @@ filled in. The privacy policy explains the analytics and enquiry handling.
 - One `h1` per page, descriptive titles and meta descriptions.
 - JSON-LD: `HomeAndConstructionBusiness`, `Service`, `FAQPage`,
   `BreadcrumbList`, `BlogPosting`, `AboutPage`, `WebPage` and `WebSite`.
-- 34 URLs in `sitemap.xml`; submit the sitemap in Google Search Console.
+- 40 URLs in `sitemap.xml`; submit the sitemap in Google Search Console.
 - `feed.xml` for RSS readers and syndication.
 - `llms.txt` for AI search and answer engines.
 - WebP project photos with JPG originals kept for social sharing.
@@ -154,7 +154,7 @@ everywhere. Do not publish the home address.
 
 ## Business details
 
-- Service area: Southern River and Perth’s south-east. The home address is not
+- Service area: Southern River and across Perth. The home address is not
   published.
 - Phone: 0404 584 062
 - Email: k864057052@icloud.com

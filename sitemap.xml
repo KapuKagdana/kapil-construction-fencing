@@ -31,18 +31,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kapilconstruction.com.au/services/pool-fencing/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kapilconstruction.com.au/services/gates-automation/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://kapilconstruction.com.au/services/boundary-fencing-repairs/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
@@ -103,6 +91,54 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://kapilconstruction.com.au/areas/como/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kapilconstruction.com.au/areas/victoria-park/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kapilconstruction.com.au/areas/bayswater/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kapilconstruction.com.au/areas/balcatta/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kapilconstruction.com.au/areas/applecross/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kapilconstruction.com.au/areas/booragoon/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kapilconstruction.com.au/areas/bull-creek/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kapilconstruction.com.au/areas/leeming/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://kapilconstruction.com.au/blog/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
@@ -115,13 +151,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://kapilconstruction.com.au/blog/colorbond-vs-aluminium-fencing-perth/</loc>
+    <loc>https://kapilconstruction.com.au/blog/colorbond-fence-bayswater-monument-trimdek/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://kapilconstruction.com.au/blog/pool-fencing-safety-checklist-wa/</loc>
+    <loc>https://kapilconstruction.com.au/blog/colorbond-vs-aluminium-fencing-perth/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

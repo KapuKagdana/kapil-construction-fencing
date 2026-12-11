@@ -44,7 +44,7 @@ module.exports = [
     <tr><td>Old fence removal</td><td>Timber, steel, concrete footings and green waste all take time and tip fees to remove.</td></tr>
     <tr><td>Ground conditions</td><td>Rock, roots, buried concrete and unstable soil can add digging time or require different footings.</td></tr>
     <tr><td>Corners, steps and slopes</td><td>Each corner, step or rake needs extra cutting and setting out. Sloping blocks are slower than flat runs.</td></tr>
-    <tr><td>Gates</td><td>A wide driveway gate needs a stronger frame and posts than a pedestrian gate, especially if automation is planned.</td></tr>
+    <tr><td>Gates</td><td>A wide driveway gate needs a stronger frame and posts than a pedestrian gate.</td></tr>
     <tr><td>Colour and profile</td><td>Some colours and profiles cost more or have different availability. Estate guidelines can also limit the choice.</td></tr>
     <tr><td>Retaining and drainage</td><td>If the fence line needs a retaining wall or drainage work, that is a separate scope and should be quoted separately.</td></tr>
   </tbody>
@@ -53,7 +53,7 @@ module.exports = [
 <h2>How to compare fencing quotes properly</h2>
 <ol>
   <li><strong>Check the specification.</strong> Height, colour, profile, post spacing and gate size should match across quotes.</li>
-  <li><strong>Check what is excluded.</strong> Removal, disposal, retaining, permits, electrical work for automation and painting are common exclusions.</li>
+  <li><strong>Check what is excluded.</strong> Removal, disposal, retaining, permits and painting are common exclusions.</li>
   <li><strong>Ask who is doing the work.</strong> Is the person quoting the same person installing, or is the job subcontracted?</li>
   <li><strong>Ask about warranty and defects.</strong> Get the warranty terms in writing, including what happens if a post moves or a panel is damaged.</li>
   <li><strong>Do not choose on price alone.</strong> The cheapest quote often leaves out removal, uses fewer posts or cuts corners on footings. Those shortcuts show up later.</li>
@@ -64,7 +64,7 @@ module.exports = [
   <li>The approximate fence length, or the property plan if you have one.</li>
   <li>Any boundary survey or pegs, especially if the fence line is unclear.</li>
   <li>Photos of the old fence, access and any problem areas.</li>
-  <li>A rough idea of gate positions and whether automation is planned.</li>
+  <li>A rough idea of where the gates will sit and which way they need to open.</li>
   <li>Any estate or council guidelines you have received.</li>
 </ul>
 
@@ -82,23 +82,22 @@ module.exports = [
     slug: 'fence-height-rules-wa',
     title: "Fence Height Rules in WA: A Homeowner's Guide",
     seoTitle: 'Fence Height Rules WA',
-    description: 'A practical guide to fence height rules in Western Australia, including boundary fences, front fences, corner blocks, retaining walls and pool barriers.',
+    description: 'A practical guide to fence height rules in Western Australia, including boundary fences, front fences, corner blocks, retaining walls and approvals.',
     image: 'assets/project-4.jpg',
     labels: ['Fencing', 'Rules', 'WA', 'Boundary'],
     service: 'boundary-fencing-repairs',
     date: '2026-12-09',
     content: `
-<p>Fence height is one of the most common reasons a fencing project gets held up. The rules are not the same for every block, and the number that applies to a side boundary may not apply to a front fence, a corner block or a pool barrier.</p>
+<p>Fence height is one of the most common reasons a fencing project gets held up. The rules are not the same for every block, and the number that applies to a side boundary may not apply to a front fence, a corner block or a fence above a retaining wall.</p>
 
 <p>This is general information for WA homeowners, not legal or planning advice. Always confirm the current requirements with your local council or a registered certifier before you order materials or start work.</p>
 
-<h2>Three sets of rules can apply</h2>
+<h2>Two sets of rules can apply</h2>
 <ol>
   <li><strong>Council planning and building rules.</strong> These cover fence height, location, corner sightlines and sometimes materials.</li>
   <li><strong>Estate or developer guidelines.</strong> Newer estates often have design covenants that set fence heights, colours and materials.</li>
-  <li><strong>Pool barrier rules.</strong> A pool fence has its own safety requirements, including height, gaps and self-closing gates.</li>
 </ol>
-<p>A fence can meet one set of rules and still fail another. Check all three before you commit.</p>
+<p>A fence can meet one set of rules and still fail another. Check both before you commit.</p>
 
 <h2>Side and rear boundary fences</h2>
 <p>Many WA councils use <strong>1.8 metres</strong> as a common threshold for side and rear boundary fences, but this is not universal. Some areas have different limits, and a taller fence may need approval. The way height is measured can also matter, especially where the ground slopes or a retaining wall changes the level.</p>
@@ -107,10 +106,6 @@ module.exports = [
 <h2>Front fences and corner blocks</h2>
 <p>Front fences are usually treated differently from side and rear fences. Many councils apply a lower height limit to front boundaries, and corner blocks often have sightline requirements so drivers can see approaching traffic. A solid front fence that looks fine on a plan can create a visibility problem at the corner.</p>
 <p>If your property is on a corner or a busy road, confirm the requirements before choosing a height and material.</p>
-
-<h2>Pool fences</h2>
-<p>In Western Australia, a pool barrier is generally required to be at least <strong>1.2 metres</strong> high, with no climbable footholds and gaps small enough to prevent a young child getting through. The gate must self-close and self-latch. Pool barrier rules are safety rules, not just planning rules, and they can be checked at inspection.</p>
-<p>See our <a href="/services/pool-fencing/">pool fencing service</a> and <a href="/blog/pool-fencing-safety-checklist-wa/">pool fence safety checklist</a> for more detail.</p>
 
 <h2>Retaining walls and sloping ground</h2>
 <p>Height is usually measured from the ground level at the base of the fence. On a sloping block, that can mean the fence looks much taller from the low side. A retaining wall can also change the effective height and may need its own approval or engineering.</p>
@@ -125,13 +120,13 @@ module.exports = [
   <li>Check your council's current fence rules for your address.</li>
   <li>Check estate or developer design guidelines.</li>
   <li>Confirm the boundary line and ground levels.</li>
-  <li>Check pool barrier requirements if the fence forms part of a pool area.</li>
+  <li>Check any retaining wall or drainage requirements.</li>
   <li>Put the agreed height and style in the written quote.</li>
 </ul>
 <p>We measure the fence line and flag the things that need checking, but the approval responsibility stays with the property owner. If you are ready to price the job, see our <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a> service.</p>
     `,
     faqs: [
-      ['Is 1.8m the maximum fence height in WA?', 'Many councils use 1.8m as a common threshold for side and rear fences, but it is not universal. Front fences, corner blocks, estates and pool barriers can have different rules. Confirm with your council.'],
+      ['Is 1.8m the maximum fence height in WA?', 'Many councils use 1.8m as a common threshold for side and rear fences, but it is not universal. Front fences, corner blocks and estates can have different rules. Confirm with your council.'],
       ['Do I need approval for a front fence?', 'Often yes, depending on height, location and council requirements. Corner blocks may also have sightline rules. Check before ordering.'],
       ['Does a retaining wall count towards fence height?', 'It can affect the effective height and may need separate approval or engineering. Get the retaining and fencing scopes checked together.'],
       ['Who is responsible for checking fence rules?', 'The property owner should confirm the current requirements with their council or certifier. A fencer can flag likely issues but does not issue approvals.']
@@ -184,7 +179,7 @@ module.exports = [
 <h2>What if the neighbour will not agree?</h2>
 <p>If you cannot reach an agreement, get advice on your rights and the correct process under the Dividing Fences Act. Do not rely on a verbal assumption that the neighbour will pay later. A fencing contractor can quote and install the work, but cannot decide a legal cost-sharing dispute.</p>
 
-<p>We install new boundary fences, replacement panels and gates across Southern River and Perth's south-east. See our <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a> service, or read <a href="/blog/colorbond-fencing-cost-perth/">what affects the cost of a Colorbond fence</a> before you compare quotes.</p>
+<p>We install new boundary fences, replacement panels and gates across Southern River and Perth. See our <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a> service, or read <a href="/blog/colorbond-fencing-cost-perth/">what affects the cost of a Colorbond fence</a> before you compare quotes.</p>
     `,
     faqs: [
       ['Does my neighbour have to pay half of a new fence?', 'Not automatically. Cost sharing depends on the circumstances and the Dividing Fences Act process. Get advice if you cannot agree.'],
@@ -239,7 +234,7 @@ module.exports = [
 </ul>
 
 <h2>Resale and long-term appeal</h2>
-<p>Neutral colours are usually the safest choice for resale because they suit more buyers and landscaping styles. A strong colour can look great, but it narrows the pool of people who will love it. If you plan to sell in the next few years, choose a colour that works with the house rather than a trend.</p>
+<p>Neutral colours are usually the safest choice for resale because they suit more buyers and landscaping styles. A strong colour can look great, but it narrows the range of people who will love it. If you plan to sell in the next few years, choose a colour that works with the house rather than a trend.</p>
 
 <p>We install Colorbond fencing in the colour and profile agreed at the quote. See our <a href="/services/colorbond-fencing/">Colorbond fencing service</a>, or compare materials in <a href="/blog/colorbond-vs-aluminium-fencing-perth/">Colorbond vs aluminium fencing</a>.</p>
     `,
@@ -254,7 +249,7 @@ module.exports = [
     slug: 'sloping-block-fencing-perth',
     title: 'Fencing a Sloping Block in Perth: Options and What to Expect',
     seoTitle: 'Fencing a Sloping Block Perth',
-    description: 'How fencing works on a sloping block in Perth, including stepped versus raked fences, retaining walls, pool barriers and access.',
+    description: 'How fencing works on a sloping block in Perth, including stepped versus raked fences, retaining walls, drainage and access.',
     image: 'assets/project-4.jpg',
     labels: ['Fencing', 'Sloping Blocks', 'Perth', 'Boundary'],
     service: 'boundary-fencing-repairs',
@@ -267,6 +262,7 @@ module.exports = [
 <h2>Stepped fences</h2>
 <p>A stepped fence is built in level sections, with each section dropping or rising at a post. It is the most common approach for Colorbond boundary fencing on a slope. The panels stay square and the fence line follows the ground in a series of steps.</p>
 <p>Stepping can look neat, but the size of the step matters. Large steps can leave gaps at the bottom or make the fence look uneven. The installer should set out the steps so the fence looks balanced from both sides.</p>
+<p>See how this works in practice in our <a href="/blog/colorbond-fence-bayswater-monument-trimdek/">Bayswater Monument Trimdek project</a>, where stepped panels and multiple plinth heights follow a sloping side passage.</p>
 
 <h2>Raked or sloped fences</h2>
 <p>A raked fence follows the slope continuously, with the top and bottom of the panels running parallel to the ground. It can look smoother than a stepped fence on a gentle slope, but it needs more careful cutting and framing. Aluminium slat fencing can also be raked or stepped.</p>
@@ -276,12 +272,8 @@ module.exports = [
 <p>If the ground level changes sharply, a retaining wall may be needed before the fence. The retaining wall holds the soil, and the fence sits above or behind it. Do not assume the fence posts can do the retaining work — they are not designed for it.</p>
 <p>Retaining walls may need engineering or approval depending on height and location. Get the retaining scope quoted and checked separately from the fence.</p>
 
-<h2>Pool fencing on a slope</h2>
-<p>Pool barriers have strict requirements for height and gaps. On a slope, the gap under the fence can change along the run, and a gate can swing differently. The barrier must still work from every position, and climbable objects must be kept away.</p>
-<p>If the pool area is on a slope, plan the barrier and retaining together. See our <a href="/services/pool-fencing/">pool fencing service</a> for the safety requirements.</p>
-
 <h2>Drainage and water flow</h2>
-<p>A fence can change how water moves across a block. If the fence line blocks a natural flow path, water can pool against the fence or run into a neighbour's property. Check the drainage before work starts, especially on a sloping block.</p>
+<p>A fence can change how water moves across a block. If the fence line blocks a natural flow path, water can collect against the fence or run into a neighbour's property. Check the drainage before work starts, especially on a sloping block.</p>
 <p>Weep holes, ag drains and garden levels may need to be adjusted. This is easier to plan before the fence is built than to fix afterwards.</p>
 
 <h2>Access and material handling</h2>
@@ -294,8 +286,7 @@ module.exports = [
   <li>Whether the fence is stepped, raked or a combination</li>
   <li>Retaining, drainage and ground conditions</li>
   <li>Access and room to move materials</li>
-  <li>Gate positions and automation</li>
-  <li>Pool barrier requirements if applicable</li>
+  <li>Gate positions and clearance</li>
 </ul>
 
 <p>We measure the slope, talk through the options and quote the fence and any retaining separately. See our <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a> service or read <a href="/blog/fence-height-rules-wa/">fence height rules in WA</a> before you order.</p>
@@ -344,7 +335,7 @@ module.exports = [
 <ul>
   <li>Walk the fence line and check the height, colour and finish.</li>
   <li>Open and close the gate. Check the latch, hinges and clearance.</li>
-  <li>Look for gaps at the bottom, especially on a slope or pool barrier.</li>
+  <li>Look for gaps at the bottom, especially on a slope.</li>
   <li>Check that the site is clean and old materials are removed.</li>
   <li>Ask for care instructions and warranty information.</li>
   <li>Keep the quote, invoice and any photos.</li>
@@ -352,9 +343,9 @@ module.exports = [
 
 <h2>After installation</h2>
 <p>Keep heavy loads and vehicles away from new posts until the concrete has cured. Wash the fence occasionally, check the fixings and test the gate. If something moves or a latch stops working, contact the installer before trying to fix it yourself.</p>
-<p>For pool fencing, test the gate monthly and keep climbable objects away from the barrier. See the <a href="/blog/pool-fencing-safety-checklist-wa/">pool fence safety checklist</a>.</p>
+<p>Test the gate monthly, keep the latch clear of sand and garden waste, and check the hinges for wear. A gate that drags or misses the latch should be adjusted before the hardware wears further.</p>
 
-<p>We measure, quote and install fencing across Southern River and Perth's south-east. See our <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a> service, or read <a href="/blog/preparing-property-for-new-fence/">how to prepare your property for a new fence</a>.</p>
+<p>We measure, quote and install fencing across Southern River and Perth. See our <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a> service, or read <a href="/blog/preparing-property-for-new-fence/">how to prepare your property for a new fence</a>.</p>
     `,
     faqs: [
       ['Do I need to be home on installation day?', 'Not necessarily, but someone should be available to confirm access, services and the scope. If you cannot be there, leave clear instructions and a contact number.'],
@@ -367,7 +358,7 @@ module.exports = [
     slug: 'best-fence-for-privacy-perth',
     title: 'Best Fence for Privacy in Perth: Colorbond, Slat or Timber?',
     seoTitle: 'Best Privacy Fence Perth',
-    description: 'Compare Colorbond, aluminium slat, timber and glass fencing for privacy in Perth, including noise, airflow, maintenance and cost.',
+    description: 'Compare Colorbond, aluminium slat and timber fencing for privacy in Perth, including noise, airflow, maintenance and cost.',
     image: 'assets/slat-gate.jpg',
     labels: ['Privacy', 'Fencing', 'Perth', 'Comparison'],
     service: 'colorbond-fencing',
@@ -390,9 +381,6 @@ module.exports = [
 <h2>Timber: good privacy, more maintenance</h2>
 <p>Timber fencing can provide solid privacy and a natural look. In Perth's sun, it needs oiling or staining and can warp, split or fade. It is a good option if you like the look and are prepared to maintain it. For a low-maintenance fence, Colorbond or aluminium is usually the better long-term choice.</p>
 
-<h2>Glass: not a privacy fence</h2>
-<p>Glass pool fencing is chosen for visibility and safety, not privacy. If you want to screen a pool area from neighbours, glass alone will not do it. You can combine glass with a solid or slat screen, but plan the barrier and the privacy screen together.</p>
-
 <h2>Comparison</h2>
 <table>
   <thead>
@@ -402,7 +390,6 @@ module.exports = [
     <tr><td>Colorbond</td><td>High</td><td>Low</td><td>Low</td><td>Boundary privacy and noise</td></tr>
     <tr><td>Aluminium slat</td><td>Medium to high</td><td>Medium</td><td>Low</td><td>Courtyards, front fences and modern homes</td></tr>
     <tr><td>Timber</td><td>High</td><td>Low</td><td>Medium to high</td><td>Natural look with maintenance</td></tr>
-    <tr><td>Glass</td><td>Low</td><td>High</td><td>Low to medium</td><td>Pool safety with visibility</td></tr>
   </tbody>
 </table>
 
@@ -427,7 +414,7 @@ module.exports = [
     slug: 'fencing-a-new-build-perth',
     title: 'Fencing a New Build in Perth: Timing and Checklist',
     seoTitle: 'Fencing a New Build Perth',
-    description: 'A checklist for fencing a new build in Perth, including timing, boundary pegs, developer guidelines, services, retaining and pool barriers.',
+    description: 'A checklist for fencing a new build in Perth, including timing, boundary pegs, developer guidelines, services, retaining and access.',
     image: 'assets/project-2.jpg',
     labels: ['New Builds', 'Fencing', 'Perth', 'Checklist'],
     service: 'boundary-fencing-repairs',
@@ -437,7 +424,7 @@ module.exports = [
 
 <h2>When should you book the fence?</h2>
 <p>Talk to a fencer once the slab is down and the site levels are known, or earlier if you want to understand the options. The fence itself usually goes in after the builder has finished the external works, but the quote and colour can be organised much earlier.</p>
-<p>If you are installing a pool, the pool barrier needs to be planned with the pool, not after it is full. Check the pool barrier requirements before the landscaping is finished.</p>
+<p>If the block has retaining, paving or a driveway still to come, plan the fence around those levels. The fence should meet the finished ground, not the temporary site level.</p>
 
 <h2>Get the boundary pegs and levels</h2>
 <p>New blocks can have missing or buried pegs. If the boundary is unclear, engage a licensed surveyor before the fence is set out. The fence line should follow the true boundary, not the edge of the driveway or the temporary fence.</p>
@@ -465,25 +452,25 @@ module.exports = [
   <li>Confirm final ground levels with the builder.</li>
   <li>Check services and easements.</li>
   <li>Decide on fence height, colour, material and gates.</li>
-  <li>Plan the pool barrier with the pool, if applicable.</li>
+  <li>Confirm how the fence will meet the finished ground levels.</li>
   <li>Book the fence after external works but before landscaping.</li>
   <li>Keep the quote, approvals and warranty.</li>
 </ul>
 
-<p>We install boundary, side and pool fencing for new builds across Southern River and Perth's south-east. See our <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a> service or read <a href="/blog/preparing-property-for-new-fence/">how to prepare your property for a new fence</a>.</p>
+<p>We install boundary, side and front fencing for new builds across Southern River and Perth. See our <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a> service or read <a href="/blog/preparing-property-for-new-fence/">how to prepare your property for a new fence</a>.</p>
     `,
     faqs: [
-      ['When should I order fencing for a new build?', 'Get a quote early, then book the install after the builder has finished external works and the levels are settled. The pool barrier should be planned with the pool.'],
+      ['When should I order fencing for a new build?', 'Get a quote early, then book the install after the builder has finished external works and the levels are settled.'],
       ['Do I need to use the builder’s fencer?', 'Not usually, but check your building contract and estate guidelines. Some estates require approved colours or styles.'],
       ['What if the boundary pegs are missing?', 'Engage a licensed surveyor to confirm the boundary before the fence is set out. Do not guess from the driveway or temporary fence.'],
-      ['Can I install a pool fence before the pool is full?', 'The barrier needs to be planned with the pool and must meet the safety requirements. Check the timing with your pool builder and certifier.']
+      ['Can I install fencing before the landscaping is finished?', 'Plan the fence around the final levels and paving. The fence should meet the finished ground, and the gate needs to clear the finished surface.']
     ]
   },
   {
     slug: 'colorbond-gate-locks-keypads-perth',
     title: 'Colorbond Gate Locks and Keypads: A Perth Homeowner’s Guide',
     seoTitle: 'Colorbond Gate Locks & Keypads Perth',
-    description: 'Lockable latches, keyed locks and keypad access for Colorbond side gates in Perth, and what to check before fitting hardware to a pool or driveway gate.',
+    description: 'Lockable latches, keyed locks and keypad access for Colorbond side gates in Perth, and what to check before fitting hardware to a side or driveway gate.',
     image: 'assets/gate.jpg',
     labels: ['Gates', 'Security', 'Perth', 'Hardware'],
     service: 'colorbond-gates',
@@ -491,16 +478,15 @@ module.exports = [
     content: `
 <p>The lock is a small piece of hardware that decides how a gate feels every day. Get it right and the gate closes with one hand, stays secure and lets the right people through. Get it wrong and the latch misses, the key sticks, or the keypad gives up in the weather.</p>
 
-<p>This guide covers the common options for a Colorbond gate in Perth: a lockable latch, a keyed lock and a keypad lock. It also explains what suits a side access gate, a pedestrian gate, a double driveway gate and a pool gate, and what to check before the hardware is ordered.</p>
+<p>This guide covers the common options for a Colorbond gate in Perth: a lockable latch, a keyed lock and a keypad lock. It also explains what suits a side access gate, a pedestrian gate and a double driveway gate, and what to check before the hardware is ordered.</p>
 
 <h2>Start with how the gate is used</h2>
-<p>Hardware should follow the job, not the other way around. A side gate used by the family every day has different needs from a gate that is opened once a week, and a pool gate has safety requirements that override convenience.</p>
+<p>Hardware should follow the job, not the other way around. A side gate used by the family every day has different needs from a gate that is opened once a week, and a wide driveway gate puts more load on its hinges and lock.</p>
 <ul>
   <li><strong>Everyday side access:</strong> easy opening, secure closing and a lock that does not fight the latch.</li>
   <li><strong>Front pedestrian gate:</strong> a neat keyed lock or keypad, with a solid frame and hinges.</li>
   <li><strong>Double driveway gate:</strong> one leaf often stays fixed with a drop bolt while the other carries the latch or lock.</li>
-  <li><strong>Sliding gate:</strong> the lock or latch engages in the closed position, and automation needs its own safety planning.</li>
-  <li><strong>Pool gate:</strong> self-closing and self-latching first; any lock must not interfere with the barrier.</li>
+  <li><strong>Sliding gate:</strong> the lock or latch engages in the closed position, and the gate must be aligned so it does not load the lock.</li>
   <li><strong>Rental property:</strong> a keypad can avoid key handovers, but the code needs to be changed when tenants change.</li>
 </ul>
 
@@ -522,11 +508,11 @@ module.exports = [
 
 <h2>What suits a Colorbond gate frame</h2>
 <p>Colorbond gate infill is a profiled steel sheet, and the hardware should be fixed into the gate frame, not just the sheet. A lock body, latch and hinges all need solid steel behind them. On a double Colorbond driveway gate, the two leaves meet at a central drop bolt or latch, and the fixed leaf needs a way to stay put when the gate is closed.</p>
-<p>For a sliding Colorbond gate, the lock or latch engages when the gate is closed. The track or cantilever carries the weight, so the lock should not be used to pull the gate into alignment. If the gate is automated, the operator and safety sensors are part of the system, and electrical work is carried out by a qualified electrician where required.</p>
+<p>For a sliding Colorbond gate, the lock or latch engages when the gate is closed. The track or cantilever carries the weight, so the lock should not be used to pull the gate into alignment. Keep the track clear and check the rollers or carriage so the gate keeps closing in the same position.</p>
 
-<h2>Pool gates: safety comes first</h2>
-<p>A pool gate must self-close and self-latch from any position, and the latch must stay engaged. Adding a lock or keypad is sometimes possible, but it must not hold the gate open, stop the latch from engaging or make the barrier harder to use correctly. If the gate is part of a pool barrier, confirm the current requirements with your council or a registered certifier before changing the hardware.</p>
-<p>A gate that is hard to open is also a safety risk. The barrier should be secure but still easy enough for an adult to use normally. Do not add a second lock to a pool gate without checking that it still meets the barrier requirements.</p>
+<h2>Driveway gates: plan the whole opening</h2>
+<p>A double driveway gate needs more than a lock on one leaf. The fixed leaf usually needs a drop bolt or a pair of gate stops so it cannot be pushed open, and the moving leaf needs a latch or lock that lines up with the post. If the two leaves meet in the middle, a cane bolt or centre drop bolt keeps the closed gate rigid.</p>
+<p>On a wide or heavy gate, the lock should not be the only thing holding the gate in line. The hinges, posts and stops carry the weight, and the lock simply secures the opening. If the gate has dropped or the posts have moved, fix that first so the lock is not forced to compensate.</p>
 
 <h2>Installation and alignment matter more than the lock</h2>
 <p>A gate that latches properly is a gate that was installed properly. The posts need to be plumb, the hinges need to suit the gate weight, and the gate needs enough clearance to swing without dragging. The latch and strike then line up without force.</p>
@@ -542,23 +528,140 @@ module.exports = [
 <p>If the gate has dropped, fix the hinge or post rather than adjusting the lock. A lock that is forced to compensate for a sagging gate will wear out quickly.</p>
 
 <h2>What to ask at quote stage</h2>
-<p>Tell us how the gate will be used and who needs access. The quote can then include the right gate frame, latch, lock or keypad, and any preparation for automation. Useful details include:</p>
+<p>Tell us how the gate will be used and who needs access. The quote can then include the right gate frame, latch, lock or keypad. Useful details include:</p>
 <ul>
   <li>The opening width and height, and whether the gate is single, double or sliding.</li>
   <li>Whether you want a lockable latch, a keyed lock or a keypad.</li>
   <li>Whether several people need access, or keys should be keyed alike.</li>
-  <li>Whether the gate is part of a pool barrier.</li>
-  <li>Whether automation is planned now or later.</li>
   <li>Any estate or strata rules about gate style and colour.</li>
 </ul>
-<p>We install <a href="/services/colorbond-gates/">Colorbond side, pedestrian and driveway gates</a> across Southern River and Perth's south-east, including <a href="/areas/piara-waters/">Piara Waters</a>. For a gate and hardware quote, call 0404 584 062 or send a few details through the <a href="/#contact">quote form</a>.</p>
+<p>We install <a href="/services/colorbond-gates/">Colorbond side, pedestrian and driveway gates</a> across Southern River and Perth, including <a href="/areas/piara-waters/">Piara Waters</a>. For a gate and hardware quote, call 0404 584 062 or send a few details through the <a href="/#contact">quote form</a>.</p>
     `,
     faqs: [
       ['Can I add a keypad lock to an existing Colorbond gate?', 'Often, yes, if the gate frame has a suitable stile and the existing latch can be aligned with the new hardware. We assess the gate, frame and clearance before recommending a unit.'],
       ['Is a lockable latch secure enough for a side gate?', 'It can be, provided the gate and frame are solid and the padlock is suitable for exterior use. A keyed lock or keypad is neater and more convenient, but it is not automatically more secure.'],
-      ['Will a keypad lock work on a pool gate?', 'It may, but the gate must still self-close and self-latch. Any hardware that interferes with the barrier is not suitable. Confirm the requirements with your council or a registered certifier.'],
+      ['Can I fit a keypad to a double driveway gate?', 'Often, yes. One leaf can carry the keypad lock while the fixed leaf uses a drop bolt or gate stops. The frame, stiles and latch alignment need to suit the hardware, so confirm the details at the quote.'],
       ['What maintenance does gate hardware need?', 'Check the swing and latch monthly, keep hinges and moving parts lubricated, clear a sliding track, tighten loose fixings and replace keypad batteries before they fail.'],
       ['Do you install gates and locks in Piara Waters?', 'Yes. We install Colorbond side, pedestrian and driveway gates in Piara Waters and nearby suburbs, with lockable latches, keyed locks and keypad options discussed at the quote.']
+    ]
+  },
+  {
+    slug: 'colorbond-fence-bayswater-monument-trimdek',
+    title: 'Bayswater Colorbond Fence: Monument Trimdek, Step-Downs and Plinths',
+    seoTitle: 'Colorbond Fence Bayswater | Monument Trimdek Project',
+    description: 'A Bayswater fence project in Monument Colorbond Trimdek, with stepped panels and multiple plinths to follow a sloping side passage.',
+    image: 'assets/colorbond-fence-bayswater.jpg',
+    labels: ['Colorbond', 'Project', 'Bayswater', 'Perth'],
+    service: 'colorbond-fencing',
+    date: '2026-12-10',
+    content: `
+<p>Some fences are decided by the colour. This one was decided by the ground. The side passage at this Bayswater home falls along its length, the paving is established, and the fence line runs tight to the house. A standard straight run would have left gaps under the sheets or a fence that looked like it was sliding downhill.</p>
+
+<p>The finished job uses Monument Colorbond Trimdek sheets, set in stepped panels, with multiple plinth heights built to suit the ground conditions. This post walks through what was done and why those details matter on a sloping block.</p>
+
+<h2>Project details</h2>
+<table>
+  <thead>
+    <tr><th>Detail</th><th>Specification</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Location</td><td>Bayswater, Perth</td></tr>
+    <tr><td>Fence</td><td>Colorbond Trimdek, vertical sheets</td></tr>
+    <tr><td>Colour</td><td>Monument</td></tr>
+    <tr><td>Ground</td><td>Sloping brick-paved side passage</td></tr>
+    <tr><td>Detail</td><td>Stepped panels with multiple plinth heights</td></tr>
+    <tr><td>Completed</td><td>December 2026</td></tr>
+  </tbody>
+</table>
+
+<h2>Why the side passage needed a different approach</h2>
+<p>A fence on flat ground is mostly about length and height. On a slope, every panel has its own ground level. The bottom of the fence has to meet the paving without burying the sheets or leaving a gap that collects rubbish and lets pets through. The top of the fence also has to look deliberate from the house, the street and the neighbouring side.</p>
+
+<p>The side passage here is narrow, paved in brick and used for everyday access. That combination rules out a simple run of standard panels. The fence needed to follow the fall without turning into a staircase of random heights, and it had to be built without damaging the paving or blocking the passage.</p>
+
+<h2>Monument: a dark, practical colour</h2>
+<p>Monument is one of the most popular Colorbond colours for a reason. The dark charcoal sits well against brick, render, grey roofs and greenery, and it gives a fence a crisp, finished edge. On this home it ties the new fence to the roof and the darker tones around the side passage.</p>
+
+<p>Dark colours are also practical in a busy passage. They show less road grime and general dust than a light fence, although they can show water marks and fingerprints. A occasional wash down with a hose and a soft brush keeps the finish even. Check the current colour range and availability with the supplier before ordering, especially if the fence has to match an existing Colorbond item.</p>
+
+<h2>Trimdek sheets: a finer rib than a standard fence</h2>
+<p>Trimdek is a Colorbond wall cladding profile with narrow, deeper ribs. Compared with a standard corrugated fence sheet, it gives a sharper vertical line and more shadow along the fence. The ribs add stiffness to the sheet, which suits a tall side fence that has to look straight from a close viewing distance.</p>
+
+<p>The profile only works if it has a proper frame behind it. The sheets are fixed to top, bottom and mid rails, and the fixings need to engage the frame rather than just the sheet. On a narrow passage, the frame also has to be set accurately because any variation in the post line is visible at close range.</p>
+
+<h2>Step-downs: keeping the top of the fence level</h2>
+<p>There are two common ways to handle a slope. A raked fence follows the ground continuously, with the top and bottom of the panels running parallel to the slope. A stepped fence is built in level sections, with the posts dropping at each step. This job uses steps.</p>
+
+<p>Each panel is set level, the posts step down the passage, and the sheets stay vertical. The result is a series of clean horizontal panel tops instead of one long diagonal. Stepping takes more setting out and more frame work, but it gives a neater result on a fall like this, and it makes the bottom detail easier to control because every panel gets its own plinth height.</p>
+
+<p>Step size matters. Small, regular steps look intentional. Large or uneven steps can make the fence look like it is chasing the ground. The steps here were set out from the actual paving levels along the run, not from a single measurement at the front.</p>
+
+<h2>Plinths: meeting the ground without gaps</h2>
+<p>The plinth is the solid base section below each panel. On this job the plinth height changes along the run, so the bottom of the fence meets the brick paving cleanly. That is the multiple-plinth part of the build: one height would have worked at one end and left a gap or buried the sheet at the other.</p>
+
+<p>Plinths do more than close a gap. They keep the bottom of the Colorbond sheet out of the soil and garden mulch, which helps the finish last, and they give the fence a solid visual base instead of a floating sheet edge. On older brick paving, levels can move over time, so the plinth heights need to be set from what is actually there.</p>
+
+<p>If the ground falls sharply, a plinth is not a substitute for a retaining wall. Retaining holds soil; a fence plinth closes the base of the fence. If the level change needs to be held, that is a separate scope and should be checked before the fence is built.</p>
+
+<h2>Working in a narrow side passage</h2>
+<p>Access is the part of a fencing job that never shows in the finished photo. Sheets, posts, rails and tools had to be carried through a narrow passage beside the house. The paving was protected, cuts were kept on site, and the work area was cleaned at the end of the job.</p>
+
+<p>The fence line also runs close to the house, so the posts and frames needed accurate set-out. A small error in the post line is easy to see when you are standing a metre away. The finished run had to clear the paving, line up with the house and keep the passage usable.</p>
+
+<figure class="article-video">
+  <video controls playsinline preload="metadata" poster="/assets/colorbond-fence-bayswater-poster.webp" width="464" height="832">
+    <source src="/assets/colorbond-fence-bayswater.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <figcaption>A short walkthrough of the finished fence and stepped plinth line.</figcaption>
+</figure>
+
+<h2>What the finished fence shows</h2>
+<p>The close-up views show the two details that make the job work: the fine Trimdek ribs above, and the solid plinth below meeting the paving. The wider view shows how the panels step down the passage while the top of each panel stays level.</p>
+
+<div class="prose-gallery">
+  <figure>
+    <img src="/assets/colorbond-side-gate-perth.webp" alt="Monument Colorbond Trimdek fence with a solid plinth beside brick paving in Bayswater" loading="lazy" width="1600" height="900">
+    <figcaption>The Trimdek ribs above the solid plinth, with the paving falling along the passage.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/colorbond-side-gate-perth-2.webp" alt="Stepped Monument Colorbond fence following a sloping side passage in Bayswater" loading="lazy" width="1600" height="900">
+    <figcaption>Each panel steps down with the ground, and the plinth height changes to suit.</figcaption>
+  </figure>
+</div>
+
+<figure class="prose-figure prose-figure--portrait">
+  <img src="/assets/colorbond-fence-bayswater-2.webp" alt="Monument Colorbond Trimdek fence viewed along a Bayswater side passage" loading="lazy" width="1200" height="1600">
+  <figcaption>Looking along the finished run, with the panels stepping down the slope.</figcaption>
+</figure>
+
+<h2>Maintenance for a Colorbond fence in Perth</h2>
+<p>A Colorbond fence does not need painting or oiling, but it is not maintenance-free. Perth sun, dust and winter rain all leave their mark. A simple routine keeps the finish and the frame in good condition:</p>
+<ul>
+  <li>Wash the fence down once or twice a year with water and a soft brush. Avoid abrasive pads and harsh cleaners.</li>
+  <li>Check the fixings and rails after strong wind, and tighten anything that has worked loose.</li>
+  <li>Keep soil, mulch and garden waste below the plinth, not banked against the sheets.</li>
+  <li>Trim plants and vines so they do not hold moisture against the fence.</li>
+  <li>Touch up scratches with a matching touch-up paint if the coating is damaged.</li>
+</ul>
+
+<h2>What a similar project costs</h2>
+<p>A stepped fence on a sloping passage is not priced like a straight run. The main cost drivers are the length and height, the number of steps, the plinth heights, access, removal of the old fence and the colour and profile. Narrow side access and older paving can add time, and any retaining or drainage work is quoted separately.</p>
+
+<p>For a planning range, try the <a href="/tools/fence-calculator/">fence cost calculator</a>. For a proper number, we measure the slope and the ground conditions on site and put the scope in writing. The <a href="/blog/colorbond-fencing-cost-perth/">Colorbond fencing cost guide</a> explains what should be included in a quote.</p>
+
+<h2>Thinking about a fence on a sloping block?</h2>
+<p>Send a few photos of the fence line, the slope and the access before the measure. Photos make it easier to talk through whether a stepped or raked fence suits the block, and whether the base needs plinths or a retaining wall. See our <a href="/services/colorbond-fencing/">Colorbond fencing service</a> or read the <a href="/blog/sloping-block-fencing-perth/">guide to fencing a sloping block in Perth</a>.</p>
+
+<p>We built this fence in Bayswater and work across Perth, with most projects in Southern River and the surrounding suburbs. Travel and access are confirmed at quote stage. Call 0404 584 062 or send the details through the <a href="/#contact">quote form</a>.</p>
+    `,
+    faqs: [
+      ['What is a stepped Colorbond fence?', 'A stepped fence is built in level panels, with the posts dropping or rising at each step instead of the whole fence following the slope on an angle. It suits sloping blocks and keeps the panel tops level.'],
+      ['What is a fence plinth?', 'A plinth is the solid base section below a fence panel. It closes the gap between the bottom of the fence and the ground, and the height can change along a sloping run so the fence meets the paving cleanly.'],
+      ['Why use Trimdek sheets for a fence?', 'Trimdek has a finer, deeper rib than a standard corrugated fence sheet, which gives a sharper vertical look. It still needs a proper frame and fixings to perform as a fence.'],
+      ['Is Monument a good Colorbond fence colour?', 'Monument is a popular dark charcoal that suits brick, render and grey roofs. It hides grime well but can show dust and water marks, so an occasional wash down helps.'],
+      ['Do you build fences in Bayswater?', 'We built this Bayswater project and can quote nearby jobs. Our regular service area is Southern River and across Perth, and travel is confirmed at quote stage.'],
+      ['How much does a stepped fence on a slope cost?', 'It depends on the length, height, number of steps, plinth heights, access, removal and the fence specification. There is no reliable flat per-metre rate for a sloping block; a site measure is the only way to price it properly.']
     ]
   }
 ];

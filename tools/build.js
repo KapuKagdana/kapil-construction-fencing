@@ -12,6 +12,8 @@ const PHONE = '0404 584 062';
 const TEL = '+61404584062';
 const WHATSAPP = 'https://wa.me/61404584062';
 const TODAY = '2026-12-10';
+const AREA_NAMES = AREAS.map((area) => area.name);
+const AREA_SERVED = [...AREA_NAMES, 'Perth'];
 
 const GTM_HEAD = `  <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -31,7 +33,7 @@ const BUSINESS = {
   '@id': SITE + '/#business',
   name: 'Kapil Construction and Fencing',
   slogan: 'Fencing and construction, done properly.',
-  description: 'Fencing and construction services across Southern River and Perth\'s south-east, including Colorbond fencing and gates, aluminium slat and pool fencing, and outdoor works.',
+  description: 'Fencing and construction services across Southern River and Perth, including Colorbond fencing and gates, aluminium slat fencing and outdoor works.',
   url: SITE + '/',
   image: SITE + '/assets/double-gate.jpg',
   logo: SITE + '/assets/logo.png',
@@ -40,7 +42,7 @@ const BUSINESS = {
     '@type': 'ContactPoint',
     telephone: TEL,
     contactType: 'customer service',
-    areaServed: 'Perth south-east',
+    areaServed: 'Perth',
     availableLanguage: 'English'
   },
   knowsAbout: [
@@ -52,8 +54,6 @@ const BUSINESS = {
     'Sliding gates',
     'Gate locks and keypads',
     'Aluminium slat fencing',
-    'Pool fencing and pool barriers',
-    'Gate automation',
     'Boundary fence repairs',
     'Retaining walls and outdoor construction'
   ],
@@ -70,7 +70,7 @@ const BUSINESS = {
     opens: '06:00',
     closes: '17:00'
   }],
-  areaServed: ['Southern River', 'Gosnells', 'Canning Vale', 'Harrisdale', 'Piara Waters', 'Armadale', 'Byford', 'Perth south-east'],
+  areaServed: AREA_SERVED,
   priceRange: '$$'
 };
 
@@ -80,10 +80,10 @@ const SERVICES = [
     name: 'Colorbond fencing',
     short: 'Private, strong boundary fencing with a factory-baked colour finish.',
     title: 'Colorbond Fencing Southern River & Perth | Kapil Construction',
-    description: 'Colorbond fencing installed across Southern River and Perth\'s south-east. Boundary, side and front fences, gates and old fence removal. Free measure and quote.',
+    description: 'Colorbond fencing installed across Southern River and Perth. Boundary, side and front fences, gates and old fence removal. Free measure and quote.',
     eyebrow: 'Boundary & privacy fencing',
     h1: 'Colorbond fencing',
-    lead: 'A solid, private fence with a clean finish. We measure, quote and install Colorbond boundary, side and front fences across Southern River and Perth\'s south-east.',
+    lead: 'A solid, private fence with a clean finish. We measure, quote and install Colorbond boundary, side and front fences across Southern River and Perth.',
     image: 'assets/project-3.jpg',
     body: `
       <p>Colorbond is a profiled steel fencing system with a factory-baked colour finish. It is one of the most common choices for Perth homes because it gives you a solid boundary, good privacy and a neat, consistent look without the ongoing maintenance of timber.</p>
@@ -100,9 +100,10 @@ const SERVICES = [
       <h2>Boundary, side and front fences</h2>
       <p>We install Colorbond fencing for long boundary runs, side access, front boundaries and new builds. If you are replacing an old fence, we can quote removal and disposal as part of the job. If you are sorting out a dividing fence with a neighbour, we can quote the whole run and keep the height and finish consistent.</p>
       <p>Looking for a lighter, more open look? See our <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a> service. If the fence needs a matching entrance, we build <a href="/services/colorbond-gates/">Colorbond gates</a> for side, pedestrian and driveway access.</p>
+      <p>See how a recent <a href="/blog/colorbond-fence-bayswater-monument-trimdek/">Monument Trimdek fence in Bayswater</a> was stepped and plinthed to follow a sloping side passage.</p>
 
       <h2>Colours, heights and gates</h2>
-      <p>Colour, height and profile are confirmed at the measure and quote, so the fence suits your home and the way the block sits. We can also build a matching gate for driveway or side access, including a frame prepared for automation if you plan to add it later.</p>
+      <p>Colour, height and profile are confirmed at the measure and quote, so the fence suits your home and the way the block sits. We can also build a matching gate for driveway or side access.</p>
 
       <h2>Old fence removal and installation</h2>
       <p>A good fence installation starts before the first post goes in. We check access, the fence line, services and the condition of the old fence. On installation day, we set out the run, install the posts and panels, fit the gate and clean up. Removal and disposal can be included in the quote.</p>
@@ -121,7 +122,7 @@ const SERVICES = [
       ['Do you remove the old fence?', 'Yes. Removal and disposal can be included in the quote. We confirm what is being removed and which sections stay before work starts.'],
       ['How long does a Colorbond fence take?', 'Timing depends on the length, access, removal and ground conditions. We give you an expected timeframe in the written quote.'],
       ['Can you match an existing Colorbond colour?', 'In most cases, yes, subject to current colour and profile availability. Bring a sample or tell us the colour name at the quote.'],
-      ['Do I need a permit for a boundary fence?', 'Most residential boundary fences do not need a building permit, but height and location rules vary. Check with your local council before ordering, especially for front fences and pool barriers.']
+      ['Do I need a permit for a boundary fence?', 'Most residential boundary fences do not need a building permit, but height and location rules vary. Check with your local council before ordering, especially for front fences and corner blocks.']
     ]
   },
   {
@@ -129,13 +130,13 @@ const SERVICES = [
     name: 'Colorbond gates',
     short: 'Side, pedestrian and driveway gates in Colorbond, with custom infill panels and lockable hardware.',
     title: 'Colorbond Gates Perth | Side, Pedestrian & Driveway Gates',
-    description: 'Colorbond side, pedestrian and driveway gates across Perth\'s south-east. Custom infill panels, lockable latches and keypad locks. Free measure and quote.',
+    description: 'Colorbond side, pedestrian and driveway gates across Perth. Custom infill panels, lockable latches and keypad locks. Free measure and quote.',
     eyebrow: 'Colorbond gates & access',
     h1: 'Colorbond gates',
     lead: 'Side access, pedestrian and driveway gates built to match your Colorbond fence — with custom widths, infill panels, lockable latches and keypad locks.',
     image: 'assets/double-gate.jpg',
     body: `
-      <p>A gate is the part of the fence everyone uses every day. It has to match the fence, clear the ground, close securely and keep working after years of Perth sun and rain. We build Colorbond gates for side access, pedestrian entry and driveways across Southern River and Perth's south-east, and we fit the hardware to suit how the gate will be used.</p>
+      <p>A gate is the part of the fence everyone uses every day. It has to match the fence, clear the ground, close securely and keep working after years of Perth sun and rain. We build Colorbond gates for side access, pedestrian entry and driveways across Southern River and Perth, and we fit the hardware to suit how the gate will be used.</p>
 
       <h2>Colorbond side gates and pedestrian gates</h2>
       <p>A Colorbond side access gate is the walk-through gate into the side passage of the house. It usually matches the boundary fence in height, profile and colour, so the fence line reads as one continuous run. A pedestrian gate does the same job at a front entry, garden wall or separate courtyard.</p>
@@ -144,7 +145,7 @@ const SERVICES = [
 
       <h2>Double and sliding Colorbond driveway gates</h2>
       <p>A double Colorbond driveway gate gives a wide, consistent entrance and can be built to match the boundary fence. Double swing gates need clearance to open, so the driveway layout, slope and parked cars all matter. For a wide opening, a sliding Colorbond gate in Perth is often easier to live with because it does not swing into the driveway.</p>
-      <p>Sliding gates need somewhere to travel. Depending on the site, that can be a ground track or a cantilever system that slides clear of the opening. The posts and frame have to be sized for the gate weight and wind load, and the gate needs to close against a solid stop. If automation is planned now or later, tell us at quote stage so the frame, hinges and posts are built for it. Electrical work for automation is carried out by a qualified electrician where required.</p>
+      <p>Sliding gates need somewhere to travel. Depending on the site, that can be a ground track or a cantilever system that slides clear of the opening. The posts and frame have to be sized for the gate weight and wind load, and the gate needs to close against a solid stop. If you plan to add automation later, tell us at quote stage so the frame and posts are built for it.</p>
 
       <h2>Custom Colorbond gates and infill panels</h2>
       <p>Not every opening is a standard size. A custom Colorbond gate and infill panel can solve the awkward gaps that appear between a gate, a wall, a pier and the end of a fence run. The gate is made to the measured opening, and the infill panel is a fixed section built to match the fence profile and colour, so the finished line looks deliberate rather than patched.</p>
@@ -159,11 +160,11 @@ const SERVICES = [
         <li><strong>Keypad lock:</strong> a code-operated lock for a side gate with a keypad, so family, tenants or regular visitors can get in without carrying a key.</li>
       </ul>
       <p>A Colorbond gate with a lockable latch is the most straightforward secure option. A side gate with a keypad lock is more convenient, but the gate frame needs a suitable stile for the lock body, the hardware needs to be weather-rated, and the gate must be aligned well enough for the latch to throw cleanly. A keypad does not fix a sagging gate or a post that has moved.</p>
-      <p>If the gate forms part of a pool barrier, safety comes before convenience. Pool gates must self-close and self-latch, and any lock or keypad must not stop that from happening. Confirm the current pool barrier requirements with your council or a registered certifier before changing the gate hardware.</p>
+      <p>Hardware should suit the gate and the way it is used. A heavy double gate needs different hinges, stops and locks from a lightweight pedestrian gate, and a keypad needs a suitable stile in the frame. We confirm the hardware and frame details at the quote.</p>
 
       <h2>Colorbond side gate installation in Piara Waters</h2>
-      <p>We install Colorbond side gates in Piara Waters and the surrounding south-east suburbs. Newer Piara Waters homes often have a narrow side passage, which makes the gate width, swing and hinge side important. A gate that is too wide for the passage, or that binds on the paving, becomes a daily annoyance.</p>
-      <p>For families, a lockable latch or keypad on the side gate is a practical way to keep the back yard secure while still letting the household through. If the property has a pool, the side gate and pool gate should be planned together so the barrier is not compromised. Check any estate colour or front fence guidelines before ordering. See our <a href="/areas/piara-waters/">Piara Waters fencing page</a> for local notes.</p>
+      <p>We install Colorbond side gates in Piara Waters and surrounding suburbs. Newer Piara Waters homes often have a narrow side passage, which makes the gate width, swing and hinge side important. A gate that is too wide for the passage, or that binds on the paving, becomes a daily annoyance.</p>
+      <p>For families, a lockable latch or keypad on the side gate is a practical way to keep the back yard secure while still letting the household through. Check any estate colour or front fence guidelines before ordering. See our <a href="/areas/piara-waters/">Piara Waters fencing page</a> for local notes.</p>
 
       <h2>How we install a gate</h2>
       <ol>
@@ -175,7 +176,7 @@ const SERVICES = [
       </ol>
 
       <h2>Rules to check before you order</h2>
-      <p>Front fences and gates can have height and setback rules, and corner blocks often have extra sight-line requirements. Strata and estate guidelines may also control colour and style. Pool gates have their own safety requirements. These rules vary by council and property, so confirm the current requirements before the gate is built. We can point out what needs checking, but we do not provide legal or certifying advice.</p>
+      <p>Front fences and gates can have height and setback rules, and corner blocks often have extra sight-line requirements. Strata and estate guidelines may also control colour and style. These rules vary by council and property, so confirm the current requirements before the gate is built. We can point out what needs checking, but we do not provide legal or certifying advice.</p>
 
       <h2>What affects the quote</h2>
       <ul>
@@ -183,7 +184,6 @@ const SERVICES = [
         <li>Gate frame, infill profile and colour matching</li>
         <li>Latch, lock or keypad hardware, and whether keys need to be keyed alike</li>
         <li>Posts, footings and any changes to the existing fence</li>
-        <li>Automation preparation, power access and safety requirements</li>
         <li>Removal of the old gate and access to the work area</li>
       </ul>
       <p>We measure the opening on site and give you a written quote that sets out the gate, hardware and inclusions. For a planning range before the measure, try the <a href="/tools/fence-calculator/">fence cost calculator</a> or read <a href="/blog/colorbond-fencing-cost-perth/">what affects the cost of a Colorbond fence</a>.</p>
@@ -192,9 +192,9 @@ const SERVICES = [
       ['Do you make custom-width Colorbond gates?', 'Yes. Gates are made to the measured opening, and custom infill panels can close the gaps between a gate, a wall, a pier and the fence line. Bring the details of any existing fence you need to match.'],
       ['Can I put a keypad lock on a Colorbond side gate?', 'Often, yes, if the gate frame has a suitable stile and the latch hardware is weather-rated. The gate also needs to be aligned so the lock throws cleanly. We confirm the hardware at the quote.'],
       ['What is the difference between a side access gate and a pedestrian gate?', 'They are usually the same kind of walk-through gate. "Side access" describes the gate into the side passage of the house; "pedestrian" describes a gate for people rather than vehicles. Side gates are sometimes wider to clear bins.'],
-      ['Can you build a double or sliding Colorbond driveway gate?', 'Yes, subject to the opening width, clearance, gate weight and posts. Sliding gates suit wide driveways where a swing gate would be in the way. Automation can be planned at the same time.'],
+      ['Can you build a double or sliding Colorbond driveway gate?', 'Yes, subject to the opening width, clearance, gate weight and posts. Sliding gates suit wide driveways where a swing gate would be in the way.'],
       ['Can you match my existing Colorbond colour?', 'In most cases, yes, subject to the current colour and profile range. A colour name or sample from the existing fence makes the match easier to confirm.'],
-      ['Do you install gates in Piara Waters?', 'Yes. We install Colorbond side, pedestrian and driveway gates in Piara Waters and across Southern River, Gosnells, Canning Vale, Harrisdale, Armadale and Byford.']
+      ['Do you install gates in Piara Waters?', 'Yes. We install Colorbond side, pedestrian and driveway gates in Piara Waters and across Southern River, Gosnells, Canning Vale, Harrisdale, Armadale, Byford, Bayswater, Como and nearby Perth suburbs.']
     ]
   },
   {
@@ -202,10 +202,10 @@ const SERVICES = [
     name: 'Aluminium slat fencing',
     short: 'Modern horizontal slats for privacy with airflow and a clean architectural look.',
     title: 'Aluminium Slat Fencing Perth | Modern Privacy Fencing',
-    description: 'Aluminium slat fencing for courtyards, front fences and side passages across Perth\'s south-east. Privacy with airflow, powder-coated finishes and matching gates.',
+    description: 'Aluminium slat fencing for courtyards, front fences and side passages across Perth. Privacy with airflow, powder-coated finishes and matching gates.',
     eyebrow: 'Modern privacy fencing',
     h1: 'Aluminium slat fencing',
-    lead: 'Clean horizontal lines, privacy where you need it and airflow where you don\'t want a solid wall. We build aluminium slat fencing and matching gates across Perth\'s south-east.',
+    lead: 'Clean horizontal lines, privacy where you need it and airflow where you don\'t want a solid wall. We build aluminium slat fencing and matching gates across Perth.',
     image: 'assets/slat-gate.jpg',
     body: `
       <p>Horizontal slat fencing is built from posts and rails with individual slats running across the fence line. It has become one of the most requested styles for Perth homes because it looks modern, handles the weather and can provide privacy without completely closing off a courtyard or side passage.</p>
@@ -218,22 +218,22 @@ const SERVICES = [
         <li>Courtyards and entertaining areas</li>
         <li>Front fences that should not look heavy</li>
         <li>Side passages and bin or service screens</li>
-        <li>Pool surrounds and feature fencing</li>
+        <li>Feature fencing and garden screens</li>
         <li>Sloping blocks where the fence needs to step or rake</li>
       </ul>
 
       <h2>Aluminium vs timber slats</h2>
       <p>Timber slat fencing looks warm and natural, but in Perth's sun it needs ongoing oiling or staining and can warp, split or fade. Powder-coated aluminium costs more up front, but it holds its finish, does not rot and needs very little maintenance. For a low-maintenance modern fence, aluminium is usually the better long-term choice.</p>
-      <p>We also install <a href="/services/colorbond-fencing/">Colorbond fencing</a> for solid boundary privacy and <a href="/services/pool-fencing/">pool fencing</a> where a compliant safety barrier is required.</p>
+      <p>We also install <a href="/services/colorbond-fencing/">Colorbond fencing</a> for solid boundary privacy and <a href="/services/colorbond-gates/">Colorbond gates</a> for side and driveway access.</p>
 
       <h2>Matching gates</h2>
-      <p>A slat fence looks best with a matching slat gate. Because the fence is light and rigid, it suits swing and sliding gates, including automated driveway gates. If you plan to automate later, mention it at quote stage so the posts and gate frame are built for it. See our <a href="/services/gates-automation/">gates and automation</a> service.</p>
+      <p>A slat fence looks best with a matching slat gate. Because the fence is light and rigid, it suits swing and sliding gates. We build the gate to the measured opening and match the slat profile, spacing and powder-coat colour to the fence.</p>
 
       <h2>What affects the quote</h2>
       <ul>
         <li>Slat profile, spacing and overall height</li>
         <li>Post spacing, footings and how the fence steps on a slope</li>
-        <li>Gate width, hinge side and automation preparation</li>
+        <li>Gate width and hinge side</li>
         <li>Access, removal of the old fence and any retaining</li>
         <li>Powder-coat colour and finish</li>
       </ul>
@@ -243,98 +243,7 @@ const SERVICES = [
       ['Is slat fencing private enough?', 'It can be. The slat width and gap control how much you can see through. Tell us if privacy is the priority and we will quote a tighter profile.'],
       ['Does aluminium slat fencing rust?', 'Aluminium does not rust like steel, and a quality powder coat protects the finish. Coastal air is still harder on any metal, so wash it down occasionally.'],
       ['Can the fence follow a slope?', 'Yes. Slat fences can step or rake with the ground. The best method depends on the slope and the look you want.'],
-      ['Can you automate a slat gate?', 'Yes, if the gate and posts are built for it. We plan the frame and hinges at quote stage so automation can be added during install or later.']
-    ]
-  },
-  {
-    slug: 'pool-fencing',
-    name: 'Pool fencing',
-    short: 'Compliant pool barriers and self-closing, self-latching gates in glass or aluminium.',
-    title: 'Pool Fencing Perth | Compliant Barriers & Self-Closing Gates',
-    description: 'Pool fencing and gates across Southern River and Perth\'s south-east. Glass, aluminium and powder-coated barriers with self-closing, self-latching gates.',
-    eyebrow: 'Pool safety barriers',
-    h1: 'Pool fencing',
-    lead: 'A pool fence is a safety barrier first and a design feature second. We install glass, aluminium and powder-coated pool fencing with gates that close and latch on their own.',
-    image: 'assets/slat-gate.jpg',
-    body: `
-      <p>A pool fence is not just another boundary fence. In Western Australia, a pool barrier has to meet safety requirements, and the gate is usually the part that matters most. If you have just bought a home with a pool, are installing a new pool or your existing barrier has seen better days, we can measure the area and quote a compliant barrier.</p>
-
-      <p class="note"><strong>Important:</strong> Pool barrier rules are set by local councils and can change. Always confirm the current requirements with your council or a registered certifier before building or altering a barrier. This page is general information, not a compliance certificate.</p>
-
-      <h2>Barrier first, style second</h2>
-      <p>It is easy to choose a glass or slat fence and then discover the gate does not self-close. Start with the barrier requirements, then choose the material. Glass gives visibility, aluminium is light and durable, and powder-coated finishes can match the house. The right choice depends on the pool area, the boundary and what the fence has to do.</p>
-
-      <h2>Materials we install</h2>
-      <ul>
-        <li><strong>Frameless and framed glass</strong> for a clear view and a modern finish.</li>
-        <li><strong>Aluminium</strong> in flat-top, tubular or slat styles.</li>
-        <li><strong>Powder-coated steel</strong> where a specific colour or look is wanted.</li>
-        <li><strong>Matching gates</strong> with self-closing hinges and self-latching hardware.</li>
-      </ul>
-
-      <h2>The gate is the weak point</h2>
-      <p>Most failed pool inspections come down to the gate. It should swing away from the pool, close and latch on its own from any position, and stay latched. Hinges and latches wear, so test the gate monthly by letting it swing shut from a partly open position. Keep pot plants, furniture, bins and low branches away from the barrier so they cannot become a step.</p>
-      <p>If the pool area needs a matching entrance or an automated gate, see our <a href="/services/gates-automation/">gates and automation</a> service. For a lighter architectural barrier around a courtyard or pool, <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a> may suit.</p>
-
-      <h2>What to check before you quote</h2>
-      <ul>
-        <li>The pool area and the full barrier line</li>
-        <li>Gaps under the fence and between panels</li>
-        <li>The gate swing, latch and hinge condition</li>
-        <li>Climbable objects nearby</li>
-        <li>Whether the house or side gates form part of the barrier</li>
-      </ul>
-
-      <h2>Installation and clean-up</h2>
-      <p>We measure the barrier, confirm the material and gate layout, then install the fence and gate. If an existing barrier is being replaced, removal and disposal can be included. We leave the area tidy and test the gate before handover.</p>
-    `,
-    faqs: [
-      ['What height does a pool fence need to be?', 'In WA, pool barriers are generally required to be at least 1.2 metres high, but the details vary by council and property. Confirm the current requirements with your council or a registered certifier.'],
-      ['Does the gate need to self-close?', 'Yes, a pool gate should close and latch on its own and swing away from the pool. Test it regularly and repair worn hinges or latches.'],
-      ['Can you replace just the gate?', 'Often, yes, if the existing fence is sound and the gate matches the barrier. We can assess the fence and quote a replacement gate or the full barrier.'],
-      ['Do you install glass pool fencing?', 'Yes, subject to the site and the barrier requirements. We will discuss glass, aluminium and powder-coated options at the quote.']
-    ]
-  },
-  {
-    slug: 'gates-automation',
-    name: 'Gates & automation',
-    short: 'Driveway, side and slat gates built to match your fence, with automation options.',
-    title: 'Gates & Automation Perth | Driveway, Side & Slat Gates',
-    description: 'Driveway, side and slat gates across Southern River and Perth\'s south-east. Gates built to match your fencing, with automation-ready frames and hardware.',
-    eyebrow: 'Gates & access',
-    h1: 'Gates & automation',
-    lead: 'A gate should match the fence, not fight it. We build driveway, side and slat gates with the right frame and hardware, and can prepare them for automation.',
-    image: 'assets/double-gate.jpg',
-    body: `
-      <p>A driveway or side gate is the part of the fence everyone uses every day. It needs to look right, clear the ground, swing or slide smoothly and stay aligned. We build gates to match the fencing and plan the frame for the way you want to use it.</p>
-
-      <h2>Driveway gates</h2>
-      <p>Driveway gates can be swing or sliding, single or double, and built in a style that matches the fence. For wide openings, the frame and posts need to be sized for the gate's weight and wind load, especially if automation is planned. We confirm the opening, hinge side and clearance at the measure.</p>
-
-      <h2>Side and garden gates</h2>
-      <p>Side gates need to clear paths, bins and garden beds while still closing securely. We build pedestrian gates in Colorbond, aluminium and slat styles, with latches and hinges suited to everyday use. For Colorbond side, pedestrian and driveway gates, including custom infill panels and lockable hardware, see our <a href="/services/colorbond-gates/">Colorbond gates</a> service.</p>
-
-      <h2>Slat gates</h2>
-      <p>A slat gate looks best when it uses the same profile and spacing as the fence. Because slat fencing is light and rigid, it suits swing and sliding gates, including automated driveway gates. See our <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a> service for the matching fence.</p>
-
-      <h2>Automation</h2>
-      <p>Automation can make a wide driveway gate easier to use, but the gate has to be built for it. Tell us at quote stage if you want automation now or later, so the posts, frame, hinges and stops are suitable. Safety sensors and the power supply are part of the planning, and electrical work is carried out by a qualified electrician where required.</p>
-
-      <h2>What affects the quote</h2>
-      <ul>
-        <li>Opening width, gate weight and swing or slide direction</li>
-        <li>Matching fence profile, colour and height</li>
-        <li>Posts, footings and any retaining</li>
-        <li>Automation, safety sensors and power access</li>
-        <li>Removal of the old gate and fencing</li>
-      </ul>
-      <p>We measure the opening, talk through the options and quote the gate and any automation preparation in writing.</p>
-    `,
-    faqs: [
-      ['Can you automate an existing gate?', 'Sometimes, if the gate and posts are suitable. We assess the frame, hinges, clearance and power access before recommending automation.'],
-      ['Do you build gates to match Colorbond fencing?', 'Yes. We build gates in Colorbond and other profiles to match the fence line. See our <a href="/services/colorbond-gates/">Colorbond gates</a> service and <a href="/services/colorbond-fencing/">Colorbond fencing</a> service.'],
-      ['How wide can a swing gate be?', 'It depends on the frame, posts, wind load and whether automation is used. Wide openings often suit a sliding gate. We confirm the best option at the measure.'],
-      ['Do you handle the electrical work?', 'Automation planning includes the power and safety requirements. Electrical work is carried out by a qualified electrician where required.']
+      ['Can you build a matching slat gate?', 'Yes. We build the gate to the measured opening and match the slat profile, spacing and powder-coat colour to the fence.']
     ]
   },
   {
@@ -342,10 +251,10 @@ const SERVICES = [
     name: 'Boundary fencing & repairs',
     short: 'New boundary runs, replacement panels and repairs for storm damage or leaning fences.',
     title: 'Boundary Fencing & Fence Repairs | Southern River Perth',
-    description: 'Boundary fencing, replacement panels and fence repairs across Southern River and Perth\'s south-east. Storm damage, leaning posts and old fence removal.',
+    description: 'Boundary fencing, replacement panels and fence repairs across Southern River and Perth. Storm damage, leaning posts and old fence removal.',
     eyebrow: 'Boundary & repairs',
     h1: 'Boundary fencing & repairs',
-    lead: 'New boundary runs, damaged panels and fences that have seen better days. We repair, replace and install fencing across Southern River and the south-east.',
+    lead: 'New boundary runs, damaged panels and fences that have seen better days. We repair, replace and install fencing across Southern River and Perth.',
     image: 'assets/project-4.jpg',
     body: `
       <p>Perth wind and winter rain can leave a fence leaning, loose or missing panels. A boundary fence also has to work with your neighbour, your block and the existing fence line. We install new boundary runs, replace damaged sections and repair the parts that can be saved.</p>
@@ -365,7 +274,7 @@ const SERVICES = [
       </ul>
 
       <h2>Boundary lines and approvals</h2>
-      <p>Know where the boundary is before work starts. If there is any doubt about the line, check your title plan or speak to a licensed surveyor. Fence height and location rules vary by council, and pool barriers have their own requirements. We can point out what needs checking, but we do not provide legal or surveying advice.</p>
+      <p>Know where the boundary is before work starts. If there is any doubt about the line, check your title plan or speak to a licensed surveyor. Fence height and location rules vary by council, especially for front fences and corner blocks. We can point out what needs checking, but we do not provide legal or surveying advice.</p>
 
       <h2>What affects the quote</h2>
       <ul>
@@ -389,7 +298,7 @@ const SERVICES = [
     name: 'Construction & outdoor works',
     short: 'Retaining walls, carports, patios and general building projects around the home.',
     title: 'Construction & Outdoor Works | Southern River Perth',
-    description: 'Construction and outdoor works across Southern River and Perth\'s south-east. Retaining walls, carports, patios, pergolas and general home projects.',
+    description: 'Construction and outdoor works across Southern River and Perth. Retaining walls, carports, patios, pergolas and general home projects.',
     eyebrow: 'Construction & outdoor works',
     h1: 'Construction & outdoor works',
     lead: 'Beyond fencing, we take on outdoor construction around the home — retaining walls, carports, patios and general building projects. One team, one point of contact.',
@@ -413,7 +322,7 @@ const SERVICES = [
       <p>Some retaining walls, carports and structural work need approvals, engineering or a building permit. Requirements vary by project and council. We will flag what needs checking and can work with your certifier, engineer or designer where required.</p>
 
       <h2>Fencing and construction together</h2>
-      <p>Because we also install fencing and gates, we can plan the outdoor works and the fence line together. A new retaining wall might change the fence height; a new carport might need a screen or gate. See our <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a> and <a href="/services/gates-automation/">gates and automation</a> services.</p>
+      <p>Because we also install fencing and gates, we can plan the outdoor works and the fence line together. A new retaining wall might change the fence height; a new carport might need a screen or gate. See our <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a> and <a href="/services/colorbond-gates/">Colorbond gates</a> services.</p>
 
       <h2>What affects the quote</h2>
       <ul>
@@ -447,20 +356,9 @@ const ARTICLES = [
     date: '2026-12-09'
   },
   {
-    slug: 'pool-fencing-safety-checklist-wa',
+    slug: 'horizontal-slat-fencing-perth',
     blog: BLOGS[1],
     title: BLOGS[1].title,
-    seoTitle: 'Pool Fence Safety Checklist for WA Homes',
-    description: 'A practical pool fence safety checklist for WA homeowners, covering gates, gaps, climbable objects and monthly checks.',
-    image: 'assets/slat-gate.jpg',
-    labels: ['Pool Fencing', 'Safety', 'Perth', 'Fencing'],
-    service: 'pool-fencing',
-    date: '2026-12-09'
-  },
-  {
-    slug: 'horizontal-slat-fencing-perth',
-    blog: BLOGS[2],
-    title: BLOGS[2].title,
     seoTitle: 'Horizontal Slat Fencing for Perth Homes',
     description: 'Why horizontal slat fencing is popular in Perth, how spacing affects privacy, and aluminium vs timber.',
     image: 'assets/slat-gate.jpg',
@@ -470,8 +368,8 @@ const ARTICLES = [
   },
   {
     slug: 'preparing-property-for-new-fence',
-    blog: BLOGS[3],
-    title: BLOGS[3].title,
+    blog: BLOGS[2],
+    title: BLOGS[2].title,
     seoTitle: 'Preparing Your Property for a New Fence',
     description: 'A simple checklist to prepare your property for a new fence: boundaries, access, services, pets and old fence removal.',
     image: 'assets/project-2.jpg',
@@ -745,7 +643,7 @@ function areaChips(excludeSlug) {
       <div class="container area-strip-inner">
         <div>
           <p class="eyebrow">Local service area</p>
-          <h2>Fencing across Perth&rsquo;s south-east</h2>
+          <h2>Fencing across Southern River &amp; Perth</h2>
         </div>
         <ul class="area-chips">
           ${AREAS.filter((area) => area.slug !== excludeSlug).map((area) => `<li><a href="/areas/${area.slug}/">${esc(area.name)}</a></li>`).join('\n          ')}
@@ -802,7 +700,7 @@ function servicePage(service) {
       url: SITE + `/services/${service.slug}/`,
       image: SITE + '/' + service.image,
       provider: { '@id': SITE + '/#business' },
-      areaServed: ['Southern River', 'Gosnells', 'Canning Vale', 'Harrisdale', 'Piara Waters', 'Armadale', 'Byford', 'Perth south-east']
+      areaServed: AREA_SERVED
     },
     breadcrumbSchema(crumbs),
     faqSchema(service.faqs)
@@ -889,7 +787,7 @@ function articlePage(article) {
           ${faqList(article.faqs)}
           <div class="article-cta">
             <h2>Need a fence or gate quoted?</h2>
-            <p>We measure on site and give you a clear written quote across Southern River and Perth's south-east.</p>
+            <p>We measure on site and give you a clear written quote across Southern River and Perth.</p>
             <a class="btn btn-accent" href="/#contact">Get a free quote</a>
           </div>
         </article>
@@ -912,21 +810,21 @@ function servicesIndex() {
     {
       '@type': 'CollectionPage',
       name: 'Fencing and construction services',
-      description: 'Fencing, gates and outdoor construction services across Southern River and Perth\'s south-east.',
+      description: 'Fencing, gates and outdoor construction services across Southern River and Perth.',
       url: SITE + '/services/'
     },
     breadcrumbSchema(crumbs)
   ];
   return head({
     title: 'Fencing & Construction Services | Southern River Perth',
-    description: 'Colorbond, aluminium slat and pool fencing, gates, boundary repairs and outdoor construction across Southern River and Perth\'s south-east.',
+    description: 'Colorbond and aluminium slat fencing, Colorbond gates, boundary repairs and outdoor construction across Southern River and Perth.',
     urlPath: '/services/',
     image: 'assets/project-3.jpg',
     schema: schema(pageSchema)
   }) + pageHero({
     eyebrow: 'What we do',
     h1: 'Fencing & construction services',
-    lead: 'One local team for fencing, gates and outdoor construction. We measure on site, quote clearly and install across Southern River and Perth\'s south-east.',
+    lead: 'One local team for fencing, gates and outdoor construction. We measure on site, quote clearly and install across Southern River and Perth.',
     image: 'assets/project-3.jpg',
     crumbs
   }) + `
@@ -970,14 +868,14 @@ function blogIndex() {
   ];
   return head({
     title: 'Fencing Guides for Perth Homeowners | Kapil Fencing',
-    description: 'Practical guides on Colorbond, aluminium slat and pool fencing, fence preparation and choosing the right fence for a Perth home.',
+    description: 'Practical guides on Colorbond, aluminium slat fencing and gates, fence preparation and choosing the right fence for a Perth home.',
     urlPath: '/blog/',
     image: 'assets/slat-gate.jpg',
     schema: schema(pageSchema)
   }) + pageHero({
     eyebrow: 'Fencing guides',
     h1: 'Fencing guides for Perth homeowners',
-    lead: 'Straight answers on materials, pool safety, boundary fences and getting your property ready for a new fence.',
+    lead: 'Straight answers on materials, gates, boundary fences and getting your property ready for a new fence.',
     image: 'assets/slat-gate.jpg',
     crumbs
   }) + `
@@ -1010,21 +908,21 @@ function areasIndex() {
     {
       '@type': 'CollectionPage',
       name: 'Fencing service areas',
-      description: 'Fencing, gates and outdoor works across Southern River and Perth\'s south-east.',
+      description: 'Fencing, gates and outdoor works across Southern River and Perth.',
       url: SITE + '/areas/'
     },
     breadcrumbSchema(crumbs)
   ];
   return head({
-    title: 'Fencing Service Areas | Southern River & Perth South-East',
-    description: 'Fencing service areas across Southern River, Gosnells, Canning Vale, Harrisdale, Piara Waters, Armadale and Byford. Local quotes and installs.',
+    title: 'Fencing Service Areas | Southern River & Across Perth',
+    description: 'Fencing across Southern River and Perth, including Gosnells, Canning Vale, Bayswater, Como, Applecross, Leeming and nearby suburbs. Free quotes.',
     urlPath: '/areas/',
     image: 'assets/project-4.jpg',
     schema: schema(pageSchema)
   }) + pageHero({
     eyebrow: 'Where we work',
     h1: 'Fencing service areas',
-    lead: 'We install fencing, gates and outdoor works across Southern River and Perth\'s south-east. Find your suburb below.',
+    lead: 'We install fencing, gates and outdoor works across Southern River and Perth. Find your suburb below.',
     image: 'assets/project-4.jpg',
     crumbs
   }) + `
@@ -1066,7 +964,7 @@ function areaPage(area) {
       provider: { '@id': SITE + '/#business' },
       areaServed: [
         { '@type': 'Place', name: `${area.name}, WA ${area.postcode}` },
-        'Perth south-east'
+        'Perth'
       ],
       inLanguage: 'en-AU'
     },
@@ -1107,7 +1005,7 @@ function calculatorPage() {
   ];
   const faqs = [
     ['How accurate is the fence cost calculator?', 'It gives a broad ballpark for planning only. The final price depends on the site measure, access, removal, ground conditions, gates and the exact specification.'],
-    ['What is not included in the estimate?', 'Retaining walls, permits, engineering, electrical work for automation, asbestos removal and any repairs to services are not included. These are quoted separately when needed.'],
+    ['What is not included in the estimate?', 'Retaining walls, permits, engineering, asbestos removal and any repairs to services are not included. These are quoted separately when needed.'],
     ['Why is aluminium slat fencing more than Colorbond?', 'Slat fencing uses more individual components and takes longer to set out and assemble. It is usually chosen for the look and airflow rather than the lowest cost per metre.'],
     ['Do you charge for a site measure?', 'No. We measure on site and give you a written quote with the scope and inclusions, with no obligation.']
   ];
@@ -1115,7 +1013,7 @@ function calculatorPage() {
     {
       '@type': 'WebPage',
       name: 'Fence cost calculator Perth',
-      description: 'A ballpark fencing cost calculator for Colorbond, aluminium slat and pool fencing in Perth.',
+      description: 'A ballpark fencing cost calculator for Colorbond and aluminium slat fencing in Perth.',
       url: SITE + '/tools/fence-calculator/',
       inLanguage: 'en-AU',
       isPartOf: { '@id': SITE + '/#website' }
@@ -1125,7 +1023,7 @@ function calculatorPage() {
   ];
   return head({
     title: 'Fence Cost Calculator Perth | Ballpark Fencing Prices',
-    description: 'Estimate a ballpark cost for Colorbond, aluminium slat or pool fencing in Perth. Enter the length, gates and removal for an indicative range.',
+    description: 'Estimate a ballpark cost for Colorbond or aluminium slat fencing in Perth. Enter the length, gates and removal for an indicative range.',
     urlPath: '/tools/fence-calculator/',
     image: 'assets/project-3.jpg',
     schema: schema(pageSchema)
@@ -1148,8 +1046,6 @@ function calculatorPage() {
                 <select id="calc-material" name="material">
                   <option value="colorbond">Colorbond boundary fence</option>
                   <option value="aluminium">Aluminium slat fence</option>
-                  <option value="pool-glass">Glass pool fence</option>
-                  <option value="pool-aluminium">Aluminium pool fence</option>
                 </select>
               </div>
               <div class="field">
@@ -1168,7 +1064,7 @@ function calculatorPage() {
               </div>
             </div>
             <button class="btn btn-accent" type="submit">Estimate ballpark cost</button>
-            <p class="form-note">Indicative Perth south-east pricing, reviewed December 2026. Includes GST. Excludes retaining, permits, engineering and electrical work.</p>
+            <p class="form-note">Indicative Perth pricing, reviewed December 2026. Includes GST. Excludes retaining, permits and engineering.</p>
           </form>
 
           <div class="calculator-result" id="calculator-result" role="status" aria-live="polite">
@@ -1189,7 +1085,7 @@ function calculatorPage() {
           </ul>
 
           <h2>What it does not include</h2>
-          <p>Retaining walls, engineering, permits, asbestos removal, electrical work for automation, repairs to underground services, landscaping and painting are not included. These are priced separately when they apply.</p>
+          <p>Retaining walls, engineering, permits, asbestos removal, repairs to underground services, landscaping and painting are not included. These are priced separately when they apply.</p>
 
           <h2>How to use the range</h2>
           <p>Use the range to compare materials and decide whether a project is worth pursuing, not to choose an installer on price alone. A cheap quote that leaves out removal, footings or gates is not comparable with a complete quote. Read <a href="/blog/colorbond-fencing-cost-perth/">what affects the cost of a Colorbond fence</a> for a fuller explanation.</p>
@@ -1203,10 +1099,8 @@ function calculatorPage() {
     <script>
       (function () {
         var rates = {
-          colorbond: [95, 140],
-          aluminium: [150, 240],
-          'pool-glass': [300, 480],
-          'pool-aluminium': [160, 260]
+          colorbond: [95, 115],
+          aluminium: [150, 240]
         };
         var form = document.getElementById('fence-calculator');
         var result = document.getElementById('calculator-result');
@@ -1227,9 +1121,9 @@ function calculatorPage() {
           var high = length * rate[1];
           var lines = [length + ' m of fencing at ' + money.format(rate[0]) + '–' + money.format(rate[1]) + ' per metre'];
           if (gates) {
-            low += gates * 650;
-            high += gates * 1500;
-            lines.push(gates + ' gate' + (gates === 1 ? '' : 's') + ' at ' + money.format(650) + '–' + money.format(1500) + ' each');
+            low += gates * 750;
+            high += gates * 1350;
+            lines.push(gates + ' gate' + (gates === 1 ? '' : 's') + ' at ' + money.format(750) + '–' + money.format(1350) + ' each');
           }
           if (removal) {
             low += length * 20;
@@ -1260,7 +1154,7 @@ function aboutPage() {
     {
       '@type': 'AboutPage',
       name: 'About Kapil Construction and Fencing',
-      description: 'A local fencing and construction business working across Southern River and Perth\'s south-east.',
+      description: 'A local fencing and construction business working across Southern River and Perth.',
       url: SITE + '/about/',
       inLanguage: 'en-AU',
       about: { '@id': SITE + '/#business' }
@@ -1269,21 +1163,21 @@ function aboutPage() {
   ];
   return head({
     title: 'About Kapil Construction & Fencing | Southern River',
-    description: 'Meet the local team behind Kapil Construction and Fencing. Colorbond, slat and pool fencing, gates and outdoor works across Perth\'s south-east.',
+    description: 'Meet the local team behind Kapil Construction and Fencing. Colorbond, slat fencing, gates and outdoor works across Perth.',
     urlPath: '/about/',
     image: 'assets/gate.jpg',
     schema: schema(pageSchema)
   }) + pageHero({
     eyebrow: 'Local & independent',
     h1: 'About Kapil Construction & Fencing',
-    lead: 'A local, independent fencing and construction business working across Southern River and Perth\'s south-east.',
+    lead: 'A local, independent fencing and construction business working across Southern River and Perth.',
     image: 'assets/gate.jpg',
     crumbs
   }) + `
     <section class="page-section">
       <div class="container content-layout">
         <article class="prose">
-          <p>Kapil Construction and Fencing is a local business based in Southern River. We install fencing, gates and outdoor construction for homeowners, new builds and property owners across Perth's south-east.</p>
+          <p>Kapil Construction and Fencing is a local business based in Southern River. We install fencing, gates and outdoor construction for homeowners, new builds and property owners across Perth.</p>
 
           <h2>One team from measure to handover</h2>
           <p>We keep the process simple. You call or message, we arrange a time to look at the site, and we give you a written quote that sets out the scope. The same team handles the installation and the clean-up, so you are not passed between a salesperson and a subcontractor.</p>
@@ -1294,20 +1188,18 @@ function aboutPage() {
             <li><a href="/services/colorbond-fencing/">Colorbond boundary, side and front fencing</a></li>
             <li><a href="/services/colorbond-gates/">Colorbond side, pedestrian and driveway gates</a></li>
             <li><a href="/services/aluminium-slat-fencing/">Aluminium slat fencing and screens</a></li>
-            <li><a href="/services/pool-fencing/">Pool fencing and self-closing gates</a></li>
-            <li><a href="/services/gates-automation/">Driveway, side and slat gates</a></li>
             <li><a href="/services/boundary-fencing-repairs/">Boundary fencing and repairs</a></li>
             <li><a href="/services/construction-outdoor-works/">Retaining walls and outdoor works</a></li>
           </ul>
 
           <h2>Where we work</h2>
-          <p>We work across <a href="/areas/southern-river/">Southern River</a>, <a href="/areas/gosnells/">Gosnells</a>, <a href="/areas/canning-vale/">Canning Vale</a>, <a href="/areas/harrisdale/">Harrisdale</a>, <a href="/areas/piara-waters/">Piara Waters</a>, <a href="/areas/armadale/">Armadale</a> and <a href="/areas/byford/">Byford</a>, plus nearby suburbs. See all <a href="/areas/">service areas</a>.</p>
+          <p>We work across ${AREAS.map((area) => `<a href="/areas/${area.slug}/">${area.name}</a>`).join(', ')}, plus nearby suburbs. See all <a href="/areas/">service areas</a>.</p>
 
           <h2>Business details</h2>
           <ul>
             <li><strong>Phone:</strong> <a href="tel:${TEL}">${PHONE}</a></li>
             <li><strong>Hours:</strong> Monday–Saturday, 6am–5pm. Sunday closed.</li>
-            <li><strong>Service area:</strong> Southern River and Perth's south-east. We come to you; there is no shopfront.</li>
+            <li><strong>Service area:</strong> Southern River and across Perth. We come to you; there is no shopfront.</li>
             <li><strong>Quotes:</strong> Free on-site measure and written quote.</li>
             <li><strong>ABN:</strong> Available on request.</li>
           </ul>
@@ -1425,7 +1317,7 @@ function llmsTxt() {
   const articles = ARTICLES.map((article) => `- [${article.title}](${SITE}/blog/${article.slug}/): ${article.description}`).join('\n');
   return `# Kapil Construction and Fencing
 
-> Fencing and construction business serving Southern River and Perth's south-east, Western Australia. Colorbond, aluminium slat and pool fencing, gates, boundary repairs and outdoor works. Free on-site measure and written quote. Phone 0404 584 062. Monday to Saturday, 6am to 5pm. Sunday closed. The business is mobile and does not publish a street address.
+> Fencing and construction business serving Southern River and across Perth, Western Australia. Colorbond and aluminium slat fencing, Colorbond gates, boundary repairs and outdoor works. Free on-site measure and written quote. Phone 0404 584 062. Monday to Saturday, 6am to 5pm. Sunday closed. The business is mobile and does not publish a street address.
 
 ## Services
 
