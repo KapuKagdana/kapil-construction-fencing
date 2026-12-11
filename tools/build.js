@@ -11,7 +11,7 @@ const SITE = 'https://kapilconstruction.com.au';
 const PHONE = '0404 584 062';
 const TEL = '+61404584062';
 const WHATSAPP = 'https://wa.me/61404584062';
-const TODAY = '2026-12-10';
+const TODAY = '2026-12-11';
 const AREA_NAMES = AREAS.map((area) => area.name);
 const AREA_SERVED = [...AREA_NAMES, 'Perth'];
 
