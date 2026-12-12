@@ -10,10 +10,30 @@ const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://kapilconstruction.com.au';
 const PHONE = '0404 584 062';
 const TEL = '+61404584062';
+const EMAIL = 'k864057052@icloud.com';
 const WHATSAPP = 'https://wa.me/61404584062';
-const TODAY = '2026-12-11';
+const TODAY = '2026-12-12';
 const AREA_NAMES = AREAS.map((area) => area.name);
 const AREA_SERVED = [...AREA_NAMES, 'Perth'];
+
+// Intrinsic dimensions keep image boxes stable while the page loads.
+const IMAGE_DIMENSIONS = {
+  'assets/colorbond-boundary-fence-canning-vale.webp': [1368, 1824],
+  'assets/colorbond-decorative-topper.webp': [1600, 1200],
+  'assets/colorbond-fence-bayswater-2.webp': [1600, 2133],
+  'assets/colorbond-fence-bayswater.webp': [1600, 1200],
+  'assets/colorbond-fence-southern-river.webp': [1600, 1200],
+  'assets/colorbond-laser-cut-topper.webp': [1600, 1200],
+  'assets/colorbond-side-gate-charcoal.webp': [1086, 1448],
+  'assets/colorbond-side-gate-perth-2.webp': [1600, 900],
+  'assets/colorbond-side-gate-perth.webp': [1600, 900],
+  'assets/double-gate.webp': [1600, 1093],
+  'assets/gate.webp': [1200, 1600],
+  'assets/project-2.webp': [1200, 1600],
+  'assets/project-3.webp': [1600, 1200],
+  'assets/project-4.webp': [1600, 1200],
+  'assets/slat-gate.webp': [1200, 1600]
+};
 
 const GTM_HEAD = `  <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -38,6 +58,7 @@ const BUSINESS = {
   image: SITE + '/assets/double-gate.jpg',
   logo: SITE + '/assets/logo.png',
   telephone: TEL,
+  email: EMAIL,
   contactPoint: {
     '@type': 'ContactPoint',
     telephone: TEL,
@@ -74,12 +95,21 @@ const BUSINESS = {
   priceRange: '$$'
 };
 
+const WEBSITE = {
+  '@type': 'WebSite',
+  '@id': SITE + '/#website',
+  url: SITE + '/',
+  name: 'Kapil Construction and Fencing',
+  inLanguage: 'en-AU',
+  publisher: { '@id': SITE + '/#business' }
+};
+
 const SERVICES = [
   {
     slug: 'colorbond-fencing',
     name: 'Colorbond fencing',
     short: 'Private, strong boundary fencing with a factory-baked colour finish.',
-    title: 'Colorbond Fencing Southern River & Perth | Kapil Construction',
+    title: 'Colorbond Fencing Southern River & Perth | Kapil',
     description: 'Colorbond fencing installed across Southern River and Perth. Boundary, side and front fences, gates and old fence removal. Free measure and quote.',
     eyebrow: 'Boundary & privacy fencing',
     h1: 'Colorbond fencing',
@@ -103,7 +133,7 @@ const SERVICES = [
       <p>See how a recent <a href="/blog/colorbond-fence-bayswater-monument-trimdek/">Monument Trimdek fence in Bayswater</a> was stepped and plinthed to follow a sloping side passage.</p>
 
       <h2>Colours, heights and gates</h2>
-      <p>Colour, height and profile are confirmed at the measure and quote, so the fence suits your home and the way the block sits. We can also build a matching gate for driveway or side access.</p>
+      <p>Colour, height and profile are confirmed at the measure and quote, so the fence suits your home and the way the block sits. We can also build a matching gate for driveway or side access. If you are choosing a finish, read the <a href="/blog/colorbond-colour-guide-perth/">Colorbond colour guide for Perth homes</a> before you commit.</p>
 
       <h2>Old fence removal and installation</h2>
       <p>A good fence installation starts before the first post goes in. We check access, the fence line, services and the condition of the old fence. On installation day, we set out the run, install the posts and panels, fit the gate and clean up. Removal and disposal can be included in the quote.</p>
@@ -129,10 +159,10 @@ const SERVICES = [
     slug: 'colorbond-gates',
     name: 'Colorbond gates',
     short: 'Side, pedestrian and driveway gates in Colorbond, with custom infill panels and lockable hardware.',
-    title: 'Colorbond Gates Perth | Side, Pedestrian & Driveway Gates',
-    description: 'Colorbond side, pedestrian and driveway gates across Perth. Custom infill panels, lockable latches and keypad locks. Free measure and quote.',
+    title: 'Colorbond Gates Southern River, Perth | Side & Driveway',
+    description: 'Colorbond side, pedestrian and driveway gates across Southern River and Perth. Custom infill panels, lockable latches and keypad locks. Free measure and quote.',
     eyebrow: 'Colorbond gates & access',
-    h1: 'Colorbond gates',
+    h1: 'Colorbond gates in Southern River & Perth',
     lead: 'Side access, pedestrian and driveway gates built to match your Colorbond fence — with custom widths, infill panels, lockable latches and keypad locks.',
     image: 'assets/double-gate.jpg',
     body: `
@@ -158,7 +188,7 @@ const SERVICES = [
 
       <h2>Double and sliding Colorbond driveway gates</h2>
       <p>A double Colorbond driveway gate gives a wide, consistent entrance and can be built to match the boundary fence. Double swing gates need clearance to open, so the driveway layout, slope and parked cars all matter. For a wide opening, a sliding Colorbond gate in Perth is often easier to live with because it does not swing into the driveway.</p>
-      <p>Sliding gates need somewhere to travel. Depending on the site, that can be a ground track or a cantilever system that slides clear of the opening. The posts and frame have to be sized for the gate weight and wind load, and the gate needs to close against a solid stop. If you plan to add automation later, tell us at quote stage so the frame and posts are built for it.</p>
+      <p>Sliding gates need somewhere to travel. Depending on the site, that can be a ground track or a cantilever system that slides clear of the opening. The posts and frame have to be sized for the gate weight and wind load, and the gate needs to close against a solid stop.</p>
 
       <h2>Custom Colorbond gates and infill panels</h2>
       <p>Not every opening is a standard size. A custom Colorbond gate and infill panel can solve the awkward gaps that appear between a gate, a wall, a pier and the end of a fence run. The gate is made to the measured opening, and the infill panel is a fixed section built to match the fence profile and colour, so the finished line looks deliberate rather than patched.</p>
@@ -249,7 +279,7 @@ const SERVICES = [
       <p>We also install <a href="/services/colorbond-fencing/">Colorbond fencing</a> for solid boundary privacy and <a href="/services/colorbond-gates/">Colorbond gates</a> for side and driveway access.</p>
 
       <h2>Matching gates</h2>
-      <p>A slat fence looks best with a matching slat gate. Because the fence is light and rigid, it suits swing and sliding gates. We build the gate to the measured opening and match the slat profile, spacing and powder-coat colour to the fence.</p>
+      <p>A slat fence looks best with a matching slat gate. Because the fence is light and rigid, it suits swing and sliding gates. We build the gate to the measured opening and match the slat profile, spacing and powder-coat colour to the fence. See the <a href="/blog/horizontal-slat-fencing-perth/">horizontal slat fencing guide</a> for spacing and privacy details.</p>
 
       <h2>What affects the quote</h2>
       <ul>
@@ -323,10 +353,10 @@ const SERVICES = [
     description: 'Construction and outdoor works across Southern River and Perth. Retaining walls, carports, patios, pergolas and general home projects.',
     eyebrow: 'Construction & outdoor works',
     h1: 'Construction & outdoor works',
-    lead: 'Beyond fencing, we take on outdoor construction around the home — retaining walls, carports, patios and general building projects. One team, one point of contact.',
+    lead: 'Beyond fencing, we take on outdoor construction around the home — retaining walls, carports, patios and general building projects. One point of contact from quote to handover.',
     image: 'assets/project-2.jpg',
     body: `
-      <p>Outdoor projects often start with one job and grow into another: a retaining wall changes the ground level, a new patio needs a screen, and a carport needs a fence line resolved first. We take on construction and outdoor works around the home so the scope can be handled by one team.</p>
+      <p>Outdoor projects often start with one job and grow into another: a retaining wall changes the ground level, a new patio needs a screen, and a carport needs a fence line resolved first. We take on construction and outdoor works around the home so the scope can be handled by one point of contact.</p>
 
       <h2>What we take on</h2>
       <ul>
@@ -344,7 +374,7 @@ const SERVICES = [
       <p>Some retaining walls, carports and structural work need approvals, engineering or a building permit. Requirements vary by project and council. We will flag what needs checking and can work with your certifier, engineer or designer where required.</p>
 
       <h2>Fencing and construction together</h2>
-      <p>Because we also install fencing and gates, we can plan the outdoor works and the fence line together. A new retaining wall might change the fence height; a new carport might need a screen or gate. See our <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a> and <a href="/services/colorbond-gates/">Colorbond gates</a> services.</p>
+      <p>Because we also install fencing and gates, we can plan the outdoor works and the fence line together. A new retaining wall might change the fence height; a new carport might need a screen or gate. See our <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a> and <a href="/services/colorbond-gates/">Colorbond gates</a> services. If the work is part of a new build, the <a href="/blog/fencing-a-new-build-perth/">new build fencing checklist</a> explains the timing.</p>
 
       <h2>What affects the quote</h2>
       <ul>
@@ -382,7 +412,7 @@ const ARTICLES = [
     blog: BLOGS[1],
     title: BLOGS[1].title,
     seoTitle: 'Horizontal Slat Fencing for Perth Homes',
-    description: 'Why horizontal slat fencing is popular in Perth, how spacing affects privacy, and aluminium vs timber.',
+    description: 'Why horizontal slat fencing is popular in Perth, how slat width and spacing affect privacy and airflow, and how aluminium compares with timber.',
     image: 'assets/slat-gate.jpg',
     labels: ['Slat Fencing', 'Privacy', 'Perth', 'Fencing'],
     service: 'aluminium-slat-fencing',
@@ -393,7 +423,7 @@ const ARTICLES = [
     blog: BLOGS[2],
     title: BLOGS[2].title,
     seoTitle: 'Preparing Your Property for a New Fence',
-    description: 'A simple checklist to prepare your property for a new fence: boundaries, access, services, pets and old fence removal.',
+    description: 'A simple checklist to prepare your property for a new fence: boundaries, access, underground services, pets, old fence removal and installation day.',
     image: 'assets/project-2.jpg',
     labels: ['Fencing', 'Home Improvement', 'Perth'],
     service: 'boundary-fencing-repairs',
@@ -447,14 +477,80 @@ function articleHtml(article) {
   );
 }
 
+const RELATED_GUIDES = {
+  'fence-installation-day-guide': [
+    'preparing-property-for-new-fence',
+    'colorbond-fencing-cost-perth',
+    'colorbond-boundary-fence-canning-vale'
+  ],
+  'fencing-a-new-build-perth': [
+    'fence-installation-day-guide',
+    'preparing-property-for-new-fence',
+    'colorbond-fencing-cost-perth'
+  ],
+  'horizontal-slat-fencing-perth': [
+    'colorbond-vs-aluminium-fencing-perth',
+    'best-fence-for-privacy-perth',
+    'colorbond-colour-guide-perth'
+  ],
+  'colorbond-colour-guide-perth': [
+    'colorbond-vs-timber-fencing-perth',
+    'best-fence-for-privacy-perth',
+    'colorbond-fencing-cost-perth'
+  ]
+};
+
+function relatedGuides(article) {
+  const explicit = RELATED_GUIDES[article.slug];
+  const related = explicit
+    ? explicit.map((slug) => ARTICLES.find((item) => item.slug === slug)).filter(Boolean)
+    : ARTICLES
+      .filter((item) => item.slug !== article.slug)
+      .sort((a, b) => Number(b.service === article.service) - Number(a.service === article.service))
+      .slice(0, 3);
+
+  return `<section class="related-guides" aria-labelledby="related-guides-title">
+            <h2 id="related-guides-title">Related fencing guides</h2>
+            <ul>
+              ${related.map((item) => `<li><a href="/blog/${item.slug}/">${esc(item.title)}</a></li>`).join('\n              ')}
+            </ul>
+            <p><a class="text-link" href="/blog/">Read all fencing guides</a></p>
+          </section>`;
+}
+
 function webp(imagePath) {
   return imagePath ? imagePath.replace(/\.(jpe?g|png)$/i, '.webp') : imagePath;
+}
+
+function imageVariant(imagePath, width) {
+  const source = webp(imagePath);
+  const dimensions = IMAGE_DIMENSIONS[source];
+  if (!dimensions || dimensions[0] <= width) return source;
+  return source.replace(/\.webp$/i, `-${width}.webp`);
+}
+
+function responsiveImage(imagePath, { alt, sizes, loading = 'lazy' }) {
+  const source = '/' + webp(imagePath);
+  const dimensions = IMAGE_DIMENSIONS[webp(imagePath)] || [1600, 1200];
+  const widths = [480, 800, 1200].filter((width) => width < dimensions[0]);
+  const srcset = widths
+    .map((width) => `/${imageVariant(imagePath, width)} ${width}w`)
+    .concat(`${source} ${dimensions[0]}w`)
+    .join(', ');
+  const fallback = widths.includes(800)
+    ? `/${imageVariant(imagePath, 800)}`
+    : widths.includes(480)
+      ? `/${imageVariant(imagePath, 480)}`
+      : source;
+
+  return `<img src="${fallback}" srcset="${srcset}" sizes="${sizes}" width="${dimensions[0]}" height="${dimensions[1]}" alt="${esc(alt)}" loading="${loading}" decoding="async">`;
 }
 
 function head({ title, description, urlPath, image, schema, type = 'website', published, modified }) {
   const url = SITE + urlPath;
   const imageUrl = SITE + '/' + (image || 'assets/double-gate.jpg');
   const heroUrl = SITE + '/' + webp(image || 'assets/double-gate.jpg');
+  const mobileHeroUrl = SITE + '/' + imageVariant(image || 'assets/double-gate.jpg', 1200);
   const modifiedDate = modified || published || TODAY;
   const articleMeta = type === 'article' && published
     ? `  <meta property="article:published_time" content="${published}T09:00:00+08:00">
@@ -474,7 +570,10 @@ ${GTM_HEAD}
   <meta name="theme-color" content="#171b1e">
   <link rel="canonical" href="${url}">
   <link rel="alternate" type="application/rss+xml" title="Kapil Construction &amp; Fencing guides" href="${SITE}/feed.xml">
-  <link rel="preload" as="image" href="${heroUrl}" fetchpriority="high">
+  <link rel="preload" as="image" href="${mobileHeroUrl}" media="(max-width: 760px)" fetchpriority="high">
+  <link rel="preload" as="image" href="${heroUrl}" media="(min-width: 761px)" fetchpriority="high">
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:type" content="${type}">
@@ -482,11 +581,11 @@ ${GTM_HEAD}
   <meta property="og:site_name" content="Kapil Construction &amp; Fencing">
   <meta property="og:locale" content="en_AU">
   <meta property="og:image" content="${imageUrl}">
+  <meta property="og:image:alt" content="${esc(title)}">
 ${articleMeta}  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="${imageUrl}">
+  <meta name="twitter:image:alt" content="${esc(title)}">
   <link rel="icon" href="/assets/logo.png" type="image/png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
   <script type="application/ld+json">${JSON.stringify(schema)}</script>
 </head>
@@ -501,7 +600,7 @@ ${GTM_BODY}
 function header() {
   return `<header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="/" aria-label="Kapil Construction and Fencing home">
+      <a class="brand" href="/" aria-label="Kapil Construction &amp; Fencing home">
         <img src="/assets/logo.png" alt="" width="52" height="52">
         <span class="brand-text">
           <strong>Kapil</strong>
@@ -574,7 +673,7 @@ function breadcrumbs(items) {
 }
 
 function pageHero({ eyebrow, h1, lead, image, crumbs }) {
-  return `<section class="page-hero" style="--page-hero-image:url('/${webp(image)}')">
+  return `<section class="page-hero" style="--page-hero-image:url('/${webp(image)}'); --page-hero-image-mobile:url('/${imageVariant(image, 1200)}')">
       <div class="container">
         ${breadcrumbs(crumbs)}
         <p class="eyebrow">${esc(eyebrow)}</p>
@@ -676,7 +775,7 @@ function areaChips(excludeSlug) {
 }
 
 function schema(graph) {
-  return { '@context': 'https://schema.org', '@graph': [BUSINESS].concat(graph) };
+  return { '@context': 'https://schema.org', '@graph': [BUSINESS, WEBSITE].concat(graph) };
 }
 
 function breadcrumbSchema(items) {
@@ -812,6 +911,7 @@ function articlePage(article) {
             <p>We measure on site and give you a clear written quote across Southern River and Perth.</p>
             <a class="btn btn-accent" href="/#contact">Get a free quote</a>
           </div>
+          ${relatedGuides(article)}
         </article>
         ${sidebar({ currentArticle: article })}
       </div>
@@ -846,7 +946,7 @@ function servicesIndex() {
   }) + pageHero({
     eyebrow: 'What we do',
     h1: 'Fencing & construction services',
-    lead: 'One local team for fencing, gates and outdoor construction. We measure on site, quote clearly and install across Southern River and Perth.',
+    lead: 'One local contact for fencing, gates and outdoor construction. We measure on site, quote clearly and install across Southern River and Perth.',
     image: 'assets/project-3.jpg',
     crumbs
   }) + `
@@ -861,6 +961,26 @@ function servicesIndex() {
             <p>${esc(service.short)}</p>
             <a class="text-link" href="/services/${service.slug}/">View service</a>
           </article>`).join('\n          ')}
+        </div>
+        <div class="services-copy">
+          <h2>One local contact for the whole job</h2>
+          <p>Most jobs start with a site measure. We check the fence line, access, levels, services and the condition of the existing fence before quoting, so the price is based on the actual block rather than a phone estimate. The written quote sets out the fence or gate specification, removal, disposal, inclusions and anything that still needs confirming.</p>
+          <p>You deal with the same local contact from the first call through to the clean-up. If something on site does not match the quote, it is raised before the work starts. If the existing fence can be repaired instead of replaced, we will say so. Read more <a href="/about/">about how we work</a>.</p>
+
+          <h2>What a written quote covers</h2>
+          <ul>
+            <li>Supply and installation at the agreed height, colour and profile</li>
+            <li>Concrete footings, posts, rails and panels or slats</li>
+            <li>Gate frames, hinges, latches, locks or keypads</li>
+            <li>Removal and disposal of the old fence when included</li>
+            <li>Access, slope and site conditions that affect the installation</li>
+            <li>Clean-up and the expected timeframe</li>
+          </ul>
+          <p>Approvals, engineering, retaining walls, asbestos removal and repairs to underground services are priced separately when they apply. We flag those items before work starts so there are no surprises later.</p>
+
+          <h2>Choosing the right fence or gate</h2>
+          <p>Colorbond is the usual choice for a solid, private boundary with minimal maintenance. Aluminium slat fencing suits courtyards, front boundaries and side screens where you want privacy with airflow. For a damaged fence, a section repair or replacement panel is often enough. Gates can be built to match the fence in Colorbond or aluminium, with hardware to suit daily use.</p>
+          <p>We work across Southern River, Gosnells, Canning Vale, Harrisdale, Piara Waters, Como, Bayswater and nearby suburbs. See the <a href="/areas/">service areas</a> page for local notes, or use the <a href="/tools/fence-calculator/">fence cost calculator</a> for a planning range before the measure.</p>
         </div>
         <p class="section-more">
           <a class="text-link" href="/areas/">See all service areas</a>
@@ -905,7 +1025,7 @@ function blogIndex() {
       <div class="container">
         <div class="blog-grid">
           ${ARTICLES.map((article) => `<article class="post-card">
-            <a href="/blog/${article.slug}/" class="post-image"><img src="/${webp(article.image)}" alt="${esc(article.title)}" loading="lazy"></a>
+            <a href="/blog/${article.slug}/" class="post-image">${responsiveImage(article.image, { alt: article.title, sizes: '(max-width: 760px) calc(100vw - 2.5rem), 560px' })}</a>
             <div class="post-content">
               <p class="post-meta">${formatDate(article.date || TODAY)} · ${readingTime(article.blog.content)} min read</p>
               <h2><a href="/blog/${article.slug}/">${esc(article.title)}</a></h2>
@@ -1185,7 +1305,7 @@ function aboutPage() {
   ];
   return head({
     title: 'About Kapil Construction & Fencing | Southern River',
-    description: 'Meet the local team behind Kapil Construction and Fencing. Colorbond, slat fencing, gates and outdoor works across Perth.',
+    description: 'A local, independent fencing and construction business in Southern River. Colorbond, slat fencing, gates and outdoor works across Perth.',
     urlPath: '/about/',
     image: 'assets/gate.jpg',
     schema: schema(pageSchema)
@@ -1201,9 +1321,9 @@ function aboutPage() {
         <article class="prose">
           <p>Kapil Construction and Fencing is a local business based in Southern River. We install fencing, gates and outdoor construction for homeowners, new builds and property owners across Perth.</p>
 
-          <h2>One team from measure to handover</h2>
-          <p>We keep the process simple. You call or message, we arrange a time to look at the site, and we give you a written quote that sets out the scope. The same team handles the installation and the clean-up, so you are not passed between a salesperson and a subcontractor.</p>
-          <p>If something on site does not match the quote, we raise it before the work starts. If a fence can be repaired instead of replaced, we will say so.</p>
+          <h2>One point of contact from measure to handover</h2>
+          <p>We keep the process simple. You call or message, we arrange a time to look at the site, and we give you a written quote that sets out the scope. The same person handles the installation and the clean-up, so you are not passed between a salesperson and a subcontractor.</p>
+          <p>If something on site does not match the quote, we raise it before the work starts. If a fence can be repaired instead of replaced, we will say so. Our <a href="/blog/">fencing guides</a> also explain costs, heights, boundaries and gate hardware before you book a measure.</p>
 
           <h2>What we do</h2>
           <ul>
@@ -1220,6 +1340,7 @@ function aboutPage() {
           <h2>Business details</h2>
           <ul>
             <li><strong>Phone:</strong> <a href="tel:${TEL}">${PHONE}</a></li>
+            <li><strong>Email:</strong> <a href="mailto:${EMAIL}">${EMAIL}</a></li>
             <li><strong>Hours:</strong> Monday–Saturday, 6am–5pm. Sunday closed.</li>
             <li><strong>Service area:</strong> Southern River and across Perth. We come to you; there is no shopfront.</li>
             <li><strong>Quotes:</strong> Free on-site measure and written quote.</li>
@@ -1363,6 +1484,7 @@ ${articles}
 ## Contact
 
 - Phone: 0404 584 062
+- Email: ${EMAIL}
 - WhatsApp: https://wa.me/61404584062
 - Website: ${SITE}/
 `;

@@ -65,7 +65,7 @@ module.exports = [
     lga: 'City of Gosnells',
     image: 'assets/project-4.jpg',
     title: 'Fencing Gosnells | Kapil Construction & Fencing',
-    description: 'Fencing and fence repairs in Gosnells. Colorbond boundary fences, slat front fences and gates. Local team, free measure and written quote.',
+    description: 'Fencing and fence repairs in Gosnells. Colorbond boundary fences, slat front fences and gates. Local installer, free measure and written quote.',
     lead: 'Boundary fencing, front fences, gates and repairs for established Gosnells homes and larger blocks.',
     body: `
 <p>Gosnells has a lot of established housing, and many of those fences have been standing for decades. When a fence is leaning, rusted or missing panels, the first question is whether to repair it or replace the run. We look at the posts, rails, footings and the condition of the panels before recommending either option.</p>
@@ -180,7 +180,7 @@ module.exports = [
     postcode: '6112',
     lga: 'City of Armadale',
     image: 'assets/slat-gate.jpg',
-    title: 'Colorbond Fencing & Gates Piara Waters | Kapil Construction',
+    title: 'Colorbond Fencing & Gates Piara Waters | Kapil',
     description: 'Colorbond fencing and gates in Piara Waters. Boundary fences, side and pedestrian gates, slat screens and free written quotes.',
     h1: 'Colorbond Fencing & Gates in Piara Waters',
     lead: 'Colorbond fencing and gates for Piara Waters families, including side access, narrow passages and estate colour matching.',
@@ -296,7 +296,7 @@ module.exports = [
     postcode: '6152',
     lga: 'City of South Perth',
     image: 'assets/project-3.jpg',
-    title: 'Colorbond Gates Como | Fencing & Gates | Kapil Construction',
+    title: 'Colorbond Gates Como | Fencing & Gates | Kapil',
     description: 'Colorbond gates and fencing in Como. Side access, pedestrian and driveway gates, plus boundary fence replacement. Free measure and written quote.',
     h1: 'Colorbond Gates & Fencing in Como',
     lead: 'Colorbond gates, boundary fencing and repairs for Como’s older homes, narrow side access and riverside blocks.',
@@ -412,31 +412,28 @@ module.exports = [
     description: 'Colorbond boundary fencing, aluminium slat screens and gates in Balcatta. Fence replacement, narrow side access and repairs. Free written quotes.',
     lead: 'Fencing and gates for Balcatta’s established homes, duplexes and busy family blocks.',
     body: `
-<p>Balcatta has a lot of established housing from the 1970s onward, plus duplexes and redeveloped blocks. Many of the original boundary fences are now due for replacement, and the side access on older lots can be tighter than it looks from the street.</p>
+<p>Balcatta runs from original 1960s and 1970s family homes to street-front villas, duplexes and newer infill. That mix changes the fencing job. An older block may need a full boundary replacement, while a villa or duplex often needs a side gate, a courtyard screen or a repair that matches the fence already there.</p>
 
-<h2>Replacing an older boundary fence</h2>
-<p>If the fence is rusting at the base, leaning or has loose posts, a full run replacement is often the most economical option. We check the fence line, footings and access before quoting, and removal and disposal can be included. A new Colorbond boundary gives privacy and a clean finish without the maintenance of timber. See <a href="/services/colorbond-fencing/">Colorbond fencing</a>.</p>
+<h2>Older fences on original Balcatta blocks</h2>
+<p>Many original fences have rusted through at the base or have posts that have moved in the soil. Patched panels can keep a fence going for a while, but once several bays are failing, a new run is usually the better spend. We check the footings, fence line and access before quoting, and removal and disposal can be included. See <a href="/services/colorbond-fencing/">Colorbond fencing</a>.</p>
 
-<h2>Narrow side access and gates</h2>
-<p>Older Balcatta blocks often have a single side passage with a shed, paving or services along the fence line. A gate that is too wide or swings the wrong way makes the passage hard to use. We build Colorbond side and pedestrian gates to the measured opening, with lockable latches, keyed locks or keypads. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
+<h2>Side access behind the carport</h2>
+<p>On a typical Balcatta block, the side passage runs past the carport to the rear patio, shed or clothesline. The gate has to clear the paving, miss the car and still be easy to open with an armful of bins. We measure the clear opening and build the gate to suit the swing, with a lockable latch, keyed lock or keypad. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
 
-<h2>Front fences and courtyard screens</h2>
-<p>Aluminium slat fencing suits Balcatta front yards and courtyards where a solid wall would feel heavy. It provides privacy with airflow and can be matched with a slat gate. For a more traditional look, a low Colorbond front fence can define the boundary without closing off the house. See <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a>.</p>
+<h2>Villas, duplexes and shared boundaries</h2>
+<p>Street-front villas and duplexes often share a boundary or a common driveway. Before changing a shared fence, confirm who owns it and what the strata by-laws require. Where the fence is being repaired rather than replaced, we try to match the existing profile and colour so the repair does not stand out. See <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a>.</p>
 
-<h2>Repairs and smaller jobs</h2>
-<p>Not every fence needs replacing. A damaged panel, a leaning post or a gate that will not latch can often be repaired. We assess the surrounding fence and match the existing profile where materials are available. See <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a>.</p>
-
-<h2>Approvals and estate rules</h2>
-<p>Front fence rules are set by the City of Stirling, and corner blocks can have extra sightline requirements. Check the current requirements before ordering. If the property is part of a strata or survey-strata complex, confirm the by-laws and common-property responsibilities before changing a boundary fence.</p>
+<h2>Front fences on busy roads</h2>
+<p>Homes on or near Wanneroo Road and Balcatta Road often want more separation from the street without building a solid wall. A low Colorbond fence defines the boundary, while an <a href="/services/aluminium-slat-fencing/">aluminium slat fence</a> screens the front yard and still lets air through. Front fence height, setback and corner sightlines are set by the City of Stirling, so check the current rules before ordering.</p>
 
 <h2>Nearby suburbs</h2>
 <p>We also work in <a href="/areas/bayswater/">Bayswater</a>, <a href="/areas/victoria-park/">Victoria Park</a> and <a href="/areas/leeming/">Leeming</a>. See all <a href="/areas/">service areas</a>.</p>
 `,
     faqs: [
-      ['Do you replace old Colorbond fences in Balcatta?', 'Yes. We quote removal, disposal and a new run to the same boundary, with fresh posts and concrete footings.'],
-      ['Can you build a gate for a narrow side passage?', 'Yes. We measure the clear opening and the swing, then build the gate to suit the passage and the way it is used.'],
-      ['Do you install slat fencing?', 'Yes. Aluminium slat fencing suits front yards, courtyards and screens, and can be matched with a slat gate.'],
-      ['Do I need approval for a front fence?', 'Front fence rules vary by height, location and council. Check with the City of Stirling before ordering, especially on a corner block.']
+      ['Can you replace only the damaged panels on a Balcatta fence?', 'Sometimes. If the posts and rails are sound, a section repair can work. If the base is rusted or several posts have moved, we will explain why a full run is likely to last longer.'],
+      ['My side gate scrapes on the paving. Can it be fixed?', 'Usually. We check the hinge side, post alignment and clearance, then adjust the gate or rebuild it to the measured opening if the frame has dropped.'],
+      ['Do villa or duplex owners need approval for a shared fence?', 'Check the strata by-laws and who owns the boundary before work starts. We can quote the fencing once the responsibility is clear.'],
+      ['What fence height is allowed at the front?', 'Front fence rules vary by height, location and council. Check with the City of Stirling before ordering, especially on a corner block.']
     ],
     nearby: ['bayswater', 'victoria-park', 'leeming']
   },
@@ -485,30 +482,28 @@ module.exports = [
     description: 'Colorbond boundary fences, slat screens and side gates in Booragoon. Fence replacement, repairs and free written quotes.',
     lead: 'Colorbond boundary fences, slat screens and side gates for Booragoon family homes.',
     body: `
-<p>Booragoon is an established family suburb with a lot of homes from the 1970s and 1980s. Many of those original fences are now due for replacement, and the side access and established gardens often shape how the job is planned.</p>
+<p>Booragoon is an established City of Melville suburb centred on Garden City and Booragoon Lake. Its streets have a mix of mid-century and 1980s homes, established trees and mature gardens, so a fencing job often comes down to access, levels and matching the house rather than starting from a blank block.</p>
 
-<h2>Replacing an original boundary fence</h2>
-<p>If the fence is rusting at the base, leaning or has loose posts, a full run replacement is usually more economical than patching panel after panel. We check the fence line, footings and access before quoting, and removal and disposal can be included. A new Colorbond boundary gives privacy and a clean finish. See <a href="/services/colorbond-fencing/">Colorbond fencing</a>.</p>
+<h2>Replacing a fence on a mature block</h2>
+<p>Original fences in Booragoon sometimes combine brick piers with timber or an early Colorbond panel. The piers can sometimes stay if they are sound and the footings are stable; if they have moved, a complete new run is usually the better result. We inspect the existing structure, the boundary line and the room needed for new posts before pricing the replacement.</p>
+<p>Established gardens, paving and reticulation can make the fence line tighter than it looks. We plan where panels will be carried and where the old fence will be stacked, so the access does not damage the garden. <a href="/services/colorbond-fencing/">Colorbond fencing</a> is the usual choice for a private, low-maintenance boundary.</p>
 
-<h2>Side access and gates</h2>
-<p>Booragoon homes often have a side passage used for bins, bikes and the clothesline. A gate built to the measured opening, with the right hinge side and clearance, keeps the passage usable and the back yard secure. We build Colorbond side and pedestrian gates with lockable latches, keyed locks or keypads. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
+<h2>Side gates near the carport</h2>
+<p>Many Booragoon homes have a side gate between the carport and the house. That gate gets used for bins, bikes, the clothesline and garden access, so the clear opening and hinge side matter. A gate that binds on paving or swings into the parked car becomes a daily frustration. We measure the opening and build a <a href="/services/colorbond-gates/">Colorbond side gate</a> with a latch, lock or keypad to suit the household.</p>
 
-<h2>Slat screens and courtyards</h2>
-<p>Aluminium slat fencing is a practical way to screen a courtyard, bin area or patio without building a solid wall. It provides privacy with airflow and can be matched with a slat gate. See <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a>.</p>
+<h2>Front fences and street presentation</h2>
+<p>The front fence is part of the street view, especially on the approach to Garden City. A low Colorbond fence can define the boundary, while an <a href="/services/aluminium-slat-fencing/">aluminium slat fence</a> gives a lighter, more open look and can screen a courtyard or bin area. Front fence height and corner sightlines are controlled by the City of Melville, so confirm the current requirements before ordering.</p>
 
-<h2>Repairs and smaller jobs</h2>
-<p>A damaged panel, a leaning post or a gate that will not latch can often be repaired. We assess the surrounding fence and match the existing profile where materials are available. See <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a>.</p>
-
-<h2>Approvals and front fences</h2>
-<p>Front fence rules are set by the City of Melville, and corner blocks can have extra sightline requirements. Check the current requirements before ordering. If the property is in a strata complex, confirm the by-laws and common-property responsibilities before changing a boundary fence.</p>
+<h2>Strata and shared boundaries</h2>
+<p>Some Booragoon properties are strata or survey-strata. Before changing a boundary fence, confirm who owns the fence and what the by-laws require. A <a href="/services/boundary-fencing-repairs/">repair</a> may be the simpler option where the fence is structurally sound but a panel or gate has failed.</p>
 
 <h2>Nearby suburbs</h2>
 <p>We also work in <a href="/areas/applecross/">Applecross</a>, <a href="/areas/bull-creek/">Bull Creek</a> and <a href="/areas/leeming/">Leeming</a>. See all <a href="/areas/">service areas</a>.</p>
 `,
     faqs: [
-      ['Do you replace old fences in Booragoon?', 'Yes. We quote removal, disposal and a new run to the same boundary, with fresh posts and concrete footings.'],
+      ['Can you reuse the brick piers on an older Booragoon fence?', 'Sometimes. If the piers are straight, sound and properly founded, they may be reused with a new panel run. If they have moved or cracked, we will explain why a full replacement is safer.'],
       ['Can you build a gate for a narrow side passage?', 'Yes. We measure the clear opening and the swing, then build the gate to suit the passage and the way it is used.'],
-      ['Do you install slat fencing?', 'Yes. Aluminium slat fencing suits courtyards, bin areas and patio screens, and can be matched with a slat gate.'],
+      ['Do you work around established gardens and paving?', 'Yes. We plan access, panel handling and old fence removal around the garden, and flag anything that needs to be moved before work starts.'],
       ['Do I need approval for a front fence?', 'Front fence rules vary by height, location and council. Check with the City of Melville before ordering, especially on a corner block.']
     ],
     nearby: ['applecross', 'bull-creek', 'leeming']
@@ -523,27 +518,30 @@ module.exports = [
     description: 'Fencing and gate work in Bull Creek: Colorbond boundary fences, slat screens, side access gates and repairs. Free measure and written quote.',
     lead: 'Fencing and gate work for Bull Creek homes, including boundary replacements, side access and repairs.',
     body: `
-<p>Bull Creek is an established suburb with a mix of original homes, renovated houses and newer infill. Many of the older boundary fences are due for replacement, and the side access and established gardens often decide how the job is planned.</p>
+<p>Bull Creek sits between the Kwinana Freeway, Leach Highway and the creek reserve. Most of the housing was built through the 1970s and 1980s, with some newer infill, and the blocks are often wider and deeper than those in newer estates. That means longer boundary runs, bigger gardens and a side passage that has to work for the whole household.</p>
 
-<h2>Boundary fence replacement</h2>
-<p>If the fence is rusting at the base, leaning or has loose posts, a full run replacement is usually the tidy option. We check the fence line, footings and access before quoting, and removal and disposal can be included. A new Colorbond boundary gives solid privacy and a low-maintenance finish. See <a href="/services/colorbond-fencing/">Colorbond fencing</a>.</p>
+<h2>Replacing a long boundary run</h2>
+<p>Original timber and early Colorbond fences in Bull Creek are now showing their age. Rusted bases, split palings and posts that have moved are common, and patching one section often just moves the problem along the boundary. We measure the full run, check the fence line and footings, and quote removal and disposal with the new fence. <a href="/services/colorbond-fencing/">Colorbond fencing</a> gives a solid, low-maintenance boundary that suits a large backyard.</p>
 
-<h2>Side access and gates</h2>
-<p>A side gate that is too wide, swings the wrong way or will not latch makes the passage hard to use every day. We build Colorbond side and pedestrian gates to the measured opening, with lockable latches, keyed locks or keypads. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
+<h2>Side access for bins, bikes and the mower</h2>
+<p>A wide block often has a long side run to the rear yard. If the gate is too narrow, the bins and mower have to be lifted through, and if it swings the wrong way it blocks the path. We build the gate around the measured opening and the way the passage is used, with a lockable latch, keyed lock or keypad. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
 
-<h2>Repairs and storm damage</h2>
-<p>A damaged panel, a leaning post or a gate that no longer lines up can often be repaired without replacing the whole fence. We assess the surrounding fence and match the existing profile where materials are available. See <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a>.</p>
+<h2>Trees, roots and the fence line</h2>
+<p>Established trees are one of the reasons Bull Creek feels green, but roots and shade affect fencing. We flag tree roots and underground services before digging, and set posts clear of anything that could be damaged. If a tree is protected or very close to the boundary, get arborist advice before the fence is replaced.</p>
 
-<h2>Front fences and screens</h2>
-<p>Aluminium slat fencing can screen a front yard, courtyard or bin area without making the property feel closed in. It provides privacy with airflow and can be matched with a slat gate. Check the City of Melville requirements for front fence height and corner sightlines before ordering. See <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a>.</p>
+<h2>Front fences and the City of Melville</h2>
+<p>A front fence can screen the yard from the street without making the block feel closed in. An <a href="/services/aluminium-slat-fencing/">aluminium slat fence</a> is a good fit where airflow and a modern line matter, while Colorbond suits a more private front boundary. Front fence height, setback and corner sightlines are controlled by the City of Melville, so confirm the current requirements before ordering.</p>
+
+<h2>Storm damage and smaller repairs</h2>
+<p>A loose panel after a storm, a gate that has dropped or a post that is starting to lean can often be repaired without replacing the whole fence. We assess the surrounding structure and match the existing profile where materials are available. See <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a>.</p>
 
 <h2>Nearby suburbs</h2>
 <p>We also work in <a href="/areas/leeming/">Leeming</a>, <a href="/areas/booragoon/">Booragoon</a> and <a href="/areas/applecross/">Applecross</a>. See all <a href="/areas/">service areas</a>.</p>
 `,
     faqs: [
-      ['Do you replace old fences in Bull Creek?', 'Yes. We quote removal, disposal and a new run to the same boundary, with fresh posts and concrete footings.'],
+      ['Do you replace long boundary fences in Bull Creek?', 'Yes. We measure the full run, check access and footings, and quote removal and disposal with the new Colorbond fence.'],
+      ['What if tree roots are close to the fence line?', 'We flag roots and services before digging and set posts clear where possible. If a tree is protected or very close to the boundary, get arborist advice before work starts.'],
       ['Can you repair storm damage?', 'Yes. We assess the fence and quote a section repair or a full replacement, depending on the condition of the posts and panels.'],
-      ['Can you build a gate for a narrow side passage?', 'Yes. We measure the clear opening and the swing, then build the gate to suit the passage and the way it is used.'],
       ['Do I need approval for a front fence?', 'Front fence rules vary by height, location and council. Check with the City of Melville before ordering, especially on a corner block.']
     ],
     nearby: ['leeming', 'booragoon', 'applecross']
@@ -558,30 +556,30 @@ module.exports = [
     description: 'Colorbond fencing, side gates and fence repairs in Leeming. Boundary replacements for established homes, with free measure and written quotes.',
     lead: 'Colorbond fencing, side gates and repairs for Leeming’s established family homes.',
     body: `
-<p>Leeming is an established family suburb, with a lot of homes built through the 1970s and 1980s. Many of the original boundary fences are now at the end of their life, and the side access and garden layout often shape how a replacement is planned.</p>
+<p>Leeming was developed mainly through the 1970s and 1980s, and many of its original fences have now reached the end of their life. The suburb's family homes, quiet cul-de-sacs and rear carports create a different set of priorities from a new estate: privacy along the boundary, a side gate that works every day and a finish that still suits the house.</p>
 
-<h2>Replacing an older boundary fence</h2>
-<p>Rusted bases, leaning posts and patched panels are common on older fences. A full run replacement is often more economical than repairing the same fence every year, and it gives a consistent finish along the boundary. We check the fence line, footings and access before quoting, and removal and disposal can be included. See <a href="/services/colorbond-fencing/">Colorbond fencing</a>.</p>
+<h2>Repair or replace an ageing fence?</h2>
+<p>Rusted bases, patched panels and leaning posts are the usual signs that a fence is near the end. If the damage is limited to one bay and the posts are sound, a section repair can be worthwhile. Once several bays or posts are failing, a full run usually costs less over time and gives a consistent line along the boundary. We inspect the fence, footings and access before quoting. See <a href="/services/colorbond-fencing/">Colorbond fencing</a>.</p>
 
-<h2>Side gates and security</h2>
-<p>Leeming homes often have a side passage used every day for bins, bikes and the clothesline. A gate built to the measured opening, with the right hinge side and clearance, keeps the passage usable and the back yard secure. We build Colorbond side and pedestrian gates with lockable latches, keyed locks or keypads. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
+<h2>A side gate the family can use</h2>
+<p>The side passage on a Leeming family home carries bins, bikes, the mower and the clothesline washing. A gate that is too heavy, drops on its hinges or will not latch properly becomes a daily annoyance. We build the gate to the measured opening and fit hardware to suit the household, including a keyed lock or keypad. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
 
-<h2>Front fences and courtyard screens</h2>
-<p>Aluminium slat fencing can screen a front yard, courtyard or patio without building a solid wall. It provides privacy with airflow and can be matched with a slat gate. For a more traditional look, a low Colorbond front fence can define the boundary without closing off the house. See <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a>.</p>
+<h2>Patio and courtyard screens</h2>
+<p>If the backyard is overlooked from a neighbouring patio or the street, an <a href="/services/aluminium-slat-fencing/">aluminium slat screen</a> can provide privacy without turning the patio into a closed box. Slat width and spacing control how much you can see through, and the screen can be matched with a slat gate. A low Colorbond fence is the other option where a solid boundary is preferred.</p>
 
-<h2>Repairs and smaller jobs</h2>
-<p>A damaged panel, a leaning post or a gate that will not latch can often be repaired. We assess the surrounding fence and match the existing profile where materials are available. See <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a>.</p>
+<h2>Front fence and street appeal</h2>
+<p>Leeming's front yards are generally open, so a front fence needs to define the boundary without making the house look walled off. A low Colorbond fence or an aluminium slat fence can do that and still leave the garden visible. Front fence height and corner sightlines are controlled by the City of Melville, so check the current rules before ordering.</p>
 
-<h2>Approvals</h2>
-<p>Front fence rules are set by the City of Melville, and corner blocks can have extra sightline requirements. Check the current requirements before ordering. If the property is in a strata complex, confirm the by-laws and common-property responsibilities before changing a boundary fence.</p>
+<h2>Shared fences and strata</h2>
+<p>If the fence is shared with a neighbour, or the property is in a strata complex, confirm ownership and by-laws before changing the boundary. A <a href="/services/boundary-fencing-repairs/">repair</a> may be the simpler answer where the fence is structurally sound but a panel or gate has failed.</p>
 
 <h2>Nearby suburbs</h2>
 <p>We also work in <a href="/areas/bull-creek/">Bull Creek</a>, <a href="/areas/booragoon/">Booragoon</a> and <a href="/areas/canning-vale/">Canning Vale</a>. See all <a href="/areas/">service areas</a>.</p>
 `,
     faqs: [
-      ['Do you replace old fences in Leeming?', 'Yes. We quote removal, disposal and a new run to the same boundary, with fresh posts and concrete footings.'],
+      ['Should I repair or replace an old fence in Leeming?', 'If one bay is damaged and the posts are sound, a repair can work. If several posts or panels are failing, we will explain the likely cost of ongoing repairs compared with a new run.'],
+      ['Can you match the existing Colorbond colour?', 'We try to match the colour and profile where materials are available. If an exact match is no longer made, we will explain the closest option before ordering.'],
       ['Can you build a gate for a narrow side passage?', 'Yes. We measure the clear opening and the swing, then build the gate to suit the passage and the way it is used.'],
-      ['Do you install slat fencing?', 'Yes. Aluminium slat fencing suits front yards, courtyards and patio screens, and can be matched with a slat gate.'],
       ['Do I need approval for a front fence?', 'Front fence rules vary by height, location and council. Check with the City of Melville before ordering, especially on a corner block.']
     ],
     nearby: ['bull-creek', 'booragoon', 'canning-vale']

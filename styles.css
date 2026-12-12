@@ -1,12 +1,37 @@
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/barlow-condensed-600.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/barlow-condensed-700.woff2") format("woff2");
+}
+
 :root {
   --ink: #171b1e;
   --ink-soft: #3d454a;
-  --muted: #69737a;
+  --muted: #626c72;
   --paper: #f7f5f0;
   --white: #ffffff;
   --line: #e3ded4;
-  --accent: #e2662b;
-  --accent-dark: #c44f1a;
+  --accent: #bd4812;
+  --accent-dark: #9f3b0d;
+  --accent-bright: #f2955f;
   --sand: #ede8dd;
   --radius: 14px;
   --shadow: 0 18px 45px rgba(23, 27, 30, 0.12);
@@ -352,7 +377,19 @@ p {
 }
 
 .hero h1 span {
-  color: var(--accent);
+  color: var(--accent-bright);
+}
+
+.hero .eyebrow,
+.page-hero .eyebrow,
+.cta-band .eyebrow,
+.process .eyebrow,
+.calculator-result .eyebrow {
+  color: var(--accent-bright);
+}
+
+.area-strip .eyebrow {
+  color: var(--accent-dark);
 }
 
 .hero-lead {
@@ -873,7 +910,7 @@ a.contact-line:hover {
 .footer-copy {
   margin: 0;
   font-size: 0.75rem;
-  color: rgba(255, 255, 255, 0.45);
+  color: rgba(255, 255, 255, 0.62);
 }
 
 /* Mobile call bar */
@@ -994,7 +1031,7 @@ a.contact-line:hover {
     background-image:
       linear-gradient(90deg, rgba(16, 20, 22, 0.94) 0%, rgba(16, 20, 22, 0.62) 70%, rgba(16, 20, 22, 0.45) 100%),
       linear-gradient(0deg, rgba(16, 20, 22, 0.7), rgba(16, 20, 22, 0) 60%),
-      url("assets/double-gate.webp");
+      url("assets/double-gate-1200.webp");
   }
 
   .hero-points {
@@ -1196,7 +1233,7 @@ a.contact-line:hover {
   margin-bottom: 0.45rem;
 }
 
-.prose a {
+.prose a:not(.btn) {
   color: var(--accent-dark);
   font-weight: 600;
 }
@@ -1409,6 +1446,39 @@ a.contact-line:hover {
   font-size: 0.92rem;
 }
 
+.services-copy {
+  max-width: 760px;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.services-copy h2 {
+  margin-top: 2.2rem;
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+}
+
+.services-copy h2:first-child {
+  margin-top: 0;
+}
+
+.services-copy p,
+.services-copy li {
+  color: var(--ink-soft);
+}
+
+.services-copy ul {
+  padding-left: 1.2rem;
+  margin: 0 0 1.2rem;
+}
+
+.services-copy li {
+  margin-bottom: 0.4rem;
+}
+
+.services-copy a {
+  color: var(--accent-dark);
+  font-weight: 600;
+}
+
 .service-links {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1583,6 +1653,12 @@ a.contact-line:hover {
 @media (max-width: 760px) {
   .page-hero {
     padding-top: 2.8rem;
+  }
+
+  .page-hero::before {
+    background-image:
+      linear-gradient(90deg, rgba(16, 20, 22, 0.96) 0%, rgba(16, 20, 22, 0.82) 62%, rgba(16, 20, 22, 0.42) 100%),
+      var(--page-hero-image-mobile, var(--page-hero-image));
   }
 
   .page-hero h1 {

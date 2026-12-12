@@ -70,9 +70,9 @@ const GBP = [
   },
   {
     targets: ['gbp'],
-    title: 'Fencing and construction, one team',
+    title: 'Fencing and construction, one local contact',
     gbpSummary:
-      'Beyond fencing, we take on construction and outdoor works — retaining walls, carports, patios and general building projects around the home. One team, one point of contact. Call 0404 584 062 to discuss your project.',
+      'Beyond fencing, we take on construction and outdoor works — retaining walls, carports, patios and general building projects around the home. One local contact from quote to handover. Call 0404 584 062 to discuss your project.',
     ctaType: 'LEARN_MORE',
     ctaUrl: 'https://kapilconstruction.com.au/',
     note: 'Broadens the profile beyond fencing.',
@@ -129,6 +129,7 @@ const BLOGS = [
   {
     targets: ['blogger'],
     title: 'Horizontal Slat Fencing: Modern Privacy for Perth Homes',
+    description: 'Why horizontal slat fencing is popular in Perth, how slat width and spacing affect privacy and airflow, and how aluminium compares with timber.',
     labels: ['Slat Fencing', 'Privacy', 'Perth', 'Fencing'],
     content: `
 <p>Horizontal slat fencing has become one of the most requested styles in Perth. It looks clean, it suits modern homes, and it solves a problem that solid fences often create: how to get privacy without building a wall that blocks every breeze.</p>
@@ -171,6 +172,7 @@ const BLOGS = [
   {
     targets: ['blogger'],
     title: 'Preparing Your Property for a New Fence: A Simple Checklist',
+    description: 'A simple checklist to prepare your property for a new fence: boundaries, access, underground services, pets, old fence removal and installation day.',
     labels: ['Fencing', 'Home Improvement', 'Perth'],
     content: `
 <p>A good fence installation is mostly decided before the first post goes in. Access, boundaries, services and old materials all affect how smoothly the job runs. Here is a practical checklist to get your property ready before the crew arrives.</p>
