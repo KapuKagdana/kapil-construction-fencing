@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const { BLOGS } = require('./articles');
 const GUIDES = require('./guides');
+const PROJECTS = require('./projects');
 const AREAS = require('./areas');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -12,7 +13,11 @@ const PHONE = '0404 584 062';
 const TEL = '+61404584062';
 const EMAIL = 'k864057052@icloud.com';
 const WHATSAPP = 'https://wa.me/61404584062';
-const TODAY = '2026-12-12';
+const GA4_ID = 'G-3ENWPW4HBF';
+const PLACE_ID = 'ChIJYzpO8W-XMioRBacY5JhlEwQ';
+const GOOGLE_REVIEW_URL = `https://search.google.com/local/writereview?placeid=${PLACE_ID}`;
+const GBP_URL = `https://www.google.com/maps/place/?q=place_id:${PLACE_ID}`;
+const TODAY = '2026-12-13';
 const AREA_NAMES = AREAS.map((area) => area.name);
 const AREA_SERVED = [...AREA_NAMES, 'Perth'];
 
@@ -22,6 +27,10 @@ const IMAGE_DIMENSIONS = {
   'assets/colorbond-decorative-topper.webp': [1600, 1200],
   'assets/colorbond-fence-bayswater-2.webp': [1600, 2133],
   'assets/colorbond-fence-bayswater.webp': [1600, 1200],
+  'assets/ellenbrook-domain-fence-stairs-1.webp': [1400, 1050],
+  'assets/ellenbrook-domain-fence-stairs-2.webp': [1600, 1200],
+  'assets/ellenbrook-domain-fence-stairs-3.webp': [1200, 1600],
+  'assets/ellenbrook-domain-fence-stairs-4.webp': [1600, 1200],
   'assets/colorbond-fence-southern-river.webp': [1600, 1200],
   'assets/colorbond-laser-cut-topper.webp': [1600, 1200],
   'assets/colorbond-side-gate-charcoal.webp': [1086, 1448],
@@ -35,18 +44,31 @@ const IMAGE_DIMENSIONS = {
   'assets/slat-gate.webp': [1200, 1600]
 };
 
-const GTM_HEAD = `  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-K4XN73K6');</script>
-  <!-- End Google Tag Manager -->`;
-
-const GTM_BODY = `  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K4XN73K6"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->`;
+const ANALYTICS_HEAD = `  <!-- Google Analytics 4 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '${GA4_ID}');
+    (function () {
+      var loaded = false;
+      function load() {
+        if (loaded) return;
+        loaded = true;
+        var script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=${GA4_ID}';
+        document.head.appendChild(script);
+      }
+      ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (type) {
+        window.addEventListener(type, load, { once: true, passive: true });
+      });
+      window.addEventListener('load', function () {
+        window.setTimeout(load, 6500);
+      }, { once: true });
+    })();
+  </script>
+  <!-- End Google Analytics 4 -->`;
 
 const BUSINESS = {
   '@type': 'HomeAndConstructionBusiness',
@@ -57,6 +79,7 @@ const BUSINESS = {
   url: SITE + '/',
   image: SITE + '/assets/double-gate.jpg',
   logo: SITE + '/assets/logo.png',
+  sameAs: [GBP_URL],
   telephone: TEL,
   email: EMAIL,
   contactPoint: {
@@ -130,7 +153,7 @@ const SERVICES = [
       <h2>Boundary, side and front fences</h2>
       <p>We install Colorbond fencing for long boundary runs, side access, front boundaries and new builds. If you are replacing an old fence, we can quote removal and disposal as part of the job. If you are sorting out a dividing fence with a neighbour, we can quote the whole run and keep the height and finish consistent.</p>
       <p>Looking for a lighter, more open look? See our <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a> service. If the fence needs a matching entrance, we build <a href="/services/colorbond-gates/">Colorbond gates</a> for side, pedestrian and driveway access.</p>
-      <p>See how a recent <a href="/blog/colorbond-fence-bayswater-monument-trimdek/">Monument Trimdek fence in Bayswater</a> was stepped and plinthed to follow a sloping side passage.</p>
+      <p>See how a recent <a href="/blog/colorbond-fence-bayswater-monument-trimdek/">Monument Trimdek fence in Bayswater</a> was stepped and plinthed to follow a sloping side passage. For a lighter colour on a stepped run, see the <a href="/blog/ellenbrook-colorbond-fence-stairs-domain/">Domain fence on stairs in Ellenbrook</a>.</p>
 
       <h2>Colours, heights and gates</h2>
       <p>Colour, height and profile are confirmed at the measure and quote, so the fence suits your home and the way the block sits. We can also build a matching gate for driveway or side access. If you are choosing a finish, read the <a href="/blog/colorbond-colour-guide-perth/">Colorbond colour guide for Perth homes</a> before you commit.</p>
@@ -440,6 +463,9 @@ GUIDES.forEach((guide) => {
     seoTitle: guide.seoTitle,
     description: guide.description,
     image: guide.image,
+    imageAlt: guide.imageAlt,
+    suburb: guide.suburb,
+    colour: guide.colour,
     labels: guide.labels,
     service: guide.service,
     date: guide.date || TODAY,
@@ -496,6 +522,17 @@ const RELATED_GUIDES = {
   'colorbond-colour-guide-perth': [
     'colorbond-vs-timber-fencing-perth',
     'best-fence-for-privacy-perth',
+    'colorbond-fencing-cost-perth',
+    'ellenbrook-colorbond-fence-stairs-domain'
+  ],
+  'ellenbrook-colorbond-fence-stairs-domain': [
+    'sloping-block-fencing-perth',
+    'colorbond-colour-guide-perth',
+    'colorbond-fence-bayswater-monument-trimdek'
+  ],
+  'colorbond-fence-bayswater-monument-trimdek': [
+    'ellenbrook-colorbond-fence-stairs-domain',
+    'sloping-block-fencing-perth',
     'colorbond-fencing-cost-perth'
   ]
 };
@@ -546,12 +583,18 @@ function responsiveImage(imagePath, { alt, sizes, loading = 'lazy' }) {
   return `<img src="${fallback}" srcset="${srcset}" sizes="${sizes}" width="${dimensions[0]}" height="${dimensions[1]}" alt="${esc(alt)}" loading="${loading}" decoding="async">`;
 }
 
-function head({ title, description, urlPath, image, schema, type = 'website', published, modified }) {
+function head({ title, description, urlPath, image, imageAlt, schema, type = 'website', published, modified, robots = 'index, follow, max-image-preview:large', preloadImage = true }) {
   const url = SITE + urlPath;
   const imageUrl = SITE + '/' + (image || 'assets/double-gate.jpg');
+  const altText = imageAlt || title;
   const heroUrl = SITE + '/' + webp(image || 'assets/double-gate.jpg');
   const mobileHeroUrl = SITE + '/' + imageVariant(image || 'assets/double-gate.jpg', 1200);
   const modifiedDate = modified || published || TODAY;
+  const imagePreloads = preloadImage
+    ? `  <link rel="preload" as="image" href="${mobileHeroUrl}" media="(max-width: 760px)" fetchpriority="high">
+  <link rel="preload" as="image" href="${heroUrl}" media="(min-width: 761px)" fetchpriority="high">
+`
+    : '';
   const articleMeta = type === 'article' && published
     ? `  <meta property="article:published_time" content="${published}T09:00:00+08:00">
   <meta property="article:modified_time" content="${modifiedDate}T09:00:00+08:00">
@@ -560,19 +603,17 @@ function head({ title, description, urlPath, image, schema, type = 'website', pu
   return `<!DOCTYPE html>
 <html lang="en-AU">
 <head>
-${GTM_HEAD}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
   <meta name="author" content="Kapil Construction and Fencing">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="robots" content="${robots}">
   <meta name="theme-color" content="#171b1e">
+${ANALYTICS_HEAD}
   <link rel="canonical" href="${url}">
   <link rel="alternate" type="application/rss+xml" title="Kapil Construction &amp; Fencing guides" href="${SITE}/feed.xml">
-  <link rel="preload" as="image" href="${mobileHeroUrl}" media="(max-width: 760px)" fetchpriority="high">
-  <link rel="preload" as="image" href="${heroUrl}" media="(min-width: 761px)" fetchpriority="high">
-  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+${imagePreloads}  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(description)}">
@@ -581,16 +622,15 @@ ${GTM_HEAD}
   <meta property="og:site_name" content="Kapil Construction &amp; Fencing">
   <meta property="og:locale" content="en_AU">
   <meta property="og:image" content="${imageUrl}">
-  <meta property="og:image:alt" content="${esc(title)}">
+  <meta property="og:image:alt" content="${esc(altText)}">
 ${articleMeta}  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="${imageUrl}">
-  <meta name="twitter:image:alt" content="${esc(title)}">
+  <meta name="twitter:image:alt" content="${esc(altText)}">
   <link rel="icon" href="/assets/logo.png" type="image/png">
   <link rel="stylesheet" href="/styles.css">
   <script type="application/ld+json">${JSON.stringify(schema)}</script>
 </head>
 <body>
-${GTM_BODY}
   <a class="skip-link" href="#main">Skip to content</a>
   ${header()}
   <main id="main">
@@ -644,6 +684,7 @@ function footer() {
         <a href="/tools/fence-calculator/">Fence calculator</a>
         <a href="/about/">About</a>
         <a href="/#contact">Contact</a>
+        <a href="/review/">Leave a review</a>
         <a href="/privacy/">Privacy</a>
       </nav>
       <p class="footer-copy">&copy; 2026 Kapil Construction and Fencing. All rights reserved.</p>
@@ -889,6 +930,7 @@ function articlePage(article) {
     description: article.description,
     urlPath: `/blog/${article.slug}/`,
     image: article.image,
+    imageAlt: article.imageAlt,
     schema: schema(pageSchema),
     type: 'article',
     published,
@@ -1025,7 +1067,7 @@ function blogIndex() {
       <div class="container">
         <div class="blog-grid">
           ${ARTICLES.map((article) => `<article class="post-card">
-            <a href="/blog/${article.slug}/" class="post-image">${responsiveImage(article.image, { alt: article.title, sizes: '(max-width: 760px) calc(100vw - 2.5rem), 560px' })}</a>
+            <a href="/blog/${article.slug}/" class="post-image">${responsiveImage(article.image, { alt: article.imageAlt || article.title, sizes: '(max-width: 760px) calc(100vw - 2.5rem), 560px' })}${article.colour ? `<span class="post-colour">${esc(article.colour)}</span>` : ''}</a>
             <div class="post-content">
               <p class="post-meta">${formatDate(article.date || TODAY)} · ${readingTime(article.blog.content)} min read</p>
               <h2><a href="/blog/${article.slug}/">${esc(article.title)}</a></h2>
@@ -1039,6 +1081,58 @@ function blogIndex() {
     ${ctaBand()}
   </main>
 ` + footer();
+}
+
+function projectColourSlug(colour) {
+  return colour.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
+function projectMatrix() {
+  const colours = [...new Set(PROJECTS.map((project) => project.colour))];
+  const filters = [
+    { label: 'All', value: 'all', pressed: 'true' },
+    ...colours.map((colour) => ({ label: colour, value: projectColourSlug(colour), pressed: 'false' }))
+  ];
+
+  return `<div class="project-matrix" data-project-matrix>
+          <div class="project-filters" role="group" aria-label="Filter fences by Colorbond colour">
+            ${filters.map((filter) => `<button type="button" class="project-filter" data-colour-filter="${filter.value}" aria-pressed="${filter.pressed}">${esc(filter.label)}</button>`).join('\n            ')}
+          </div>
+          <p class="project-status" data-project-status aria-live="polite">Showing all ${PROJECTS.length} fences</p>
+          <div class="project-grid">
+            ${PROJECTS.map((project) => `<article class="project-card" data-project-colour="${projectColourSlug(project.colour)}">
+              <a class="project-image" href="/blog/${project.slug}/">
+                ${responsiveImage(project.image, {
+                  alt: project.alt,
+                  sizes: '(max-width: 760px) calc(100vw - 2.5rem), (max-width: 1160px) 45vw, 360px'
+                })}
+                <span class="project-colour">${esc(project.colour)}</span>
+              </a>
+              <div class="project-content">
+                <p class="post-meta">${esc(project.colour)} &middot; ${esc(project.suburb)}</p>
+                <h3><a href="/blog/${project.slug}/">${esc(project.title)}</a></h3>
+                <a class="text-link" href="/blog/${project.slug}/">View the fence</a>
+              </div>
+            </article>`).join('\n            ')}
+          </div>
+        </div>`;
+}
+
+function injectHomepageMatrix() {
+  const indexPath = path.join(ROOT, 'index.html');
+  const start = '<!-- project-matrix:start -->';
+  const end = '<!-- project-matrix:end -->';
+  let html = fs.readFileSync(indexPath, 'utf8');
+  const pattern = new RegExp(`${start}[\\s\\S]*?${end}`);
+
+  if (!pattern.test(html)) {
+    throw new Error('index.html: missing project matrix markers');
+  }
+
+  const eol = html.includes('\r\n') ? '\r\n' : '\n';
+  const block = `${start}${eol}${projectMatrix().replace(/\n/g, eol)}${eol}${end}`;
+  html = html.replace(pattern, block);
+  fs.writeFileSync(indexPath, html);
 }
 
 function areasIndex() {
@@ -1400,11 +1494,11 @@ function privacyPage() {
           <p>The quote form on this website does not send data to a server we control. It opens WhatsApp with a prefilled message, and you decide whether to send it. WhatsApp's own privacy terms apply to that message.</p>
 
           <h2>Website analytics</h2>
-          <p>We use Google Tag Manager and Google Analytics 4 to understand how visitors use the site. Analytics may collect information such as the pages viewed, approximate location, device and browser type, and interactions such as calls or WhatsApp link clicks. We use this to improve the site and measure which pages are useful.</p>
+          <p>We use Google Analytics 4 to understand how visitors use the site. Analytics may collect information such as the pages viewed, approximate location, device and browser type, and interactions such as calls, WhatsApp link clicks or review link clicks. We use this to improve the site and measure which pages are useful.</p>
           <p>Google's use of data is governed by Google's privacy policy. You can opt out of Google Analytics with the browser add-on Google provides, or by blocking analytics in your browser settings.</p>
 
           <h2>Cookies</h2>
-          <p>Google Analytics and Google Tag Manager may use cookies or similar storage. The site does not set advertising cookies of its own. You can clear or block cookies in your browser; some site features may still work normally.</p>
+          <p>Google Analytics may use cookies or similar storage. The site does not set advertising cookies of its own. You can clear or block cookies in your browser; some site features may still work normally.</p>
 
           <h2>Hosting and technical logs</h2>
           <p>The site is hosted on GitHub Pages. GitHub may process standard technical information, such as IP addresses and request logs, to operate and secure the service.</p>
@@ -1422,6 +1516,110 @@ function privacyPage() {
       </div>
     </section>
     ${ctaBand()}
+  </main>
+` + footer();
+}
+
+function reviewPage() {
+  const crumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'Leave a review', path: '/review/' }
+  ];
+  const pageSchema = [
+    {
+      '@type': 'WebPage',
+      name: 'Leave a Google review',
+      description: 'Leave a Google review for Kapil Construction and Fencing after completed fencing or construction work.',
+      url: SITE + '/review/',
+      inLanguage: 'en-AU',
+      isPartOf: { '@id': SITE + '/#website' },
+      about: { '@id': SITE + '/#business' },
+      dateModified: TODAY
+    },
+    breadcrumbSchema(crumbs)
+  ];
+  return head({
+    title: 'Leave a Google Review | Kapil Construction & Fencing',
+    description: 'Had work completed by Kapil Construction and Fencing? Leave a Google review and help other homeowners across Southern River and Perth.',
+    urlPath: '/review/',
+    image: 'assets/double-gate.jpg',
+    schema: schema(pageSchema),
+    robots: 'noindex, follow',
+    preloadImage: false
+  }) + `
+    <section class="page-hero review-hero">
+      <div class="container">
+        ${breadcrumbs(crumbs)}
+        <p class="eyebrow">Google reviews</p>
+        <h1>Leave a Google review</h1>
+        <p class="page-lead">If we've completed work for you, a short review helps other homeowners across Southern River and Perth choose a local fencer they can trust.</p>
+        <div class="hero-actions review-hero-actions">
+          <a class="btn btn-accent" href="${GOOGLE_REVIEW_URL}" target="_blank" rel="noopener" data-review-link="hero">Leave a Google review</a>
+          <a class="btn btn-ghost" href="tel:${TEL}">Call ${PHONE}</a>
+        </div>
+        <p class="review-note">Opens Google in a new tab. You'll be asked to sign in to your Google account.</p>
+      </div>
+    </section>
+
+    <section class="page-section review-section">
+      <div class="container review-layout">
+        <div class="prose review-copy">
+          <h2>How to leave a review</h2>
+          <ol class="review-steps">
+            <li>
+              <strong>Tap the review button.</strong>
+              It opens our Google Business Profile review form.
+            </li>
+            <li>
+              <strong>Sign in to Google.</strong>
+              Google asks for your account before you write. We never see your password.
+            </li>
+            <li>
+              <strong>Write what you experienced.</strong>
+              A few sentences about the job and the suburb is plenty.
+            </li>
+          </ol>
+
+          <h2>What to include</h2>
+          <ul>
+            <li>The service you had done, such as Colorbond fencing, a gate or a repair.</li>
+            <li>Your suburb, if you're comfortable sharing it.</li>
+            <li>What stood out: communication, the measure and quote, installation or clean-up.</li>
+            <li>A photo of the finished work, if you'd like. Please keep private details out of the frame.</li>
+          </ul>
+
+          <h2>If something isn't right</h2>
+          <p>Call <a href="tel:${TEL}">${PHONE}</a> or email <a href="mailto:${EMAIL}">${EMAIL}</a> first. We'd rather have the chance to fix a problem than find out about it in a review.</p>
+
+          <h2>Real reviews only</h2>
+          <p>Please only leave a review if you've had work completed by Kapil Construction and Fencing. We don't offer discounts, gifts or incentives for reviews, and we never ask customers to leave a particular star rating. Google's review policies apply.</p>
+        </div>
+
+        <aside class="review-side">
+          <div class="review-card">
+            <p class="eyebrow">Before you post</p>
+            <h2>Keep it public and private</h2>
+            <p>Google reviews are public and may show your Google name. Don't include your address, phone number, gate codes or anything else you'd rather keep private.</p>
+          </div>
+
+          <div class="review-card review-card-accent">
+            <p class="eyebrow">Need a hand?</p>
+            <h2>Talk to Kapil</h2>
+            <p>If the review form won't open or you'd rather send feedback directly, call or message us.</p>
+            <a class="btn btn-accent btn-block" href="${GOOGLE_REVIEW_URL}" target="_blank" rel="noopener" data-review-link="card">Leave a Google review</a>
+            <a class="sidebar-phone" href="tel:${TEL}">${PHONE}</a>
+            <a class="sidebar-whatsapp" href="${WHATSAPP}" target="_blank" rel="noopener">WhatsApp us</a>
+          </div>
+
+          <div class="review-card review-qr-card">
+            <p class="eyebrow">On a computer?</p>
+            <h2>Scan to open Google</h2>
+            <img src="/assets/review-qr.svg" alt="QR code that opens the Google review form for Kapil Construction and Fencing" width="220" height="220" loading="lazy" decoding="async">
+            <p>Scan with your phone camera to open the review form on your phone.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
   </main>
 ` + footer();
 }
@@ -1531,7 +1729,9 @@ writePage('areas/index.html', areasIndex());
 writePage('tools/fence-calculator/index.html', calculatorPage());
 writePage('about/index.html', aboutPage());
 writePage('privacy/index.html', privacyPage());
+writePage('review/index.html', reviewPage());
 writePage('sitemap.xml', sitemap());
 writePage('feed.xml', feedXml());
 writePage('llms.txt', llmsTxt());
-console.log('Done. Pages:', 4 + SERVICES.length + ARTICLES.length + AREAS.length + 3);
+injectHomepageMatrix();
+console.log('Done. Pages:', 4 + SERVICES.length + ARTICLES.length + AREAS.length + 4);

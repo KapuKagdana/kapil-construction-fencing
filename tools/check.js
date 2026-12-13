@@ -70,8 +70,38 @@ for (const file of pages) {
     const expected = SITE + expectedPath;
     if (canonical !== expected) errors.push(`${rel}: canonical ${canonical || '(missing)'} should be ${expected}`);
 
-    if (!html.includes('GTM-K4XN73K6')) errors.push(`${rel}: missing GTM container`);
-    if (!html.includes('googletagmanager.com/gtm.js?id=')) errors.push(`${rel}: missing GTM head snippet`);
+    if (!html.includes('G-3ENWPW4HBF')) errors.push(`${rel}: missing GA4 measurement ID`);
+    if (!html.includes('googletagmanager.com/gtag/js?id=')) errors.push(`${rel}: missing GA4 head snippet`);
+    if (rel === 'review/index.html') {
+      if (!html.includes('<meta name="robots" content="noindex, follow">')) {
+        errors.push('review: must be noindex, follow');
+      }
+      if (!html.includes('search.google.com/local/writereview?placeid=ChIJYzpO8W-XMioRBacY5JhlEwQ')) {
+        errors.push('review: missing official Google review link');
+      }
+    }
+    if (rel === 'index.html') {
+      if (!html.includes('data-project-matrix')) {
+        errors.push('homepage: missing Colorbond colour matrix');
+      }
+      if (!html.includes('data-project-colour="domain"')) {
+        errors.push('homepage: missing Domain colour card');
+      }
+      if (!html.includes('Domain &middot; Ellenbrook')) {
+        errors.push('homepage: Domain card must show colour and suburb');
+      }
+    }
+    if (rel === 'blog/index.html' && !html.includes('class="post-colour">Domain')) {
+      errors.push('blog index: missing colour badge for the Ellenbrook post');
+    }
+    if (rel === 'blog/ellenbrook-colorbond-fence-stairs-domain/index.html') {
+      if (/\b(retirement|village)\b/i.test(html)) {
+        errors.push('ellenbrook: must not mention a retirement village');
+      }
+      if (!html.includes('og:image:alt" content="Colorbond Domain fence stepping up beside a stairway in Ellenbrook"')) {
+        errors.push('ellenbrook: missing descriptive og:image:alt');
+      }
+    }
     if (!/src="\/?script\.js"/.test(html)) errors.push(`${rel}: missing script.js`);
   }
 
@@ -106,6 +136,7 @@ for (const file of pages) {
 }
 
 const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
+if (sitemap.includes('/review/')) errors.push('sitemap: review page must not be included');
 for (const match of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
   const loc = match[1];
   if (!loc.startsWith(SITE)) {

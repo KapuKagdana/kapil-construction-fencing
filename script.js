@@ -2,6 +2,13 @@
   "use strict";
 
   function track(eventName, params) {
+    var payload = params || {};
+
+    if (typeof window.gtag === "function") {
+      window.gtag("event", eventName, payload);
+      return;
+    }
+
     window.dataLayer = window.dataLayer || [];
     var payload = { event: eventName };
 
@@ -23,7 +30,13 @@
     var href = link.getAttribute("href") || "";
     var linkText = (link.textContent || "").trim().slice(0, 80);
 
-    if (href.indexOf("tel:") === 0) {
+    if (link.hasAttribute("data-review-link")) {
+      track("review_click", {
+        link_url: href,
+        link_text: linkText,
+        review_source: link.getAttribute("data-review-link") || "page"
+      });
+    } else if (href.indexOf("tel:") === 0) {
       track("call_click", { link_url: href, link_text: linkText });
     } else if (href.indexOf("https://wa.me/") === 0) {
       track("whatsapp_click", { link_url: href, link_text: linkText });
@@ -53,6 +66,49 @@
         navToggle.setAttribute("aria-expanded", "false");
         navToggle.focus();
       }
+    });
+  }
+
+  var matrix = document.querySelector("[data-project-matrix]");
+  if (matrix) {
+    var filters = matrix.querySelectorAll("[data-colour-filter]");
+    var projectCards = matrix.querySelectorAll("[data-project-colour]");
+    var projectStatus = matrix.querySelector("[data-project-status]");
+
+    var applyProjectFilter = function (colour) {
+      var visible = 0;
+      var selectedLabel = "All";
+
+      projectCards.forEach(function (card) {
+        var show = colour === "all" || card.getAttribute("data-project-colour") === colour;
+        card.hidden = !show;
+        if (show) {
+          visible += 1;
+        }
+      });
+
+      filters.forEach(function (button) {
+        var selected = button.getAttribute("data-colour-filter") === colour;
+        button.setAttribute("aria-pressed", String(selected));
+        if (selected) {
+          selectedLabel = (button.textContent || "").trim();
+        }
+      });
+
+      if (projectStatus) {
+        if (colour === "all") {
+          projectStatus.textContent = "Showing all " + visible + " fences";
+        } else {
+          projectStatus.textContent =
+            "Showing " + visible + " " + selectedLabel + " fence" + (visible === 1 ? "" : "s");
+        }
+      }
+    };
+
+    filters.forEach(function (button) {
+      button.addEventListener("click", function () {
+        applyProjectFilter(button.getAttribute("data-colour-filter"));
+      });
     });
   }
 

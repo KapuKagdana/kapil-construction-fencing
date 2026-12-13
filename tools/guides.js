@@ -207,7 +207,7 @@ module.exports = [
 <p>If the house already has a strong colour, a neutral fence usually works better than a second strong colour. If the house is mostly white or light render, a darker fence can ground the property and define the boundary.</p>
 
 <h2>Light colours</h2>
-<p>Light neutrals such as Surfmist, Shale Grey, Dune and Paperbark are popular for coastal and contemporary homes. They reflect more heat, make a small yard feel bigger and are less likely to show every dust mark. They can also look softer against garden beds and lawns.</p>
+<p>Light neutrals such as Surfmist, Shale Grey, Dune, Paperbark and Domain are popular for coastal and contemporary homes. They reflect more heat, make a small yard feel bigger and are less likely to show every dust mark. They can also look softer against garden beds and lawns. See the <a href="/blog/ellenbrook-colorbond-fence-stairs-domain/">Ellenbrook Domain fence</a> for a recent example.</p>
 <p>The trade-off is that a very light fence can show dirt near the bottom and may look dirty faster in a dusty or sandy area. A mid-tone can be more forgiving.</p>
 
 <h2>Mid-tone colours</h2>
@@ -277,7 +277,7 @@ module.exports = [
 <h2>Stepped fences</h2>
 <p>A stepped fence is built in level sections, with each section dropping or rising at a post. It is the most common approach for Colorbond boundary fencing on a slope. The panels stay square and the fence line follows the ground in a series of steps.</p>
 <p>Stepping can look neat, but the size of the step matters. Large steps can leave gaps at the bottom or make the fence look uneven. The installer should set out the steps so the fence looks balanced from both sides.</p>
-<p>See how this works in practice in our <a href="/blog/colorbond-fence-bayswater-monument-trimdek/">Bayswater Monument Trimdek project</a>, where stepped panels and multiple plinth heights follow a sloping side passage.</p>
+<p>See how this works in practice in our <a href="/blog/colorbond-fence-bayswater-monument-trimdek/">Bayswater Monument Trimdek project</a>, where stepped panels and multiple plinth heights follow a sloping side passage. The <a href="/blog/ellenbrook-colorbond-fence-stairs-domain/">Ellenbrook Domain fence</a> shows the same stepped approach beside a stairway.</p>
 
 <h2>Raked or sloped fences</h2>
 <p>A raked fence follows the slope continuously, with the top and bottom of the panels running parallel to the ground. It can look smoother than a stepped fence on a gentle slope, but it needs more careful cutting and framing. Aluminium slat fencing can also be raked or stepped.</p>
@@ -566,6 +566,9 @@ module.exports = [
     seoTitle: 'Colorbond Fence Bayswater | Trimdek Project',
     description: 'A Bayswater fence project in Monument Colorbond Trimdek, with stepped panels and multiple plinths to follow a sloping side passage.',
     image: 'assets/colorbond-fence-bayswater.jpg',
+    imageAlt: 'Monument Colorbond Trimdek fence stepped down a sloping side passage in Bayswater',
+    suburb: 'Bayswater',
+    colour: 'Monument',
     labels: ['Colorbond', 'Project', 'Bayswater', 'Perth'],
     service: 'colorbond-fencing',
     date: '2026-12-10',
@@ -677,6 +680,106 @@ module.exports = [
       ['Is Monument a good Colorbond fence colour?', 'Monument is a popular dark charcoal that suits brick, render and grey roofs. It hides grime well but can show dust and water marks, so an occasional wash down helps.'],
       ['Do you build fences in Bayswater?', 'We built this Bayswater project and can quote nearby jobs. Our regular service area is Southern River and across Perth, and travel is confirmed at quote stage.'],
       ['How much does a stepped fence on a slope cost?', 'It depends on the length, height, number of steps, plinth heights, access, removal and the fence specification. There is no reliable flat per-metre rate for a sloping block; a site measure is the only way to price it properly.']
+    ]
+  },
+  {
+    slug: 'ellenbrook-colorbond-fence-stairs-domain',
+    title: 'Ellenbrook Colorbond Fence on Stairs: Domain with Multiple Step-Ups',
+    seoTitle: 'Colorbond Fence on Stairs Ellenbrook | Domain',
+    description: 'See how a Colorbond Domain fence was stepped up a stairway in Ellenbrook, with multiple step-ups, clean fixings and a tidy finish.',
+    image: 'assets/ellenbrook-domain-fence-stairs-1.jpg',
+    imageAlt: 'Colorbond Domain fence stepping up beside a stairway in Ellenbrook',
+    suburb: 'Ellenbrook',
+    colour: 'Domain',
+    labels: ['Colorbond', 'Domain', 'Ellenbrook', 'Fence on Stairs', 'Step-Ups', 'Perth'],
+    service: 'colorbond-fencing',
+    date: '2026-12-13',
+    content: `
+<p>Some fences are a straight run from one corner to the next. This one had to climb. The fence line at this Ellenbrook property follows a paved courtyard, a garden bed and a set of concrete steps, so a single level panel run would have left gaps at the bottom or buried the sheets at the top.</p>
+
+<p>The finished fence is Colorbond in Domain, built in stepped panels with multiple step-ups beside the stairs. This post shows how the levels were handled, why Domain suits the site and what to check if your own fence line has to follow a stairway.</p>
+
+<h2>What was built</h2>
+<table>
+  <thead>
+    <tr><th>Detail</th><th>Specification</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Location</td><td>Ellenbrook, Perth</td></tr>
+    <tr><td>Fence</td><td>Colorbond panels</td></tr>
+    <tr><td>Colour</td><td>Domain</td></tr>
+    <tr><td>Ground</td><td>Paved courtyard, garden bed and stepped levels</td></tr>
+    <tr><td>Detail</td><td>Multiple step-ups beside the stairway</td></tr>
+    <tr><td>Finish</td><td>Aligned posts, clean bottom edge and tidy garden beds</td></tr>
+  </tbody>
+</table>
+
+<h2>Why a stairway changes the fence</h2>
+<p>On flat ground, the fence is set out from one level. The posts, panels and bottom edge all follow the same line. A stairway removes that luxury. Every step changes the height of the ground beside the fence, and the fence has to meet each level without looking patched together.</p>
+
+<p>There are two common ways to do it. A raked fence follows the slope continuously, with the top and bottom of the panels running at an angle. A stepped fence uses level panels and drops or rises in sections. This job uses steps, which keeps the panel tops horizontal and the sheets vertical as the fence climbs beside the stairs.</p>
+
+<h2>Setting out the step-ups</h2>
+<p>The step-ups were set from the actual stair and paving levels, not from a single measurement at one end. Each panel needed its own height and its own bottom detail so the fence met the ground cleanly. The posts were kept in line, and the sheets stayed vertical through each change in level.</p>
+
+<p>That setting-out work is what makes a stepped fence look deliberate. Small, regular steps read as part of the design. Uneven steps look like the fence is chasing the ground. The photos below show the change in level at the stairs and the way the panels step with it.</p>
+
+<h2>Domain: a light, warm neutral</h2>
+<p>Domain is one of the lighter Colorbond colours, a warm neutral that sits comfortably against brick, paving and green gardens. On this property it keeps the courtyard bright and lets the garden and the concrete steps do the visual work. A darker fence would have made the same space feel heavier.</p>
+
+<p>Light colours do show dust and water marks more than dark ones, so a quick wash down once or twice a year is worthwhile. Check the current Colorbond range and availability before ordering, especially if the new fence has to match an existing colour. The <a href="/blog/colorbond-colour-guide-perth/">Colorbond colour guide</a> compares the light, mid-tone and dark options.</p>
+
+<h2>Working around paving, gardens and stairs</h2>
+<p>The fence line runs beside established garden beds and a paved courtyard, with the stairs rising at one end. That meant protecting the paving, keeping the work area clear and setting posts without disturbing the garden beds or the steps. The finished job shows a clean line at the bottom of the panels, with soil and mulch kept clear of the sheets.</p>
+
+<p>Access and levels are checked at the measure. Photos of the stairway, the paving and the garden beds help before the quote, because they show where the fence has to step and where the work area needs protection.</p>
+
+<h2>What the finished fence shows</h2>
+<p>The wide view shows the run along the courtyard and the fence climbing beside the stairs. The closer views show the step-ups, the alignment of the posts and the clean line where the panels meet the ground.</p>
+
+<div class="prose-gallery">
+  <figure>
+    <img src="/assets/ellenbrook-domain-fence-stairs-2-800.webp" srcset="/assets/ellenbrook-domain-fence-stairs-2-480.webp 480w, /assets/ellenbrook-domain-fence-stairs-2-800.webp 800w, /assets/ellenbrook-domain-fence-stairs-2-1200.webp 1200w, /assets/ellenbrook-domain-fence-stairs-2.webp 1600w" sizes="(max-width: 760px) calc(100vw - 2.5rem), 360px" width="1600" height="1200" alt="Colorbond Domain fence running along a paved courtyard in Ellenbrook" loading="lazy" decoding="async">
+    <figcaption>The finished run along the paved courtyard, with the fence stepping up beside the stairs.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/ellenbrook-domain-fence-stairs-4-800.webp" srcset="/assets/ellenbrook-domain-fence-stairs-4-480.webp 480w, /assets/ellenbrook-domain-fence-stairs-4-800.webp 800w, /assets/ellenbrook-domain-fence-stairs-4-1200.webp 1200w, /assets/ellenbrook-domain-fence-stairs-4.webp 1600w" sizes="(max-width: 760px) calc(100vw - 2.5rem), 360px" width="1600" height="1200" alt="Colorbond Domain panels stepping up beside concrete stairs in Ellenbrook" loading="lazy" decoding="async">
+    <figcaption>The step-ups beside the concrete stairs, with each panel set to its own level.</figcaption>
+  </figure>
+</div>
+
+<figure class="prose-figure prose-figure--portrait">
+  <img src="/assets/ellenbrook-domain-fence-stairs-3-800.webp" srcset="/assets/ellenbrook-domain-fence-stairs-3-480.webp 480w, /assets/ellenbrook-domain-fence-stairs-3-800.webp 800w, /assets/ellenbrook-domain-fence-stairs-3.webp 1200w" sizes="(max-width: 760px) calc(100vw - 2.5rem), 460px" width="1200" height="1600" alt="Colorbond Domain fence meeting a garden bed beside steps in Ellenbrook" loading="lazy" decoding="async">
+  <figcaption>The bottom edge meets the garden bed cleanly, with the paving and plants left tidy.</figcaption>
+</figure>
+
+<h2>Maintenance for a Colorbond fence</h2>
+<p>A Colorbond fence does not need painting or oiling, but it is not maintenance-free. Perth sun, dust and winter rain all leave their mark. A simple routine keeps the finish and the frame in good condition:</p>
+<ul>
+  <li>Wash the fence down once or twice a year with water and a soft brush. Avoid abrasive pads and harsh cleaners.</li>
+  <li>Check the fixings and rails after strong wind, and tighten anything that has worked loose.</li>
+  <li>Keep soil, mulch and garden waste below the bottom edge, not banked against the sheets.</li>
+  <li>Trim plants and vines so they do not hold moisture against the fence.</li>
+  <li>Touch up scratches with a matching touch-up paint if the coating is damaged.</li>
+</ul>
+
+<h2>What a similar fence costs</h2>
+<p>A standard Colorbond fence is usually quoted in the <strong>$95-$115 per metre</strong> range, depending on height, access, removal, ground conditions and gates. A stepped run adds setting-out and frame work, so it is not priced like a straight run. The number of step-ups, the bottom detail, the paving and the access all affect the time.</p>
+
+<p>For a planning range, try the <a href="/tools/fence-calculator/">fence cost calculator</a>. For a real quote, the fence line and the levels need to be measured on site. The <a href="/blog/colorbond-fencing-cost-perth/">Colorbond fencing cost guide</a> explains what should be included in a written quote.</p>
+
+<h2>Fencing a stepped block in Ellenbrook?</h2>
+<p>Send a few photos of the fence line, the stairs and the access before the measure. Photos make it easier to work out whether a stepped or raked fence suits the block and where the posts can go. See the <a href="/services/colorbond-fencing/">Colorbond fencing service</a>, the <a href="/blog/sloping-block-fencing-perth/">guide to fencing a sloping block in Perth</a> and the <a href="/blog/colorbond-colour-guide-perth/">Colorbond colour guide</a>.</p>
+
+<p>We built this fence in Ellenbrook and work across Perth, with most work in Southern River and the surrounding suburbs. Travel and access are confirmed at quote stage. Call <strong>0404 584 062</strong> or send the details through the <a href="/#contact">quote form</a>.</p>
+    `,
+    faqs: [
+      ['Can you build a Colorbond fence on stairs?', 'Yes. A fence beside a stairway is set out in stepped panels, with each panel set to its own level. The posts and bottom edge are worked out from the actual stair and paving levels so the fence meets the ground cleanly.'],
+      ['What is a stepped Colorbond fence?', 'A stepped fence is built in level panels, with the posts rising or dropping at each step instead of the whole fence following the slope on an angle. It keeps the panel tops horizontal and the sheets vertical on a sloping block.'],
+      ['Why not build a raked fence instead?', 'A raked fence follows the slope continuously, with the panel tops running at an angle. It can suit a long, even slope. A stepped fence is often neater beside stairs or where the ground changes in distinct levels, because every panel has a level top and its own bottom detail.'],
+      ['Is Domain a good Colorbond fence colour?', 'Domain is a light, warm neutral that suits cream brick, paving and green gardens. It keeps a courtyard bright, but light colours can show dust and water marks, so an occasional wash down helps.'],
+      ['Do you install Colorbond fences in Ellenbrook?', 'Yes. We built this Ellenbrook fence and can quote nearby jobs. Our regular work is around Southern River and across Perth, with travel and access confirmed at quote stage.'],
+      ['How much does a stepped fence on a stairway cost?', 'It depends on the length, height, number of step-ups, bottom detail, access, removal and the fence specification. A standard Colorbond fence is usually quoted in the $95-$115 per metre range, but a stepped run takes extra setting-out and frame work, so the site measure is the only way to price it properly.']
     ]
   },
   {

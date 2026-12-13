@@ -14,7 +14,7 @@ const WIDTHS = [480, 800, 1200];
 async function main() {
   const files = fs
     .readdirSync(ASSETS)
-    .filter((name) => name.endsWith('.webp') && !/-\d+w\.webp$/.test(name));
+    .filter((name) => name.endsWith('.webp') && !/-\d+w?\.webp$/.test(name));
 
   for (const name of files) {
     const input = path.join(ASSETS, name);
