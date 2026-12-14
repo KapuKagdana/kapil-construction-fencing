@@ -768,7 +768,7 @@ module.exports = [
 </ul>
 
 <h2>What a similar fence costs</h2>
-<p>A standard Colorbond fence is usually quoted in the <strong>$95-$115 per metre</strong> range, depending on height, access, removal, ground conditions and gates. A stepped run adds setting-out and frame work, so it is not priced like a straight run. The number of step-ups, the bottom detail, the paving and the access all affect the time.</p>
+<p>A standard Colorbond fence starts from <strong>$90 per metre</strong>, depending on height, access, removal, ground conditions and gates. A stepped run adds setting-out and frame work, so it is not priced like a straight run. The number of step-ups, the bottom detail, the paving and the access all affect the time.</p>
 
 <p>For a planning range, try the <a href="/tools/fence-calculator/">fence cost calculator</a>. For a real quote, the fence line and the levels need to be measured on site. The <a href="/blog/colorbond-fencing-cost-perth/">Colorbond fencing cost guide</a> explains what should be included in a written quote.</p>
 
@@ -783,7 +783,7 @@ module.exports = [
       ['Why not build a raked fence instead?', 'A raked fence follows the slope continuously, with the panel tops running at an angle. It can suit a long, even slope. A stepped fence is often neater beside stairs or where the ground changes in distinct levels, because every panel has a level top and its own bottom detail.'],
       ['Is Domain a good Colorbond fence colour?', 'Domain is a light, warm neutral that suits cream brick, paving and green gardens. It keeps a courtyard bright, but light colours can show dust and water marks, so an occasional wash down helps.'],
       ['Do you install Colorbond fences in Ellenbrook?', 'Yes. We built this Ellenbrook fence and can quote nearby jobs. Our regular work is around Southern River and across Perth, with travel and access confirmed at quote stage.'],
-      ['How much does a stepped fence on a stairway cost?', 'It depends on the length, height, number of step-ups, bottom detail, access, removal and the fence specification. A standard Colorbond fence is usually quoted in the $95-$115 per metre range, but a stepped run takes extra setting-out and frame work, so the site measure is the only way to price it properly.']
+      ['How much does a stepped fence on a stairway cost?', 'It depends on the length, height, number of step-ups, bottom detail, access, removal and the fence specification. A standard Colorbond fence starts from $90 per metre, but a stepped run takes extra setting-out and frame work, so the site measure is the only way to price it properly.']
     ]
   },
   {
@@ -808,7 +808,7 @@ module.exports = [
 </ul>
 
 <h2>Upfront cost</h2>
-<p>A standard Colorbond fence is usually quoted in the <strong>$95-$115 per metre</strong> range, depending on height, access, removal, ground conditions and gates. Timber pricing varies widely with the species, height, post spacing and treatment. Ask for both quotes on the same height, length and scope so the numbers are comparable.</p>
+<p>A standard Colorbond fence starts from <strong>$90 per metre</strong>, depending on height, access, removal, ground conditions and gates. Timber pricing varies widely with the species, height, post spacing and treatment. Ask for both quotes on the same height, length and scope so the numbers are comparable.</p>
 <p>The lowest upfront number can leave out removal, footings, gate hardware or disposal. Check what is included before comparing the totals.</p>
 
 <h2>Lifespan and how they age</h2>
@@ -888,7 +888,7 @@ module.exports = [
 <p>If the fence has to match an existing Colorbond colour, bring a colour name or a sample to the measure. Availability can change, and a close match is not always the same as an exact match.</p>
 
 <h2>What affects the price</h2>
-<p>A standard Colorbond fence is usually quoted in the <strong>$95-$115 per metre</strong> range, depending on height, access, removal, ground conditions and gates. A narrow side passage, old concrete footings or a sloping line can add time. Removal and disposal of the old fence should be stated clearly in the quote.</p>
+<p>A standard Colorbond fence starts from <strong>$90 per metre</strong>, depending on height, access, removal, ground conditions and gates. A narrow side passage, old concrete footings or a sloping line can add time. Removal and disposal of the old fence should be stated clearly in the quote.</p>
 <p>For a planning range, try the <a href="/tools/fence-calculator/">fence cost calculator</a>. For a real number, the fence line and access need to be measured on site.</p>
 
 <h2>Gates and side access</h2>
@@ -934,7 +934,7 @@ module.exports = [
 <p>For a lighter look, a mid-tone or light neutral can make a small yard feel larger. The <a href="/blog/colorbond-colour-guide-perth/">Colorbond colour guide</a> covers the trade-offs.</p>
 
 <h2>What affects the price</h2>
-<p>A standard Colorbond fence is usually quoted in the <strong>$95-$115 per metre</strong> range, depending on height, access, removal, ground conditions and gates. Paving, established gardens and narrow side access can add time. Removal and disposal of the old fence should be included in the written scope if you want it handled.</p>
+<p>A standard Colorbond fence starts from <strong>$90 per metre</strong>, depending on height, access, removal, ground conditions and gates. Paving, established gardens and narrow side access can add time. Removal and disposal of the old fence should be included in the written scope if you want it handled.</p>
 <p>See the <a href="/blog/colorbond-fencing-cost-perth/">Colorbond fencing cost guide</a> for what a quote should cover, or try the <a href="/tools/fence-calculator/">fence cost calculator</a> for a planning range.</p>
 
 <h2>More Southern River fencing</h2>
@@ -945,7 +945,7 @@ module.exports = [
     faqs: [
       ['Do you install Colorbond fences in Southern River?', 'Yes. We install Colorbond boundary fences, gates and repairs in Southern River and nearby suburbs. The fence line, access and levels are measured on site before the quote.'],
       ['Can you fence around established gardens and paving?', 'Yes, with care. Posts still need proper footings, but the work can be planned around paving, roots and plants. Tell us about anything that needs protecting at the quote.'],
-      ['How much does a Colorbond fence cost in Southern River?', 'A standard fence is usually quoted in the $95-$115 per metre range, depending on height, access, removal, ground conditions and gates. The written quote confirms the price for your block.'],
+      ['How much does a Colorbond fence cost in Southern River?', 'A standard fence starts from $90 per metre, depending on height, access, removal, ground conditions and gates. The written quote confirms the price for your block.'],
       ['Do you remove the old fence?', 'Removal and disposal can be included in the quote. The scope is confirmed before work starts so the old fence and any concrete footings are dealt with properly.']
     ]
   }

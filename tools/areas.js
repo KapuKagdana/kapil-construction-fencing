@@ -50,7 +50,7 @@ module.exports = [
 `,
     faqs: [
       ['Do you install Colorbond gates in Southern River?', 'Yes. We build Colorbond side, pedestrian and driveway gates in Southern River, including custom widths and infill panels. We measure the opening and confirm the swing before quoting.'],
-      ['How much does a Colorbond gate cost in Southern River?', 'A standard installed gate is usually in the $750–1,350 range, depending on the width, frame, hardware and access. The written quote confirms the price for your opening.'],
+      ['How much does a Colorbond gate cost in Southern River?', 'Colorbond gates start from $1,250 installed, depending on the width, frame, hardware and access. The written quote confirms the price for your opening.'],
       ['Can you match the fence colour used by the estate?', 'In most cases, yes, subject to the current colour and profile range. Tell us the estate colour or guideline at the quote.'],
       ['Do you remove the old fence?', 'Yes, removal and disposal can be included in the quote. We confirm what is being removed before work starts.'],
       ['How long does a Southern River fence take?', 'A straightforward run is often a one-day job. Length, access, removal, slopes and gates can add time. The quote sets out the expected timeframe.'],
@@ -195,7 +195,7 @@ module.exports = [
 
 <h2>Colorbond fencing in Piara Waters</h2>
 <p>Colorbond fencing in Piara Waters usually means a solid boundary that gives privacy, keeps pets in and needs very little upkeep. On a newer block, the key is getting the posts and footings right and setting the fence out neatly against the house, shed and paving. See <a href="/services/colorbond-fencing/">Colorbond fencing</a>.</p>
-<p>As an indicative guide, Colorbond fencing is usually $95–115 per metre installed, and a standard gate is $750–1,350. The site measure confirms the rate for your fence line, access and gate opening.</p>
+<p>As an indicative guide, Colorbond fencing starts from $90 per metre installed. Colorbond gates start from $1,250 and aluminium slat gates from $1,800. The site measure confirms the rate for your fence line, access and gate opening.</p>
 
 <h2>Colorbond gates in Piara Waters</h2>
 <p>For a Colorbond gate in Piara Waters, the side passage usually sets the brief: it can be narrow, paved and used every day for bins, bikes and the clothesline. A gate built to the measured opening, with the right hinge side and clearance, keeps the passage usable and the back yard secure. We build matching pedestrian gates, custom widths and infill panels to close gaps against the house or a pier. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
@@ -214,7 +214,7 @@ module.exports = [
     faqs: [
       ['Do you install Colorbond fencing in Piara Waters?', 'Yes. We install Colorbond boundary, side and front fencing in Piara Waters, including removal and disposal of the old fence where needed. See our <a href="/services/colorbond-fencing/">Colorbond fencing service</a>.'],
       ['Do you install Colorbond gates in Piara Waters?', 'Yes. We measure the side passage, build the gate to the opening and fit a latch, lock or keypad to suit. We also build pedestrian and driveway gates.'],
-      ['How much does Colorbond fencing cost in Piara Waters?', 'As an indicative guide, Colorbond fencing is usually $95–115 per metre installed, and a standard gate is $750–1,350. The site measure and written quote confirm the price for your block.'],
+      ['How much does Colorbond fencing cost in Piara Waters?', 'As an indicative guide, Colorbond fencing starts from $90 per metre installed. Colorbond gates start from $1,250 and aluminium slat gates from $1,800. The site measure and written quote confirm the price for your block.'],
       ['Can you match the estate colour in Piara Waters?', 'In most cases, yes, subject to the current colour and profile range. Tell us the estate colour or guideline at the quote.'],
       ['Can you build a gate wide enough for bins?', 'Yes. We measure the side passage and build the gate to suit the clear opening, including wider gates for bins or a trailer.'],
       ['How private is slat fencing?', 'It depends on the slat width and gap. A wide slat with a small gap gives much more privacy than a narrow slat with a large gap.']
@@ -326,7 +326,7 @@ module.exports = [
 `,
     faqs: [
       ['Do you install Colorbond gates in Como?', 'Yes. We build Colorbond side access, pedestrian and driveway gates in Como, including custom widths and infill panels. We measure the opening and confirm the swing before quoting.'],
-      ['How much does a Colorbond gate cost in Como?', 'A standard installed gate is usually in the $750–1,350 range, depending on the width, frame, hardware and access. The written quote confirms the price for your opening.'],
+      ['How much does a Colorbond gate cost in Como?', 'Colorbond gates start from $1,250 installed, depending on the width, frame, hardware and access. The written quote confirms the price for your opening.'],
       ['Can you build a gate for a narrow Como side passage?', 'Yes. We measure the clear opening and the swing, then build the gate to suit the passage, bins and any services along the fence line.'],
       ['Do you install Colorbond fencing in Como?', 'Yes. We install Colorbond boundary, side and front fences in Como, including removal and disposal of the old fence where needed.'],
       ['Do I need approval for a front fence in Como?', 'Front fence rules vary by height, location and council. Check with the City of South Perth before ordering, especially on a corner block.'],

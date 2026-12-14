@@ -141,13 +141,13 @@
           </div>
 
           <h2>Colorbond fence cost per metre in Perth</h2>
-          <p>A standard Colorbond boundary fence is usually quoted between <strong>$95 and $115 per metre</strong>, depending on height, access, removal and ground conditions. Gate installation is usually <strong>$750 to $1,350</strong>, depending on the opening and hardware. The calculator uses these ranges to produce the ballpark above.</p>
+          <p>A standard Colorbond boundary fence starts from <strong>$90 per metre</strong>, depending on height, access, removal and ground conditions. Colorbond gates start from <strong>$1,250</strong> and aluminium slat gates from <strong>$1,800</strong>, depending on the opening and hardware. The calculator uses these figures as its starting point.</p>
 
           <h2>What the fence price calculator includes</h2>
           <ul>
             <li>Supply and install of the selected fence type at a standard residential height.</li>
             <li>Concrete footings, posts, rails and panels or slats.</li>
-            <li>Standard pedestrian or driveway gate allowance, if selected.</li>
+            <li>Gate allowance from $1,250 for Colorbond or $1,800 for aluminium slat, if selected.</li>
             <li>Removal and disposal allowance, if selected.</li>
             <li>A planning allowance for difficult access or slope, if selected.</li>
           </ul>
@@ -257,8 +257,12 @@
     <script>
       (function () {
         var rates = {
-          colorbond: [95, 115],
+          colorbond: [90, 115],
           aluminium: [150, 240]
+        };
+        var gateRates = {
+          colorbond: 1250,
+          aluminium: 1800
         };
         var form = document.getElementById('fence-calculator');
         var result = document.getElementById('calculator-result');
@@ -275,13 +279,14 @@
           var removal = document.getElementById('calc-removal').checked;
           var access = document.getElementById('calc-access').checked;
           var rate = rates[material];
+          var gateRate = gateRates[material];
           var low = length * rate[0];
           var high = length * rate[1];
           var lines = [length + ' m of fencing at ' + money.format(rate[0]) + '–' + money.format(rate[1]) + ' per metre'];
           if (gates) {
-            low += gates * 750;
-            high += gates * 1350;
-            lines.push(gates + ' gate' + (gates === 1 ? '' : 's') + ' at ' + money.format(750) + '–' + money.format(1350) + ' each');
+            low += gates * gateRate;
+            high += gates * gateRate;
+            lines.push(gates + ' ' + (material === 'aluminium' ? 'aluminium slat' : 'Colorbond') + ' gate' + (gates === 1 ? '' : 's') + ' from ' + money.format(gateRate) + ' each');
           }
           if (removal) {
             low += length * 20;

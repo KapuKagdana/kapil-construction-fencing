@@ -171,6 +171,7 @@ const SERVICES = [
         <li>Colour and profile availability</li>
       </ul>
       <p>We measure on site and give you a clear written quote, so the scope and finish are agreed before work starts.</p>
+      <p>Colorbond fencing starts from <strong>$90 per metre</strong> installed. The final rate depends on height, access, removal and ground conditions.</p>
     `,
     faqs: [
       ['Do you remove the old fence?', 'Yes. Removal and disposal can be included in the quote. We confirm what is being removed and which sections stay before work starts.'],
@@ -261,7 +262,7 @@ const SERVICES = [
         <li>Posts, footings and any changes to the existing fence</li>
         <li>Removal of the old gate and access to the work area</li>
       </ul>
-      <p>We measure the opening on site and give you a written quote that sets out the gate, hardware and inclusions. For a planning range before the measure, try the <a href="/tools/fence-calculator/">fence cost calculator</a> or read <a href="/blog/colorbond-fencing-cost-perth/">what affects the cost of a Colorbond fence</a>.</p>
+      <p>We measure the opening on site and give you a written quote that sets out the gate, hardware and inclusions. Colorbond gates start from <strong>$1,250</strong> installed, depending on the opening width, frame and hardware. For a planning range before the measure, try the <a href="/tools/fence-calculator/">fence cost calculator</a> or read <a href="/blog/colorbond-fencing-cost-perth/">what affects the cost of a Colorbond fence</a>.</p>
     `,
     faqs: [
       ['Do you make custom-width Colorbond gates?', 'Yes. Gates are made to the measured opening, and custom infill panels can close the gaps between a gate, a wall, a pier and the fence line. Bring the details of any existing fence you need to match.'],
@@ -304,6 +305,7 @@ const SERVICES = [
 
       <h2>Matching gates</h2>
       <p>A slat fence looks best with a matching slat gate. Because the fence is light and rigid, it suits swing and sliding gates. We build the gate to the measured opening and match the slat profile, spacing and powder-coat colour to the fence. See the <a href="/blog/horizontal-slat-fencing-perth/">horizontal slat fencing guide</a> for spacing and privacy details.</p>
+      <p>Aluminium slat gates start from <strong>$1,800</strong> installed, depending on the opening width, frame and hardware.</p>
 
       <h2>What affects the quote</h2>
       <ul>
@@ -1313,13 +1315,13 @@ function calculatorPage() {
           </div>
 
           <h2>Colorbond fence cost per metre in Perth</h2>
-          <p>A standard Colorbond boundary fence is usually quoted between <strong>$95 and $115 per metre</strong>, depending on height, access, removal and ground conditions. Gate installation is usually <strong>$750 to $1,350</strong>, depending on the opening and hardware. The calculator uses these ranges to produce the ballpark above.</p>
+          <p>A standard Colorbond boundary fence starts from <strong>$90 per metre</strong>, depending on height, access, removal and ground conditions. Colorbond gates start from <strong>$1,250</strong> and aluminium slat gates from <strong>$1,800</strong>, depending on the opening and hardware. The calculator uses these figures as its starting point.</p>
 
           <h2>What the fence price calculator includes</h2>
           <ul>
             <li>Supply and install of the selected fence type at a standard residential height.</li>
             <li>Concrete footings, posts, rails and panels or slats.</li>
-            <li>Standard pedestrian or driveway gate allowance, if selected.</li>
+            <li>Gate allowance from $1,250 for Colorbond or $1,800 for aluminium slat, if selected.</li>
             <li>Removal and disposal allowance, if selected.</li>
             <li>A planning allowance for difficult access or slope, if selected.</li>
           </ul>
@@ -1339,8 +1341,12 @@ function calculatorPage() {
     <script>
       (function () {
         var rates = {
-          colorbond: [95, 115],
+          colorbond: [90, 115],
           aluminium: [150, 240]
+        };
+        var gateRates = {
+          colorbond: 1250,
+          aluminium: 1800
         };
         var form = document.getElementById('fence-calculator');
         var result = document.getElementById('calculator-result');
@@ -1357,13 +1363,14 @@ function calculatorPage() {
           var removal = document.getElementById('calc-removal').checked;
           var access = document.getElementById('calc-access').checked;
           var rate = rates[material];
+          var gateRate = gateRates[material];
           var low = length * rate[0];
           var high = length * rate[1];
           var lines = [length + ' m of fencing at ' + money.format(rate[0]) + '–' + money.format(rate[1]) + ' per metre'];
           if (gates) {
-            low += gates * 750;
-            high += gates * 1350;
-            lines.push(gates + ' gate' + (gates === 1 ? '' : 's') + ' at ' + money.format(750) + '–' + money.format(1350) + ' each');
+            low += gates * gateRate;
+            high += gates * gateRate;
+            lines.push(gates + ' ' + (material === 'aluminium' ? 'aluminium slat' : 'Colorbond') + ' gate' + (gates === 1 ? '' : 's') + ' from ' + money.format(gateRate) + ' each');
           }
           if (removal) {
             low += length * 20;
