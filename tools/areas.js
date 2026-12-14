@@ -10,10 +10,10 @@ module.exports = [
     postcode: '6110',
     lga: 'City of Gosnells',
     image: 'assets/colorbond-fence-southern-river.jpg',
-    title: 'Colorbond Gates Southern River | Fencing & Gates | Kapil',
-    description: 'Colorbond gates and fencing in Southern River. Side, pedestrian and driveway gates built to match your fence. Free measure and written quote. Call 0404 584 062.',
-    h1: 'Colorbond Gates & Fencing in Southern River',
-    lead: 'Colorbond gates, boundary fencing and repairs for Southern River homes, including narrow side access and estate colour matching.',
+    title: 'Colorbond Fencing Southern River | Gates & Repairs',
+    description: 'Colorbond fencing, gates and repairs for Southern River homes. Narrow side access, estate colour matching and free written quotes.',
+    h1: 'Colorbond fencing & gates in Southern River',
+    lead: 'Colorbond fencing, gates and repairs for Southern River homes, including narrow side access and estate colour matching.',
     body: `
 <p>Southern River is our home patch. The suburb mixes established family homes with newer estates, so the fencing work varies just as much: long boundary replacements on older blocks, new side gates on recent builds, slat screens around courtyards and repairs after winter weather.</p>
 
@@ -64,9 +64,10 @@ module.exports = [
     postcode: '6110',
     lga: 'City of Gosnells',
     image: 'assets/project-4.jpg',
-    title: 'Fencing Gosnells | Kapil Construction & Fencing',
-    description: 'Fencing and fence repairs in Gosnells. Colorbond boundary fences, slat front fences and gates. Local installer, free measure and written quote.',
-    lead: 'Boundary fencing, front fences, gates and repairs for established Gosnells homes and larger blocks.',
+    title: 'Colorbond Fencing Gosnells | Gates & Repairs',
+    description: 'Colorbond boundary fencing, front fences, gates and repairs for Gosnells homes. Old fence removal and free written quotes.',
+    h1: 'Colorbond fencing in Gosnells',
+    lead: 'Colorbond boundary fencing, front fences, gates and repairs for established Gosnells homes and larger blocks.',
     body: `
 <p>Gosnells has a lot of established housing, and many of those fences have been standing for decades. When a fence is leaning, rusted or missing panels, the first question is whether to repair it or replace the run. We look at the posts, rails, footings and the condition of the panels before recommending either option.</p>
 
@@ -100,11 +101,12 @@ module.exports = [
     postcode: '6155',
     lga: 'City of Canning',
     image: 'assets/colorbond-boundary-fence-canning-vale.jpg',
-    title: 'Fencing Canning Vale | Kapil Construction & Fencing',
-    description: 'Colorbond fence replacement, aluminium slat fencing and gates in Canning Vale. Tidy installs, old fence removal and free written quotes.',
-    lead: 'Fence replacement and upgrades for Canning Vale homes, including narrow side access, slat front fences and side gates.',
+    title: 'Colorbond Fencing Canning Vale | Gates & Repairs',
+    description: 'Colorbond fence replacement, gates and slat fencing in Canning Vale. Narrow side access handled, old fence removal and free written quotes.',
+    h1: 'Colorbond fencing in Canning Vale',
+    lead: 'Colorbond fence replacement, boundary fencing and gates for Canning Vale homes, including narrow side access and older fence runs.',
     body: `
-<p>Canning Vale was built out mostly through the 1990s and 2000s, and many of those original fences are now due for replacement. The suburb also has a lot of standard-width side access, which is usually the part that decides how a new fence is installed.</p>
+<p>Many of the original Colorbond fences in Canning Vale date from the 1990s and 2000s and are now due for replacement. The suburb also has a lot of standard-width side access, which is usually the part that decides how a new fence is installed.</p>
 
 <h2>Replacing a tired Colorbond fence</h2>
 <p>If the original fence is rusting at the base, leaning or has loose posts, a full run replacement is often more economical than patching panel after panel. We check the fence line, the condition of the footings and the access before quoting. Removal and disposal can be included, and the new fence can be set out to the same boundary with fresh posts and concrete.</p>
@@ -144,9 +146,10 @@ module.exports = [
     postcode: '6147',
     lga: 'City of Armadale',
     image: 'assets/project-2.jpg',
-    title: 'Fencing Harrisdale | Kapil Construction & Fencing',
-    description: 'Fencing for Harrisdale homes: Colorbond boundary fences, aluminium slat screens and side gates. Estate-friendly colours and free written quotes.',
-    lead: 'Fencing and gate upgrades for Harrisdale’s newer homes, courtyards and small lots.',
+    title: 'Colorbond Fencing Harrisdale | Gates & Screens',
+    description: 'Colorbond boundary fencing, slat screens and gates for Harrisdale homes. Estate-friendly colours and free written quotes.',
+    h1: 'Colorbond fencing in Harrisdale',
+    lead: 'Colorbond fencing and gate upgrades for Harrisdale’s newer homes, courtyards and small lots.',
     body: `
 <p>Harrisdale has grown quickly, and most of the housing is relatively new. That changes the fencing conversation: the boundary fence may already exist but not suit the way the yard is used, the side access is often narrow, and the estate may have rules about colours and front fences.</p>
 
@@ -180,9 +183,9 @@ module.exports = [
     postcode: '6112',
     lga: 'City of Armadale',
     image: 'assets/slat-gate.jpg',
-    title: 'Colorbond Fencing & Gates Piara Waters | Kapil',
-    description: 'Colorbond fencing and gates in Piara Waters. Boundary fences, side and pedestrian gates, slat screens and free written quotes.',
-    h1: 'Colorbond Fencing & Gates in Piara Waters',
+    title: 'Colorbond Fencing Piara Waters | Gates & Repairs',
+    description: 'Colorbond fencing, gates and repairs in Piara Waters. Boundary fences, side and pedestrian gates, slat screens and free written quotes.',
+    h1: 'Colorbond fencing & gates in Piara Waters',
     lead: 'Colorbond fencing and gates for Piara Waters families, including side access, narrow passages and estate colour matching.',
     body: `
 <p>Piara Waters is a young, family-oriented suburb with a lot of newer housing. Fencing here often has to do several jobs at once: keep the yard private, screen a side passage, secure the back yard and stand up to kids, pets and Perth weather without much maintenance.</p>
@@ -370,8 +373,9 @@ module.exports = [
     postcode: '6053',
     lga: 'City of Bayswater',
     image: 'assets/colorbond-fence-bayswater.jpg',
-    title: 'Fencing Bayswater | Colorbond & Gates | Kapil',
-    description: 'Colorbond fencing and gates in Bayswater, including stepped fences on sloping blocks. See our Monument Trimdek project. Free measure and quote.',
+    title: 'Colorbond Fencing Bayswater | Gates & Repairs',
+    description: 'Colorbond fencing and gates in Bayswater, including stepped fences on sloping blocks. See our Monument Trimdek project and get a free written quote.',
+    h1: 'Colorbond fencing in Bayswater',
     lead: 'Colorbond fencing and gates for Bayswater’s older homes, sloping blocks and narrow side passages.',
     body: `
 <p>Bayswater has a lot of established housing, and the blocks often have a fall across the side passage or the rear boundary. That changes the fencing job: the fence has to meet the paving cleanly, step with the ground and still look straight from the house and the street.</p>

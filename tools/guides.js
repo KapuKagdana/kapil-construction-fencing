@@ -80,9 +80,9 @@ module.exports = [
   },
   {
     slug: 'fence-height-rules-wa',
-    title: "Fence Height Rules in WA: A Homeowner's Guide",
-    seoTitle: 'Fence Height Rules WA',
-    description: 'A practical guide to fence height rules in Western Australia, including boundary fences, front fences, corner blocks, retaining walls and approvals.',
+    title: 'Fence Height Rules in WA: Front, Side and Corner Blocks',
+    seoTitle: 'Fence Height Rules WA: Front, Side & Corner',
+    description: 'How high can a fence be in WA? A practical guide to boundary, front and corner block height rules, retaining walls and approvals.',
     image: 'assets/project-4.jpg',
     labels: ['Fencing', 'Rules', 'WA', 'Boundary'],
     service: 'boundary-fencing-repairs',
@@ -103,9 +103,9 @@ module.exports = [
 <p>Many WA councils use <strong>1.8 metres</strong> as a common threshold for side and rear boundary fences, but this is not universal. Some areas have different limits, and a taller fence may need approval. The way height is measured can also matter, especially where the ground slopes or a retaining wall changes the level.</p>
 <p>If you are replacing an existing fence at the same height, do not assume it is automatically compliant. Older fences are sometimes taller than what is currently allowed.</p>
 
-<h2>Front fences and corner blocks</h2>
-<p>Front fences are usually treated differently from side and rear fences. Many councils apply a lower height limit to front boundaries, and corner blocks often have sightline requirements so drivers can see approaching traffic. A solid front fence that looks fine on a plan can create a visibility problem at the corner.</p>
-<p>If your property is on a corner or a busy road, confirm the requirements before choosing a height and material.</p>
+<h2>How high can a front fence be in WA?</h2>
+<p>There is no single front fence height that applies across Western Australia. Many councils set a lower limit for front boundaries than for side and rear fences, and some assess the design, setback and sightlines as well as the height. A solid front fence that looks fine on a plan can create a visibility problem at a corner.</p>
+<p>Corner blocks and busy roads often have extra sightline requirements. Confirm the requirements for your address before choosing a height and material.</p>
 
 <h2>Retaining walls and sloping ground</h2>
 <p>Height is usually measured from the ground level at the base of the fence. On a sloping block, that can mean the fence looks much taller from the low side. A retaining wall can also change the effective height and may need its own approval or engineering.</p>
@@ -123,11 +123,12 @@ module.exports = [
   <li>Check any retaining wall or drainage requirements.</li>
   <li>Put the agreed height and style in the written quote.</li>
 </ul>
-<p>We measure the fence line and flag the things that need checking, but the approval responsibility stays with the property owner. If you are ready to price the job, see our <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a> service.</p>
+<p>We measure the fence line and flag the things that need checking, but the approval responsibility stays with the property owner. If you are ready to price the job, see our <a href="/services/colorbond-fencing/">Colorbond fencing</a> and <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a> services.</p>
     `,
     faqs: [
+      ['How high can a front fence be in WA?', 'There is no single height across WA. Many councils set a lower limit for front boundaries than for side and rear fences, and corner blocks often have extra sightline rules. Check your council’s current requirements for the address before ordering.'],
       ['Is 1.8m the maximum fence height in WA?', 'Many councils use 1.8m as a common threshold for side and rear fences, but it is not universal. Front fences, corner blocks and estates can have different rules. Confirm with your council.'],
-      ['Do I need approval for a front fence?', 'Often yes, depending on height, location and council requirements. Corner blocks may also have sightline rules. Check before ordering.'],
+      ['When does a front fence need approval?', 'Usually when it exceeds the council’s height, setback or sightline rules, or when the property is in a heritage or special area. Confirm the current requirements with your council before ordering.'],
       ['Does a retaining wall count towards fence height?', 'It can affect the effective height and may need separate approval or engineering. Get the retaining and fencing scopes checked together.'],
       ['Who is responsible for checking fence rules?', 'The property owner should confirm the current requirements with their council or certifier. A fencer can flag likely issues but does not issue approvals.']
     ]
@@ -671,7 +672,7 @@ module.exports = [
 <h2>Thinking about a fence on a sloping block?</h2>
 <p>Send a few photos of the fence line, the slope and the access before the measure. Photos make it easier to talk through whether a stepped or raked fence suits the block, and whether the base needs plinths or a retaining wall. See our <a href="/services/colorbond-fencing/">Colorbond fencing service</a> or read the <a href="/blog/sloping-block-fencing-perth/">guide to fencing a sloping block in Perth</a>.</p>
 
-<p>We built this fence in Bayswater and work across Perth, with most projects in Southern River and the surrounding suburbs. Travel and access are confirmed at quote stage. Call 0404 584 062 or send the details through the <a href="/#contact">quote form</a>.</p>
+<p>We built this fence in <a href="/areas/bayswater/">Bayswater</a> and work across Perth, with most projects in Southern River and the surrounding suburbs. Travel and access are confirmed at quote stage. Call 0404 584 062 or send the details through the <a href="/#contact">quote form</a>.</p>
     `,
     faqs: [
       ['What is a stepped Colorbond fence?', 'A stepped fence is built in level panels, with the posts dropping or rising at each step instead of the whole fence following the slope on an angle. It suits sloping blocks and keeps the panel tops level.'],
@@ -888,8 +889,8 @@ module.exports = [
 <p>For a planning range, try the <a href="/tools/fence-calculator/">fence cost calculator</a>. For a real number, the fence line and access need to be measured on site.</p>
 
 <h2>Gates and side access</h2>
-<p>If the side passage needs a gate, the opening is measured at the same time as the fence. The gate can be built to match the fence colour and profile, with a lockable latch or keypad where it helps. See the <a href="/services/colorbond-gates/">Colorbond gates service</a> for the hardware options.</p>
-<p>The <a href="/areas/canning-vale/">Canning Vale fencing page</a> covers local access, front fences and slat fencing. We also work in <a href="/areas/southern-river/">Southern River</a> and <a href="/areas/gosnells/">Gosnells</a>.</p>
+<p>If the side passage needs a gate, the opening is measured at the same time as the fence. The gate can be built to match the fence colour and profile, with a lockable latch or keypad where it helps. See the <a href="/services/colorbond-gates/">Colorbond gates service</a> for the hardware options, or our <a href="/services/colorbond-fencing/">Colorbond fencing service</a> for heights, colours and removal.</p>
+<p>For local access, front fences and slat fencing, see <a href="/areas/canning-vale/">Colorbond fencing in Canning Vale</a>. We also work in <a href="/areas/southern-river/">Southern River</a> and <a href="/areas/gosnells/">Gosnells</a>.</p>
 
 <p>Need a boundary fence quoted in Canning Vale? Call <strong>0404 584 062</strong> or send the details through the <a href="/#contact">quote form</a>.</p>
     `,
@@ -934,7 +935,7 @@ module.exports = [
 <p>See the <a href="/blog/colorbond-fencing-cost-perth/">Colorbond fencing cost guide</a> for what a quote should cover, or try the <a href="/tools/fence-calculator/">fence cost calculator</a> for a planning range.</p>
 
 <h2>More Southern River fencing</h2>
-<p>The <a href="/areas/southern-river/">Southern River fencing page</a> covers local soil, estate guidelines and Colorbond gates. We also work in <a href="/areas/canning-vale/">Canning Vale</a> and <a href="/areas/gosnells/">Gosnells</a>.</p>
+<p>The <a href="/areas/southern-river/">Colorbond fencing in Southern River</a> page covers local soil, estate guidelines and Colorbond gates. See our <a href="/services/colorbond-fencing/">Colorbond fencing service</a> for heights, colours and removal, or the <a href="/services/colorbond-gates/">gate service</a> for side and driveway gates. We also work in <a href="/areas/canning-vale/">Canning Vale</a> and <a href="/areas/gosnells/">Gosnells</a>.</p>
 
 <p>Need a backyard fence quoted in Southern River? Call <strong>0404 584 062</strong> or send the details through the <a href="/#contact">quote form</a>.</p>
     `,

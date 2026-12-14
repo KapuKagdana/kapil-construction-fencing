@@ -132,11 +132,11 @@ const SERVICES = [
     slug: 'colorbond-fencing',
     name: 'Colorbond fencing',
     short: 'Private, strong boundary fencing with a factory-baked colour finish.',
-    title: 'Colorbond Fencing Southern River & Perth | Kapil',
-    description: 'Colorbond fencing installed across Southern River and Perth. Boundary, side and front fences, gates and old fence removal. Free measure and quote.',
+    title: 'Colorbond Fencing Perth | Boundary & Privacy Fencing',
+    description: 'Colorbond fencing installed across Perth. Boundary, side and front fences, gates and old fence removal. Free measure and written quote.',
     eyebrow: 'Boundary & privacy fencing',
-    h1: 'Colorbond fencing',
-    lead: 'A solid, private fence with a clean finish. We measure, quote and install Colorbond boundary, side and front fences across Southern River and Perth.',
+    h1: 'Colorbond fencing in Perth',
+    lead: 'A solid, private fence with a clean finish. We measure, quote and install Colorbond boundary, side and front fences across Perth.',
     image: 'assets/project-3.jpg',
     body: `
       <p>Colorbond is a profiled steel fencing system with a factory-baked colour finish. It is one of the most common choices for Perth homes because it gives you a solid boundary, good privacy and a neat, consistent look without the ongoing maintenance of timber.</p>
@@ -154,6 +154,7 @@ const SERVICES = [
       <p>We install Colorbond fencing for long boundary runs, side access, front boundaries and new builds. If you are replacing an old fence, we can quote removal and disposal as part of the job. If you are sorting out a dividing fence with a neighbour, we can quote the whole run and keep the height and finish consistent.</p>
       <p>Looking for a lighter, more open look? See our <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a> service. If the fence needs a matching entrance, we build <a href="/services/colorbond-gates/">Colorbond gates</a> for side, pedestrian and driveway access.</p>
       <p>See how a recent <a href="/blog/colorbond-fence-bayswater-monument-trimdek/">Monument Trimdek fence in Bayswater</a> was stepped and plinthed to follow a sloping side passage. For a lighter colour on a stepped run, see the <a href="/blog/ellenbrook-colorbond-fence-stairs-domain/">Domain fence on stairs in Ellenbrook</a>.</p>
+      <p>For more local examples, see the <a href="/blog/colorbond-boundary-fence-canning-vale/">Canning Vale boundary fence</a> and the <a href="/blog/colorbond-backyard-fence-southern-river/">Southern River backyard fence</a>. Local pages cover <a href="/areas/canning-vale/">Colorbond fencing in Canning Vale</a> and <a href="/areas/southern-river/">Colorbond fencing in Southern River</a>.</p>
 
       <h2>Colours, heights and gates</h2>
       <p>Colour, height and profile are confirmed at the measure and quote, so the fence suits your home and the way the block sits. We can also build a matching gate for driveway or side access. If you are choosing a finish, read the <a href="/blog/colorbond-colour-guide-perth/">Colorbond colour guide for Perth homes</a> before you commit.</p>
@@ -182,11 +183,11 @@ const SERVICES = [
     slug: 'colorbond-gates',
     name: 'Colorbond gates',
     short: 'Side, pedestrian and driveway gates in Colorbond, with custom infill panels and lockable hardware.',
-    title: 'Colorbond Gates Southern River, Perth | Side & Driveway',
-    description: 'Colorbond side, pedestrian and driveway gates across Southern River and Perth. Custom infill panels, lockable latches and keypad locks. Free measure and quote.',
+    title: 'Colorbond Gates Perth | Side, Pedestrian & Driveway',
+    description: 'Colorbond side, pedestrian and driveway gates across Perth. Custom infill panels, lockable latches and keypad locks. Free measure and written quote.',
     eyebrow: 'Colorbond gates & access',
-    h1: 'Colorbond gates in Southern River & Perth',
-    lead: 'Side access, pedestrian and driveway gates built to match your Colorbond fence — with custom widths, infill panels, lockable latches and keypad locks.',
+    h1: 'Colorbond gates in Perth',
+    lead: 'Side access, pedestrian and driveway gates built to match your Colorbond fence across Perth — with custom widths, infill panels, lockable latches and keypad locks.',
     image: 'assets/double-gate.jpg',
     body: `
       <p>A gate is the part of the fence everyone uses every day. It has to match the fence, clear the ground, close securely and keep working after years of Perth sun and rain. We build Colorbond gates for side access, pedestrian entry and driveways across Southern River and Perth, and we fit the hardware to suit how the gate will be used.</p>
@@ -279,7 +280,7 @@ const SERVICES = [
     title: 'Aluminium Slat Fencing Perth | Modern Privacy Fencing',
     description: 'Aluminium slat fencing for courtyards, front fences and side passages across Perth. Privacy with airflow, powder-coated finishes and matching gates.',
     eyebrow: 'Modern privacy fencing',
-    h1: 'Aluminium slat fencing',
+    h1: 'Aluminium slat fencing in Perth',
     lead: 'Clean horizontal lines, privacy where you need it and airflow where you don\'t want a solid wall. We build aluminium slat fencing and matching gates across Perth.',
     image: 'assets/slat-gate.jpg',
     body: `
@@ -325,11 +326,11 @@ const SERVICES = [
     slug: 'boundary-fencing-repairs',
     name: 'Boundary fencing & repairs',
     short: 'New boundary runs, replacement panels and repairs for storm damage or leaning fences.',
-    title: 'Boundary Fencing & Fence Repairs | Southern River Perth',
-    description: 'Boundary fencing, replacement panels and fence repairs across Southern River and Perth. Storm damage, leaning posts and old fence removal.',
+    title: 'Fence Repairs Perth | Boundary Fencing & Replacement',
+    description: 'Boundary fencing, replacement panels and fence repairs across Perth. Storm damage, leaning posts and old fence removal.',
     eyebrow: 'Boundary & repairs',
-    h1: 'Boundary fencing & repairs',
-    lead: 'New boundary runs, damaged panels and fences that have seen better days. We repair, replace and install fencing across Southern River and Perth.',
+    h1: 'Boundary fencing & fence repairs in Perth',
+    lead: 'New boundary runs, damaged panels and fences that have seen better days. We repair, replace and install fencing across Perth.',
     image: 'assets/project-4.jpg',
     body: `
       <p>Perth wind and winter rain can leave a fence leaning, loose or missing panels. A boundary fence also has to work with your neighbour, your block and the existing fence line. We install new boundary runs, replace damaged sections and repair the parts that can be saved.</p>
@@ -372,10 +373,10 @@ const SERVICES = [
     slug: 'construction-outdoor-works',
     name: 'Construction & outdoor works',
     short: 'Retaining walls, carports, patios and general building projects around the home.',
-    title: 'Construction & Outdoor Works | Southern River Perth',
-    description: 'Construction and outdoor works across Southern River and Perth. Retaining walls, carports, patios, pergolas and general home projects.',
+    title: 'Construction & Outdoor Works Perth | Retaining & Patios',
+    description: 'Construction and outdoor works across Perth. Retaining walls, carports, patios, pergolas and general home projects.',
     eyebrow: 'Construction & outdoor works',
-    h1: 'Construction & outdoor works',
+    h1: 'Construction & outdoor works in Perth',
     lead: 'Beyond fencing, we take on outdoor construction around the home — retaining walls, carports, patios and general building projects. One point of contact from quote to handover.',
     image: 'assets/project-2.jpg',
     body: `
@@ -772,7 +773,7 @@ function sidebar({ currentService, currentArticle, currentArea }) {
         ${nearby.length ? `<div class="sidebar-card">
           <h3>Nearby areas</h3>
           <ul class="sidebar-list">
-            ${nearby.map((area) => `<li><a href="/areas/${area.slug}/">Fencing in ${esc(area.name)}</a></li>`).join('\n            ')}
+            ${nearby.map((area) => `<li><a href="/areas/${area.slug}/">Colorbond fencing in ${esc(area.name)}</a></li>`).join('\n            ')}
           </ul>
         </div>` : ''}
         <div class="sidebar-card">
@@ -1172,7 +1173,7 @@ function areasIndex() {
             <h2><a href="/areas/${area.slug}/">${esc(area.name)}</a></h2>
             <p>${esc(area.lead)}</p>
             <p class="area-meta">${esc(area.lga)} · ${esc(area.postcode)}</p>
-            <a class="text-link" href="/areas/${area.slug}/">Fencing in ${esc(area.name)}</a>
+            <a class="text-link" href="/areas/${area.slug}/">Colorbond fencing in ${esc(area.name)}</a>
           </article>`).join('\n          ')}
         </div>
         <p class="section-more">Not sure if we cover your suburb? <a class="text-link" href="/#contact">Send us your suburb</a> and we will confirm.</p>
@@ -1192,8 +1193,8 @@ function areaPage(area) {
   const pageSchema = [
     {
       '@type': 'Service',
-      name: `Fencing and gates in ${area.name}`,
-      serviceType: 'Fencing, gates and outdoor works',
+      name: area.h1 || `Fencing and gates in ${area.name}`,
+      serviceType: 'Colorbond fencing, gates and outdoor works',
       description: area.description,
       url: SITE + `/areas/${area.slug}/`,
       image: SITE + '/' + area.image,
