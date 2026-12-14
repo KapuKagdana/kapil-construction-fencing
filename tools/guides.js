@@ -135,9 +135,9 @@ module.exports = [
   },
   {
     slug: 'dividing-fence-neighbour-guide-wa',
-    title: 'Dividing Fences and Neighbours in WA: What to Know',
-    seoTitle: 'Dividing Fence Rules WA',
-    description: 'A practical guide to dividing fences in Western Australia: boundary checks, neighbour conversations, quotes, cost sharing and common disputes.',
+    title: 'Dividing Fences and Neighbours in WA: What the Act Means',
+    seoTitle: 'Dividing Fences Act 1961 WA | What to Know',
+    description: 'What the Dividing Fences Act 1961 means for WA neighbours: boundary checks, quotes, cost sharing and common disputes.',
     image: 'assets/project-2.jpg',
     labels: ['Boundary Fencing', 'Neighbours', 'WA', 'Fencing'],
     service: 'boundary-fencing-repairs',
@@ -146,6 +146,9 @@ module.exports = [
 <p>A boundary fence is shared by two properties, so it is rarely just a fencing decision. It is a conversation about the boundary line, the existing fence, the height and style, access, timing and cost. Getting the process right at the start is much easier than fixing a dispute afterwards.</p>
 
 <p>This guide is general information, not legal advice. Western Australia has a <strong>Dividing Fences Act 1961</strong>, and the current process and cost-sharing rules should be confirmed with the relevant authority or a lawyer if there is a disagreement.</p>
+
+<h2>What does the Dividing Fences Act 1961 cover?</h2>
+<p>The Act sets out the framework for dividing fences between adjoining properties in Western Australia, including responsibility for the fence and how costs can be shared. Council planning rules and any private agreement can also affect what is built, so check all of them before ordering.</p>
 
 <h2>1. Confirm the boundary line first</h2>
 <p>Do not order a fence until you know where the boundary actually is. If there is any doubt, check your title plan or engage a licensed surveyor. A fence built in the wrong place can be expensive to move, even if it looks straight.</p>

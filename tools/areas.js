@@ -227,8 +227,9 @@ module.exports = [
     postcode: '6112',
     lga: 'City of Armadale',
     image: 'assets/project-4.jpg',
-    title: 'Fencing Armadale | Kapil Construction & Fencing',
-    description: 'Fencing and repairs in Armadale: Colorbond boundary fences, gates and retaining for larger and older blocks. Free on-site quotes.',
+    title: 'Colorbond Fencing Armadale | Gates & Repairs',
+    description: 'Colorbond boundary fencing, gates, retaining and repairs for Armadale homes on larger and older blocks. Free written quotes.',
+    h1: 'Colorbond fencing in Armadale',
     lead: 'Boundary fencing, repairs and outdoor works for Armadale’s larger blocks and established homes.',
     body: `
 <p>Armadale has a mix of older housing, larger blocks and newer development, with ground that starts to rise and roll as you head toward the hills. That combination produces fencing jobs that are rarely identical: long boundary runs, old fences to remove, retaining to sort out and gates that need to clear a slope.</p>
@@ -264,8 +265,9 @@ module.exports = [
     postcode: '6122',
     lga: 'Shire of Serpentine-Jarrahdale',
     image: 'assets/gate.jpg',
-    title: 'Fencing Byford | Kapil Construction & Fencing',
-    description: 'Fencing in Byford for new estates and larger blocks: Colorbond, slat fencing, rural-style gates and retaining. Free measure and quote.',
+    title: 'Colorbond Fencing Byford | Gates & Repairs',
+    description: 'Colorbond fencing, slat fencing, gates and retaining for Byford estates and larger blocks. Free measure and written quotes.',
+    h1: 'Colorbond fencing in Byford',
     lead: 'Fencing for Byford’s growing estates, larger blocks and semi-rural properties.',
     body: `
 <p>Byford is growing quickly, with new estates sitting alongside larger and semi-rural blocks. That means two very different kinds of fencing work: neat boundary runs on new lots, and longer, more complex jobs on bigger properties where access, slopes and gates all matter.</p>
@@ -299,9 +301,9 @@ module.exports = [
     postcode: '6152',
     lga: 'City of South Perth',
     image: 'assets/project-3.jpg',
-    title: 'Colorbond Gates Como | Fencing & Gates | Kapil',
-    description: 'Colorbond gates and fencing in Como. Side access, pedestrian and driveway gates, plus boundary fence replacement. Free measure and written quote.',
-    h1: 'Colorbond Gates & Fencing in Como',
+    title: 'Colorbond Fencing Como | Gates & Repairs',
+    description: 'Colorbond fencing, gates and repairs for Como homes, including narrow side access and older boundary fences. Free written quotes.',
+    h1: 'Colorbond fencing & gates in Como',
     lead: 'Colorbond gates, boundary fencing and repairs for Como’s older homes, narrow side access and riverside blocks.',
     body: `
 <p>Como sits between the Canning River and the city, with a mix of older character homes, renovated houses and small apartment developments. Fencing here often has to solve a practical problem first: a narrow side passage, a boundary that has moved with age, or a front fence that needs to look right from the street.</p>
@@ -338,8 +340,9 @@ module.exports = [
     postcode: '6100',
     lga: 'Town of Victoria Park',
     image: 'assets/gate.jpg',
-    title: 'Fencing Victoria Park | Colorbond, Slat & Gates | Kapil',
-    description: 'Fencing, gates and repairs for Victoria Park homes. Colorbond boundary fences, slat front fences and side access gates. Free written quotes.',
+    title: 'Colorbond Fencing Victoria Park | Gates & Repairs',
+    description: 'Colorbond fencing, slat front fences, gates and repairs for Victoria Park homes. Free measure and written quotes.',
+    h1: 'Colorbond fencing in Victoria Park',
     lead: 'Fencing, gates and repairs for Victoria Park’s character homes, rentals and tight rear access.',
     body: `
 <p>Victoria Park has a lot of older housing, including character homes, renovated cottages and small unit developments. Blocks are often narrow, rear access can be tight, and the front fence is part of the street presentation. That makes the measure and the gate detail more important than the brochure.</p>
@@ -412,8 +415,9 @@ module.exports = [
     postcode: '6021',
     lga: 'City of Stirling',
     image: 'assets/project-4.jpg',
-    title: 'Fencing Balcatta | Colorbond, Slat & Gates | Kapil',
-    description: 'Colorbond boundary fencing, aluminium slat screens and gates in Balcatta. Fence replacement, narrow side access and repairs. Free written quotes.',
+    title: 'Colorbond Fencing Balcatta | Gates & Screens',
+    description: 'Colorbond boundary fencing, slat screens, gates and repairs for Balcatta homes, duplexes and villas. Free written quotes.',
+    h1: 'Colorbond fencing in Balcatta',
     lead: 'Fencing and gates for Balcatta’s established homes, duplexes and busy family blocks.',
     body: `
 <p>Balcatta runs from original 1960s and 1970s family homes to street-front villas, duplexes and newer infill. That mix changes the fencing job. An older block may need a full boundary replacement, while a villa or duplex often needs a side gate, a courtyard screen or a repair that matches the fence already there.</p>
@@ -447,8 +451,9 @@ module.exports = [
     postcode: '6153',
     lga: 'City of Melville',
     image: 'assets/double-gate.jpg',
-    title: 'Fencing Applecross | Colorbond, Slat & Gates | Kapil',
-    description: 'Colorbond fencing, slat screens and side gates in Applecross. Boundary replacements, front fence upgrades and repairs. Free measure and written quote.',
+    title: 'Colorbond Fencing Applecross | Gates & Screens',
+    description: 'Colorbond fencing, slat screens and side gates for Applecross homes. Boundary replacements, front fence upgrades and free written quotes.',
+    h1: 'Colorbond fencing in Applecross',
     lead: 'Fencing and gates for Applecross homes, from boundary replacements to slat screens and side access gates.',
     body: `
 <p>Applecross has a mix of established homes, renovated houses and newer developments. Blocks are often generous, gardens are mature, and the front fence is part of the streetscape. Fencing here is usually about getting the detail right rather than covering a long, empty boundary.</p>
@@ -482,8 +487,9 @@ module.exports = [
     postcode: '6154',
     lga: 'City of Melville',
     image: 'assets/slat-gate.jpg',
-    title: 'Fencing Booragoon | Colorbond, Slat & Gates | Kapil',
-    description: 'Colorbond boundary fences, slat screens and side gates in Booragoon. Fence replacement, repairs and free written quotes.',
+    title: 'Colorbond Fencing Booragoon | Gates & Repairs',
+    description: 'Colorbond boundary fences, slat screens, gates and fence repairs for Booragoon homes. Free measure and written quotes.',
+    h1: 'Colorbond fencing in Booragoon',
     lead: 'Colorbond boundary fences, slat screens and side gates for Booragoon family homes.',
     body: `
 <p>Booragoon is an established City of Melville suburb centred on Garden City and Booragoon Lake. Its streets have a mix of mid-century and 1980s homes, established trees and mature gardens, so a fencing job often comes down to access, levels and matching the house rather than starting from a blank block.</p>
@@ -518,8 +524,9 @@ module.exports = [
     postcode: '6149',
     lga: 'City of Melville',
     image: 'assets/project-2.jpg',
-    title: 'Fencing Bull Creek | Colorbond, Slat & Gates | Kapil',
-    description: 'Fencing and gate work in Bull Creek: Colorbond boundary fences, slat screens, side access gates and repairs. Free measure and written quote.',
+    title: 'Colorbond Fencing Bull Creek | Gates & Repairs',
+    description: 'Colorbond boundary fencing, slat screens, side gates and fence repairs in Bull Creek. Free measure and written quotes.',
+    h1: 'Colorbond fencing in Bull Creek',
     lead: 'Fencing and gate work for Bull Creek homes, including boundary replacements, side access and repairs.',
     body: `
 <p>Bull Creek sits between the Kwinana Freeway, Leach Highway and the creek reserve. Most of the housing was built through the 1970s and 1980s, with some newer infill, and the blocks are often wider and deeper than those in newer estates. That means longer boundary runs, bigger gardens and a side passage that has to work for the whole household.</p>
@@ -556,8 +563,9 @@ module.exports = [
     postcode: '6149',
     lga: 'City of Melville',
     image: 'assets/colorbond-side-gate-perth.jpg',
-    title: 'Fencing Leeming | Colorbond, Slat & Gates | Kapil',
+    title: 'Colorbond Fencing Leeming | Gates & Repairs',
     description: 'Colorbond fencing, side gates and fence repairs in Leeming. Boundary replacements for established homes, with free measure and written quotes.',
+    h1: 'Colorbond fencing in Leeming',
     lead: 'Colorbond fencing, side gates and repairs for Leeming’s established family homes.',
     body: `
 <p>Leeming was developed mainly through the 1970s and 1980s, and many of its original fences have now reached the end of their life. The suburb's family homes, quiet cul-de-sacs and rear carports create a different set of priorities from a new estate: privacy along the boundary, a side gate that works every day and a finish that still suits the house.</p>

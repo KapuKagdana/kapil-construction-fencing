@@ -1249,7 +1249,7 @@ function calculatorPage() {
   const pageSchema = [
     {
       '@type': 'WebPage',
-      name: 'Fence cost calculator Perth',
+      name: 'Colorbond fence cost calculator Perth',
       description: 'A ballpark fencing cost calculator for Colorbond and aluminium slat fencing in Perth.',
       url: SITE + '/tools/fence-calculator/',
       inLanguage: 'en-AU',
@@ -1259,15 +1259,15 @@ function calculatorPage() {
     faqSchema(faqs)
   ];
   return head({
-    title: 'Fence Cost Calculator Perth | Ballpark Fencing Prices',
-    description: 'Estimate a ballpark cost for Colorbond or aluminium slat fencing in Perth. Enter the length, gates and removal for an indicative range.',
+    title: 'Fence Cost Calculator Perth | Colorbond & Slat Prices',
+    description: 'Estimate Colorbond or aluminium slat fencing costs in Perth. Enter the length, gates and removal for a ballpark range, then book a free measure.',
     urlPath: '/tools/fence-calculator/',
     image: 'assets/project-3.jpg',
     schema: schema(pageSchema)
   }) + pageHero({
     eyebrow: 'Planning tool',
-    h1: 'Fence cost calculator',
-    lead: 'Get a ballpark range for your fence before the site measure. Adjust the length, material and extras to see how the numbers move.',
+    h1: 'Colorbond fence cost calculator Perth',
+    lead: 'Get a ballpark range for Colorbond or aluminium slat fencing in Perth. Adjust the length, material and extras to see how the numbers move.',
     image: 'assets/project-3.jpg',
     crumbs
   }) + `
@@ -1312,7 +1312,10 @@ function calculatorPage() {
             <a class="btn btn-accent" href="/#contact">Get a fixed quote</a>
           </div>
 
-          <h2>What the calculator includes</h2>
+          <h2>Colorbond fence cost per metre in Perth</h2>
+          <p>A standard Colorbond boundary fence is usually quoted between <strong>$95 and $115 per metre</strong>, depending on height, access, removal and ground conditions. Gate installation is usually <strong>$750 to $1,350</strong>, depending on the opening and hardware. The calculator uses these ranges to produce the ballpark above.</p>
+
+          <h2>What the fence price calculator includes</h2>
           <ul>
             <li>Supply and install of the selected fence type at a standard residential height.</li>
             <li>Concrete footings, posts, rails and panels or slats.</li>
