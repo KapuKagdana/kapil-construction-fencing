@@ -6,6 +6,7 @@ const { BLOGS } = require('./articles');
 const GUIDES = require('./guides');
 const PROJECTS = require('./projects');
 const AREAS = require('./areas');
+const { colourRangeSection } = require('./colours');
 
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://kapilconstruction.com.au';
@@ -158,6 +159,8 @@ const SERVICES = [
 
       <h2>Colours, heights and gates</h2>
       <p>Colour, height and profile are confirmed at the measure and quote, so the fence suits your home and the way the block sits. We can also build a matching gate for driveway or side access. If you are choosing a finish, read the <a href="/blog/colorbond-colour-guide-perth/">Colorbond colour guide for Perth homes</a> before you commit.</p>
+
+      ${colourRangeSection()}
 
       <h2>Old fence removal and installation</h2>
       <p>A good fence installation starts before the first post goes in. We check access, the fence line, services and the condition of the old fence. On installation day, we set out the run, install the posts and panels, fit the gate and clean up. Removal and disposal can be included in the quote.</p>
@@ -630,7 +633,7 @@ ${articleMeta}  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="${imageUrl}">
   <meta name="twitter:image:alt" content="${esc(altText)}">
   <link rel="icon" href="/assets/logo.png" type="image/png">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=20261217">
   <script type="application/ld+json">${JSON.stringify(schema)}</script>
 </head>
 <body>
