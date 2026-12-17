@@ -217,14 +217,14 @@ ${COLOUR_RANGE_SECTION}
 <p>If the house already has a strong colour, a neutral fence usually works better than a second strong colour. If the house is mostly white or light render, a darker fence can ground the property and define the boundary.</p>
 
 <h2>Light colours</h2>
-<p>Light neutrals such as Surfmist, Shale Grey, Dune, Paperbark and Domain are popular for coastal and contemporary homes. They reflect more heat, make a small yard feel bigger and are less likely to show every dust mark. They can also look softer against garden beds and lawns. See the <a href="/blog/ellenbrook-colorbond-fence-stairs-domain/">Ellenbrook Domain fence</a> for a recent example.</p>
+<p>Light and warm neutrals such as Surfmist, Domain, Harvest and Dune are popular for coastal and contemporary homes. They reflect more heat, make a small yard feel bigger and are less likely to show every dust mark. They can also look softer against garden beds and lawns. See the <a href="/blog/ellenbrook-colorbond-fence-stairs-domain/">Ellenbrook Domain fence</a> for a recent example.</p>
 <p>The trade-off is that a very light fence can show dirt near the bottom and may look dirty faster in a dusty or sandy area. A mid-tone can be more forgiving.</p>
 
 <h2>Mid-tone colours</h2>
-<p>Mid-tones such as Basalt, Jasper and Woodland Grey sit between light and dark. They are a practical choice for Perth because they hide dust reasonably well, work with many roof colours and do not dominate the garden. They also suit both traditional and modern homes.</p>
+<p>Mid-tones such as Pale Eucalypt, Wallaby, Windspray and Woodland Grey sit between light and dark. They are a practical choice for Perth because they hide dust reasonably well, work with many roof colours and do not dominate the garden. They also suit both traditional and modern homes.</p>
 
 <h2>Dark colours</h2>
-<p>Dark colours such as Monument, Ironstone and Deep Ocean create a strong, modern boundary. They look sharp against light render and green gardens, and they can make a fence feel like a design feature rather than a utility line.</p>
+<p>Deep, rich colours such as Monument, Cottage Green, Deep Ocean and Manor Red create a strong, modern boundary. They look sharp against light render and green gardens, and they can make a fence feel like a design feature rather than a utility line.</p>
 <p>Dark colours absorb more heat, can show dust and scratches more readily, and may fade more noticeably over time. If you choose a dark fence, wash it down occasionally and check the finish for damage. Check estate guidelines too — some developments restrict dark colours.</p>
 
 <h2>Heat, glare and Perth sun</h2>

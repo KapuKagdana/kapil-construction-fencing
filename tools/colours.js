@@ -1,33 +1,25 @@
 'use strict';
 
 // Colorbond colours listed on the Colorbond fencing service page and colour
-// guide. Night Sky is intentionally omitted because the supplied range marks
-// it as post-and-rails only.
+// guide. Night Sky is intentionally omitted. Swatch values follow BlueScope /
+// Colorbond published digital colour values.
 const STANDARD_COLOURS = [
-  { name: 'Surfmist', swatch: '#e7e1d5' },
-  { name: 'Domain', swatch: '#c5b39e' },
-  { name: 'Paperbark', swatch: '#d0c4ae' },
-  { name: 'Evening Haze', swatch: '#cfc8b8' },
-  { name: 'Shale Grey', swatch: '#b9bdb6' },
-  { name: 'Riversand', swatch: '#c8b79f' },
-  { name: 'Pale Eucalypt', swatch: '#adb9a4' },
-  { name: 'Wilderness', swatch: '#8d9b86' },
-  { name: 'Jasper', swatch: '#726e65' },
-  { name: 'Basalt', swatch: '#606361' },
-  { name: 'Ironstone', swatch: '#4c5152' },
-  { name: 'Woodland Grey', swatch: '#4f544e' }
+  { name: 'Surfmist', swatch: '#e4e2d5' },
+  { name: 'Domain', swatch: '#e8dbae' },
+  { name: 'Harvest', swatch: '#cab38b' },
+  { name: 'Pale Eucalypt', swatch: '#7c846a' },
+  { name: 'Woodland Grey', swatch: '#4b4c46' },
+  { name: 'Cottage Green', swatch: '#304c3c' }
 ];
 
 const EXTENDED_COLOURS = [
-  { name: 'Dune', swatch: '#b8ab99' },
-  { name: 'Wallaby', swatch: '#928b7e' },
-  { name: 'Windspray', swatch: '#bdc5c3' },
-  { name: 'Deep Ocean', swatch: '#31536a' },
-  { name: 'Manor Red', swatch: '#733c36' },
-  { name: 'Monument', swatch: '#3d4042' },
-  { name: 'Bushland', swatch: '#74735f' },
-  { name: 'Cottage Green', swatch: '#425a4a' },
-  { name: 'Harvest', swatch: '#b38d5f' }
+  { name: 'Dune', swatch: '#b1ada3' },
+  { name: 'Wallaby', swatch: '#7f7c78' },
+  { name: 'Windspray', swatch: '#888b8a' },
+  { name: 'Bushland', swatch: '#848377' },
+  { name: 'Deep Ocean', swatch: '#364152' },
+  { name: 'Manor Red', swatch: '#5e1d0e' },
+  { name: 'Monument', swatch: '#323233' }
 ];
 
 function colourSwatchList(colours) {
