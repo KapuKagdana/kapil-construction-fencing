@@ -7,15 +7,9 @@ const STANDARD_COLOURS = [
   { name: 'Surfmist', swatch: '#e4e2d5' },
   { name: 'Domain', swatch: '#e8dbae' },
   { name: 'Paperbark', swatch: '#cabfa4' },
-  { name: 'Evening Haze', swatch: '#c5c2aa' },
   { name: 'Shale Grey', swatch: '#bdbfba' },
-  { name: 'Riversand', swatch: '#9d8d76' },
   { name: 'Harvest', swatch: '#cab38b' },
   { name: 'Pale Eucalypt', swatch: '#7c846a' },
-  { name: 'Wilderness', swatch: '#64715e' },
-  { name: 'Jasper', swatch: '#6c6153' },
-  { name: 'Basalt', swatch: '#6d6c6e' },
-  { name: 'Ironstone', swatch: '#3e434c' },
   { name: 'Woodland Grey', swatch: '#4b4c46' },
   { name: 'Cottage Green', swatch: '#304c3c' },
   { name: 'Monument', swatch: '#323233' }
@@ -26,6 +20,12 @@ const EXTENDED_COLOURS = [
   { name: 'Wallaby', swatch: '#7f7c78' },
   { name: 'Windspray', swatch: '#888b8a' },
   { name: 'Bushland', swatch: '#848377' },
+  { name: 'Evening Haze', swatch: '#c5c2aa' },
+  { name: 'Riversand', swatch: '#9d8d76' },
+  { name: 'Wilderness', swatch: '#64715e' },
+  { name: 'Jasper', swatch: '#6c6153' },
+  { name: 'Basalt', swatch: '#6d6c6e' },
+  { name: 'Ironstone', swatch: '#3e434c' },
   { name: 'Deep Ocean', swatch: '#364152' },
   { name: 'Manor Red', swatch: '#5e1d0e' }
 ];
