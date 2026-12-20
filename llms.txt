@@ -27,6 +27,9 @@
 - [Fencing in Booragoon](https://kapilconstruction.com.au/areas/booragoon/): City of Melville, postcode 6154.
 - [Fencing in Bull Creek](https://kapilconstruction.com.au/areas/bull-creek/): City of Melville, postcode 6149.
 - [Fencing in Leeming](https://kapilconstruction.com.au/areas/leeming/): City of Melville, postcode 6149.
+- [Fencing in Karrinyup](https://kapilconstruction.com.au/areas/karrinyup/): City of Stirling, postcode 6018.
+- [Fencing in Riverton](https://kapilconstruction.com.au/areas/riverton/): City of Canning, postcode 6148.
+- [Fencing in Jandabup](https://kapilconstruction.com.au/areas/jandabup/): City of Wanneroo, postcode 6065.
 
 ## Guides
 

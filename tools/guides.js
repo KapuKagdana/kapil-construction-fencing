@@ -267,7 +267,8 @@ ${COLOUR_RANGE_SECTION}
       ['What is the most popular Colorbond fence colour?', 'Neutral mid-tones and dark charcoal tones are common in Perth. The best colour depends on the house, roof, garden and estate guidelines.'],
       ['Do dark Colorbond fences fade?', 'All painted finishes can change over time with sun and weather. Dark colours can show the change more. Check the current warranty and care instructions.'],
       ['Can I match my fence to my roof?', 'You can, but an exact match is not essential. Many homes look better with the fence one shade lighter or darker than the roof.'],
-      ['Do I need approval for a fence colour?', 'Some estates and heritage areas have colour requirements. Check your developer guidelines and council requirements before ordering.']
+      ['Do I need approval for a fence colour?', 'Some estates and heritage areas have colour requirements. Check your developer guidelines and council requirements before ordering.'],
+      ['Is it Colorbond or Colourbond?', 'COLORBOND® steel is the BlueScope brand name. “Colourbond” is a common spelling people use in search and conversation, and it refers to the same steel fencing. Ask for Colorbond by name when you request a quote or colour sample.']
     ]
   },
   {

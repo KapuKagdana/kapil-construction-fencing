@@ -162,6 +162,9 @@ const SERVICES = [
 
       ${colourRangeSection()}
 
+      <h2>Industrial and commercial fencing</h2>
+      <p>Colorbond is also a practical option for industrial and commercial properties, including warehouse yards, workshops, depots and commercial boundaries. These jobs put more weight on clear gate widths, vehicle access and posts that can handle wider openings. We quote Colorbond boundary and yard fencing, dividing fences and matching gates, and confirm access, gate hardware and clearances at the measure. See <a href="/areas/bayswater/">industrial fencing in Bayswater</a> for local notes.</p>
+
       <h2>Old fence removal and installation</h2>
       <p>A good fence installation starts before the first post goes in. We check access, the fence line, services and the condition of the old fence. On installation day, we set out the run, install the posts and panels, fit the gate and clean up. Removal and disposal can be included in the quote.</p>
 
@@ -180,7 +183,9 @@ const SERVICES = [
       ['Do you remove the old fence?', 'Yes. Removal and disposal can be included in the quote. We confirm what is being removed and which sections stay before work starts.'],
       ['How long does a Colorbond fence take?', 'Timing depends on the length, access, removal and ground conditions. We give you an expected timeframe in the written quote.'],
       ['Can you match an existing Colorbond colour?', 'In most cases, yes, subject to current colour and profile availability. Bring a sample or tell us the colour name at the quote.'],
-      ['Do I need a permit for a boundary fence?', 'Most residential boundary fences do not need a building permit, but height and location rules vary. Check with your local council before ordering, especially for front fences and corner blocks.']
+      ['Do I need a permit for a boundary fence?', 'Most residential boundary fences do not need a building permit, but height and location rules vary. Check with your local council before ordering, especially for front fences and corner blocks.'],
+      ['Is it Colorbond or Colourbond?', 'COLORBOND® steel is the BlueScope brand name. “Colourbond” is a common spelling people use in search and conversation, and it refers to the same steel fencing. We install Colorbond fencing and gates to the current colour range.'],
+      ['Do you install fencing for industrial or commercial properties?', 'Yes. We quote Colorbond boundary, dividing and yard fencing and matching gates for industrial and commercial sites across Perth. Access, gate widths and the way the yard is used are confirmed at the measure.']
     ]
   },
   {

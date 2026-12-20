@@ -54,7 +54,8 @@ module.exports = [
       ['Can you match the fence colour used by the estate?', 'In most cases, yes, subject to the current colour and profile range. Tell us the estate colour or guideline at the quote.'],
       ['Do you remove the old fence?', 'Yes, removal and disposal can be included in the quote. We confirm what is being removed before work starts.'],
       ['How long does a Southern River fence take?', 'A straightforward run is often a one-day job. Length, access, removal, slopes and gates can add time. The quote sets out the expected timeframe.'],
-      ['Do you charge for a quote in Southern River?', 'No. We measure on site and give you a written quote with the scope and inclusions. There is no charge and no obligation.']
+      ['Do you charge for a quote in Southern River?', 'No. We measure on site and give you a written quote with the scope and inclusions. There is no charge and no obligation.'],
+      ['Is it Colorbond or Colourbond?', 'COLORBOND® steel is the BlueScope brand name. “Colourbond” is a common spelling people use in search and conversation, and it refers to the same steel fencing. We install Colorbond fencing and gates to the current colour range.']
     ],
     nearby: ['gosnells', 'canning-vale', 'harrisdale']
   },
@@ -75,7 +76,7 @@ module.exports = [
 <p>Older Gosnells blocks often have longer boundaries and more garden to work around than newer estates. Removing an old timber or steel fence can also mean dealing with concrete footings, creepers and plants that have grown into the line. We quote removal and disposal as part of the job so there are no surprises.</p>
 <p>For a solid, low-maintenance boundary, Colorbond is usually the most practical replacement. See our <a href="/services/colorbond-fencing/">Colorbond fencing service</a>. If you want a lighter front fence, <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a> is a good fit.</p>
 
-<h2>Repairs and smaller jobs</h2>
+<h2>Fence repairs in Gosnells</h2>
 <p>Not every fence needs replacing. A gate that will not latch, a post that has moved or a section damaged by wind can often be repaired. We check whether the surrounding fence is sound enough to carry a repair, and match the existing profile where materials are available. See <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a>.</p>
 
 <h2>Front fences and busy roads</h2>
@@ -91,7 +92,8 @@ module.exports = [
       ['Can you repair a fence instead of replacing it?', 'Often, yes. If the posts and surrounding panels are sound, a section or gate can be repaired. We assess the fence on site and explain both options.'],
       ['Do you remove old concrete footings?', 'Removal and disposal can be included in the quote. We check what is in the ground before work starts so the scope is clear.'],
       ['Can you match an older Colorbond colour?', 'We try to match the existing colour and profile where materials are available. If an exact match is no longer made, we will explain the closest option.'],
-      ['Do I need a permit for a front fence?', 'Front fence rules vary by height, location and council. Check with the City of Gosnells before ordering, especially on a corner block.']
+      ['Do I need a permit for a front fence?', 'Front fence rules vary by height, location and council. Check with the City of Gosnells before ordering, especially on a corner block.'],
+      ['Do you do general fencing and repairs in Gosnells?', 'Yes. We install Colorbond boundary and front fences, aluminium slat fencing and gates, and we repair damaged panels, gates and leaning posts. If you are not sure whether the fence can be repaired, we assess it on site and explain both options.']
     ],
     nearby: ['southern-river', 'canning-vale', 'armadale']
   },
@@ -376,10 +378,10 @@ module.exports = [
     postcode: '6053',
     lga: 'City of Bayswater',
     image: 'assets/colorbond-fence-bayswater.jpg',
-    title: 'Colorbond Fencing Bayswater | Gates & Repairs',
-    description: 'Colorbond fencing and gates in Bayswater, including stepped fences on sloping blocks. See our Monument Trimdek project and get a free written quote.',
+    title: 'Colorbond Fencing Bayswater | Industrial, Gates & Repairs',
+    description: 'Colorbond fencing, industrial fencing, gates and repairs in Bayswater. Stepped fences on sloping blocks and free written quotes.',
     h1: 'Colorbond fencing in Bayswater',
-    lead: 'Colorbond fencing and gates for Bayswater’s older homes, sloping blocks and narrow side passages.',
+    lead: 'Colorbond fencing, gates and repairs for Bayswater’s older homes, sloping blocks, industrial sites and narrow side passages.',
     body: `
 <p>Bayswater has a lot of established housing, and the blocks often have a fall across the side passage or the rear boundary. That changes the fencing job: the fence has to meet the paving cleanly, step with the ground and still look straight from the house and the street.</p>
 
@@ -398,6 +400,10 @@ module.exports = [
 <h2>Approvals and front fences</h2>
 <p>Front fence height and setback rules are set by the City of Bayswater, and corner blocks can have extra sightline requirements. Check the current requirements before ordering. If the property is in an older streetscape or a heritage area, confirm any extra controls as well.</p>
 
+<h2>Industrial and commercial fencing in Bayswater</h2>
+<p>Bayswater has industrial and commercial premises alongside its residential streets. For these properties we quote Colorbond boundary and yard fencing, dividing fences and matching gates built around how the site is used. That usually means confirming clear widths for vehicles, planning where a sliding or double gate runs, and choosing posts, footings and hardware for heavier daily use.</p>
+<p>We check the fence line, gate openings, access and any services before quoting, and set out the scope in writing. See <a href="/services/colorbond-fencing/">Colorbond fencing</a> and <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
+
 <h2>Nearby suburbs</h2>
 <p>We also work in <a href="/areas/victoria-park/">Victoria Park</a>, <a href="/areas/balcatta/">Balcatta</a> and <a href="/areas/southern-river/">Southern River</a>. See all <a href="/areas/">service areas</a>.</p>
 `,
@@ -405,7 +411,8 @@ module.exports = [
       ['Do you build stepped Colorbond fences in Bayswater?', 'Yes. We set out the steps from the actual ground levels and use plinths where needed so the fence meets the paving cleanly.'],
       ['Can you match Monument Colorbond?', 'Yes, subject to current colour and profile availability. Monument is a popular dark charcoal and suits brick, render and grey roofs.'],
       ['Do you work in narrow side passages?', 'Yes. We plan the panel handling, post positions and gate swing around the access, and protect the paving where needed.'],
-      ['Do I need approval for a front fence?', 'Front fence rules vary by height, location and council. Check with the City of Bayswater before ordering, especially on a corner block.']
+      ['Do I need approval for a front fence?', 'Front fence rules vary by height, location and council. Check with the City of Bayswater before ordering, especially on a corner block.'],
+      ['Do you install industrial fencing in Bayswater?', 'Yes. We quote Colorbond boundary, dividing and yard fencing for industrial and commercial properties in Bayswater, along with matching gates and repairs. Access, gate widths and clearances are confirmed at the site measure.']
     ],
     nearby: ['victoria-park', 'balcatta', 'southern-river']
   },
@@ -595,5 +602,121 @@ module.exports = [
       ['Do I need approval for a front fence?', 'Front fence rules vary by height, location and council. Check with the City of Melville before ordering, especially on a corner block.']
     ],
     nearby: ['bull-creek', 'booragoon', 'canning-vale']
+  },
+  {
+    slug: 'karrinyup',
+    name: 'Karrinyup',
+    postcode: '6018',
+    lga: 'City of Stirling',
+    image: 'assets/project-3.jpg',
+    title: 'Colorbond Fencing Karrinyup | Gates & Repairs',
+    description: 'Colorbond fencing, gates and fence repairs in Karrinyup. Boundary replacements, narrow side access and coastal exposure handled. Free written quotes.',
+    h1: 'Colorbond fencing in Karrinyup',
+    lead: 'Colorbond boundary fencing, gates and repairs for Karrinyup’s established homes, renovated houses and newer infill.',
+    body: `
+<p>Karrinyup sits in the City of Stirling between the coast and the freeway, with a mix of older 1960s and 1970s houses, renovated family homes and newer infill around the shopping centre. Many of the original boundary fences are now due for replacement, and the tighter blocks make side access and the gate detail just as important as the fence itself.</p>
+
+<h2>Replacing an older Karrinyup fence</h2>
+<p>Original timber fences can be split and leaning, and older steel fences are often rusted at the base or held together with patches. Once several bays or posts are failing, a new Colorbond run is usually more economical than repairing the same fence every year. We check the fence line, footings, access and any sections worth keeping before quoting.</p>
+<p>Removal and disposal of the old fence can be included. See our <a href="/services/colorbond-fencing/">Colorbond fencing service</a> and <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a>.</p>
+
+<h2>Coastal exposure and sandy soil</h2>
+<p>Karrinyup is only a few kilometres from the coast, so fences get their share of salt air and afternoon wind. Colorbond’s coated finish holds up well, but the bottom edge, cut ends and fixings still need proper treatment and regular washing. The sandy Swan Coastal Plain soil also means posts rely on sound footings and compaction rather than the ground holding them snug. We confirm the ground conditions and fence height so the posts are sized for the exposure.</p>
+
+<h2>Side access and gates</h2>
+<p>A single side passage is common in Karrinyup, often alongside a shed, air-conditioner or paving. We measure the clear opening, plan how panels will be carried in and build the gate to suit the passage, with a lockable latch, keyed lock or keypad. A gate built to the measured opening and the right swing is easier to live with than a narrow standard gate. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
+
+<h2>Slat screens and front fences</h2>
+<p>For a front yard or courtyard, <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a> gives privacy without closing the house off from the street. Older homes can also take a low Colorbond front fence to define the boundary. Front fence height, setback and corner sightlines are set by the City of Stirling, so check the current requirements before ordering, especially on a corner block or near the town centre.</p>
+
+<h2>Nearby areas</h2>
+<p>We also work across Perth’s northern suburbs, including <a href="/areas/balcatta/">Balcatta</a> and <a href="/areas/bayswater/">Bayswater</a>. See all <a href="/areas/">service areas</a>.</p>
+`,
+    faqs: [
+      ['Do you install Colorbond fencing in Karrinyup?', 'Yes. We install Colorbond boundary, side and front fences in Karrinyup, including removal and disposal of the old fence where needed. We measure on site and give you a written quote.'],
+      ['How much does Colorbond fencing cost in Karrinyup?', 'As an indicative guide, Colorbond fencing starts from $90 per metre installed. Colorbond gates start from $1,250 and aluminium slat gates from $1,800. The site measure confirms the rate for your fence line, access and gate opening.'],
+      ['Is it Colorbond or Colourbond?', 'COLORBOND® steel is the BlueScope brand name. “Colourbond” is a common spelling people use in search and conversation, and it refers to the same steel fencing. We install Colorbond fencing and gates to the current colour range.'],
+      ['Can you match the existing fence colour in Karrinyup?', 'We try to match the existing colour and profile where materials are available. If an exact match is no longer made, we will explain the closest option before ordering.'],
+      ['Do I need approval for a front fence in Karrinyup?', 'Front fence rules vary by height, location and council. Check with the City of Stirling before ordering, especially on a corner block.']
+    ],
+    nearby: ['balcatta', 'bayswater']
+  },
+  {
+    slug: 'riverton',
+    name: 'Riverton',
+    postcode: '6148',
+    lga: 'City of Canning',
+    image: 'assets/gate.jpg',
+    title: 'Colorbond Fencing Riverton | Gates & Repairs',
+    description: 'Colorbond fencing, gates and fence repairs in Riverton. Boundary replacements, narrow side access and older fences handled. Free written quotes.',
+    h1: 'Colorbond fencing in Riverton',
+    lead: 'Colorbond boundary fencing, gates and repairs for Riverton’s established homes, riverside streets and newer infill.',
+    body: `
+<p>Riverton is an established City of Canning suburb beside the Canning River, with a mix of 1960s to 1980s houses, renovated family homes and newer infill. Many original fences are now rusted, leaning or patched, and the side passages on these blocks are often tight.</p>
+
+<h2>Replacing an older fence in Riverton</h2>
+<p>Long-standing timber and early Colorbond fences in Riverton often fail at the posts and the base first. If one section is damaged and the posts are sound, a repair can be worthwhile. Once several posts have moved or the sheeting has rusted through, a full Colorbond run is usually the better long-term spend. We inspect the fence line, footings and access, and quote removal and disposal with the new fence. See <a href="/services/colorbond-fencing/">Colorbond fencing</a> and <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a>.</p>
+
+<h2>River proximity, sandy soil and drainage</h2>
+<p>Parts of Riverton sit close to the Canning River and on sandy coastal-plain soil, so water can linger after winter rain. Posts still need proper concrete footings, and the fence line should not dam water against the house or a neighbour’s yard. Tell us at the measure if the ground is soft or low-lying so the footings, levels and any drainage are planned before installation.</p>
+
+<h2>Side access and gates</h2>
+<p>Riverton’s established blocks often have a narrow side passage beside the house, sometimes with paving, a shed or a carport along the line. We measure the clear opening and build the Colorbond gate to suit the swing and the way the passage is used, with a lockable latch, keyed lock or keypad where it helps. A gate that clears the paving and latches reliably matters more than the style of the panel. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
+
+<h2>Front fences and courtyards</h2>
+<p>A front fence can add privacy from the street without making the block feel closed in. Aluminium slat fencing works well for a lighter, modern front boundary, while a low Colorbond fence gives a more solid finish. Front fence height, setback and corner sightlines are controlled by the City of Canning, so check the current requirements before ordering. See <a href="/services/aluminium-slat-fencing/">aluminium slat fencing</a>.</p>
+
+<h2>Nearby areas</h2>
+<p>We also work in <a href="/areas/canning-vale/">Canning Vale</a>, <a href="/areas/leeming/">Leeming</a> and <a href="/areas/como/">Como</a>. See all <a href="/areas/">service areas</a>.</p>
+`,
+    faqs: [
+      ['Do you install Colorbond fencing in Riverton?', 'Yes. We install Colorbond boundary, side and front fences in Riverton, including removal and disposal of the old fence where needed. We measure on site and give you a written quote.'],
+      ['How much does Colorbond fencing cost in Riverton?', 'As an indicative guide, Colorbond fencing starts from $90 per metre installed. Colorbond gates start from $1,250 and aluminium slat gates from $1,800. The site measure confirms the rate for your fence line, access and gate opening.'],
+      ['Is it Colorbond or Colourbond?', 'COLORBOND® steel is the BlueScope brand name. “Colourbond” is a common spelling people use in search and conversation, and it refers to the same steel fencing. We install Colorbond fencing and gates to the current colour range.'],
+      ['Can you repair a fence instead of replacing it?', 'Often, yes. If the posts and surrounding panels are sound, a section or gate can be repaired. We assess the fence on site and explain both options.'],
+      ['Do I need approval for a front fence in Riverton?', 'Front fence rules vary by height, location and council. Check with the City of Canning before ordering, especially on a corner block.']
+    ],
+    nearby: ['canning-vale', 'leeming', 'como']
+  },
+  {
+    slug: 'jandabup',
+    name: 'Jandabup',
+    postcode: '6065',
+    lga: 'City of Wanneroo',
+    image: 'assets/project-4.jpg',
+    title: 'Fence Repairs Jandabup | Colorbond Fencing & Gates',
+    description: 'Fence repairs, Colorbond fencing and gates for Jandabup’s semi-rural blocks and larger properties. Storm damage, leaning posts and long runs quoted.',
+    h1: 'Fence repairs & Colorbond fencing in Jandabup',
+    lead: 'Fence repairs, boundary fencing and gates for Jandabup’s semi-rural blocks, acreage properties and longer runs.',
+    body: `
+<p>Jandabup is a lightly settled, semi-rural locality in the City of Wanneroo, about 28 kilometres north of Perth and close to the Jandabup Lake nature reserve. Blocks are larger and fences often run a long way, so repairs and replacement need to account for access, wind exposure, uneven ground and the job the fence has to do.</p>
+
+<h2>Fence repairs in Jandabup</h2>
+<p>On a larger block a fence takes more wind and covers more ground, and a single storm can loosen panels or lean a post. Not every section needs replacing: if the posts and rails are sound, damaged panels, gates and hardware can often be repaired and matched to the existing profile and colour where materials are available. When several bays have failed or the footings have moved, we will explain why a replacement run is likely to last longer. See <a href="/services/boundary-fencing-repairs/">boundary fencing and repairs</a>.</p>
+<p>Send photos of the damaged section and the access along with your enquiry so we can plan the repair before the site visit.</p>
+
+<h2>Colorbond boundary fencing on larger blocks</h2>
+<p>For a long boundary, Colorbond gives a solid, low-maintenance fence line without the upkeep of timber. We measure the full run, check the fence line and ground, and plan how panels, posts and concrete will reach the work area. Removal and disposal of the old fence can be included in the quote. See <a href="/services/colorbond-fencing/">Colorbond fencing</a>.</p>
+
+<h2>Gates and driveway access</h2>
+<p>Larger blocks often need a wide gate for vehicles or a second gate for yard and shed access. We build Colorbond side, double and sliding gates to the measured opening, with posts and hardware sized for the gate width and the way it is used. Confirm clear widths for cars, trailers or mowers at the quote. See <a href="/services/colorbond-gates/">Colorbond gates</a>.</p>
+
+<h2>Wind, sandy ground and long fence lines</h2>
+<p>Open ground in and around Jandabup gives wind a clear run at a fence, so posts, footings and bracing have to suit the height and exposure. Ground can also be sandy or hold water in low-lying pockets after winter rain. We check the ground conditions and discuss footing and drainage needs at the measure. A fence post should not be used as a retaining wall; if the ground level changes, retaining is quoted separately.</p>
+
+<h2>Boundaries and approvals</h2>
+<p>Before repairing or replacing a long boundary, confirm where the boundary sits; if the pegs are buried or missing, arrange a licensed surveyor. Front fence height and location rules are set by the City of Wanneroo, so check current requirements before ordering. We can point out what needs checking but do not provide surveying or legal advice.</p>
+
+<h2>Other areas we service</h2>
+<p>We work across Perth’s northern suburbs and the wider metro area, including <a href="/areas/karrinyup/">Karrinyup</a>, <a href="/areas/balcatta/">Balcatta</a> and <a href="/areas/bayswater/">Bayswater</a>. See all <a href="/areas/">service areas</a>.</p>
+`,
+    faqs: [
+      ['Do you do fence repairs in Jandabup?', 'Yes. We repair storm-damaged panels, leaning posts, damaged gates and failing sections on Jandabup fences. We assess whether the existing posts and rails can carry the repair, or whether a replacement run is the better option.'],
+      ['Can you fence a large or semi-rural block in Jandabup?', 'Yes. We quote long boundary runs, uneven ground and larger gates on site, including access, removal and any retaining separately.'],
+      ['How much does Colorbond fencing cost in Jandabup?', 'As an indicative guide, Colorbond fencing starts from $90 per metre installed and Colorbond gates start from $1,250. Long runs, access, ground conditions and wide gates affect the rate, so the site measure confirms your price.'],
+      ['Do you build wide or sliding gates for larger blocks?', 'Yes. We build swing and sliding gates in Colorbond to the measured opening. Tell us what needs to get through, such as cars, trailers or mowers, so the gate and posts are sized for it.'],
+      ['Do I need to confirm the boundary before work starts?', 'Yes. If the boundary pegs are missing or buried, arrange a licensed surveyor before the fence is set out. Do not rely on an old fence line alone.']
+    ],
+    nearby: ['karrinyup', 'balcatta', 'bayswater']
   }
 ];
