@@ -307,7 +307,7 @@ p {
 .primary-nav {
   display: flex;
   align-items: center;
-  gap: 1.7rem;
+  gap: clamp(0.9rem, 1.5vw, 1.7rem);
 }
 
 .primary-nav a:not(.btn) {
@@ -1161,27 +1161,9 @@ a.contact-line:hover {
   }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 1023px) {
   html {
-    scroll-padding-top: 70px;
-  }
-
-  .header-inner {
-    min-height: 66px;
-  }
-
-  .brand img {
-    width: 42px;
-    height: 42px;
-  }
-
-  .brand-text strong {
-    font-size: 1.3rem;
-  }
-
-  .brand-text span {
-    font-size: 0.58rem;
-    letter-spacing: 0.12em;
+    scroll-padding-top: 88px;
   }
 
   .nav-toggle {
@@ -1200,6 +1182,8 @@ a.contact-line:hover {
     background: var(--paper);
     border-bottom: 1px solid var(--line);
     box-shadow: 0 18px 30px rgba(23, 27, 30, 0.12);
+    max-height: calc(100vh - 70px);
+    overflow-y: auto;
     display: none;
   }
 
@@ -1226,6 +1210,30 @@ a.contact-line:hover {
 
   .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(3) {
     transform: translateY(-7px) rotate(-45deg);
+  }
+}
+
+@media (max-width: 760px) {
+  html {
+    scroll-padding-top: 70px;
+  }
+
+  .header-inner {
+    min-height: 66px;
+  }
+
+  .brand img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .brand-text strong {
+    font-size: 1.3rem;
+  }
+
+  .brand-text span {
+    font-size: 0.58rem;
+    letter-spacing: 0.12em;
   }
 
   .hero {
@@ -1372,6 +1380,21 @@ a.contact-line:hover {
 
 .page-hero .hero-actions {
   margin: 0;
+}
+
+.page-hero.page-hero--compact {
+  padding: clamp(1.6rem, 4vw, 2.6rem) 0 clamp(1.8rem, 4vw, 2.6rem);
+}
+
+.page-hero--compact h1 {
+  max-width: 28ch;
+  margin-bottom: 0.6rem;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+}
+
+.page-hero--compact .page-lead {
+  max-width: 680px;
+  margin-bottom: 0;
 }
 
 /* Review page */
@@ -1524,6 +1547,10 @@ a.contact-line:hover {
 
 .page-section {
   padding: clamp(3rem, 7vw, 5.5rem) 0;
+}
+
+.page-section.page-section--tight {
+  padding-top: clamp(1.6rem, 3.5vw, 2.5rem);
 }
 
 .content-layout {
@@ -2212,7 +2239,7 @@ a.contact-line:hover {
 }
 
 .calculator-result .eyebrow {
-  color: var(--accent);
+  color: var(--accent-bright);
 }
 
 .calculator-total {
@@ -2232,6 +2259,43 @@ a.contact-line:hover {
 
 .calculator-result .form-note {
   color: rgba(255, 255, 255, 0.55);
+}
+
+.calculator-result .form-note a {
+  color: var(--white);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.calculator-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.1rem 0 0.85rem;
+}
+
+.calculator-actions .btn {
+  margin-top: 0;
+}
+
+.prose .calculator-result .calculator-total {
+  color: var(--white);
+}
+
+.prose .calculator-result .calculator-breakdown {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.prose .calculator-result .calculator-breakdown li {
+  color: inherit;
+}
+
+.prose .calculator-result .calculator-actions .btn-accent {
+  color: var(--white);
+}
+
+.prose .calculator-result .calculator-actions .btn-ghost {
+  color: var(--white);
 }
 
 @media (max-width: 960px) {

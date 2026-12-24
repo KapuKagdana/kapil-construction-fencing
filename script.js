@@ -40,6 +40,8 @@
       track("call_click", { link_url: href, link_text: linkText });
     } else if (href.indexOf("https://wa.me/") === 0) {
       track("whatsapp_click", { link_url: href, link_text: linkText });
+    } else if (href.indexOf("mailto:") === 0) {
+      track("email_click", { link_url: href, link_text: linkText });
     }
   });
 

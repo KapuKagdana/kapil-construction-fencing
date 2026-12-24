@@ -38,9 +38,9 @@ function colourSwatchList(colours) {
   return `<ul class="colour-grid">\n${items}\n  </ul>`;
 }
 
-function colourRangeSection() {
+function colourRangeSection({ intro = '' } = {}) {
   return `<h2>Colorbond colour range</h2>
-<p>Colorbond colours are grouped into a standard range and an extended range. Colours can vary by profile and component, so confirm current availability at the measure and quote.</p>
+${intro ? `<p>${intro}</p>\n` : ''}<p>Colorbond colours are grouped into a standard range and an extended range. Colours can vary by profile and component, so confirm current availability at the measure and quote.</p>
 
 <h3>Standard colour range</h3>
 ${colourSwatchList(STANDARD_COLOURS)}

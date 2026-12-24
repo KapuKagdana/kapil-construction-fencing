@@ -12,13 +12,13 @@ const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://kapilconstruction.com.au';
 const PHONE = '0404 584 062';
 const TEL = '+61404584062';
-const EMAIL = 'k864057052@icloud.com';
+const EMAIL = 'k8684057052@icloud.com';
 const WHATSAPP = 'https://wa.me/61404584062';
 const GA4_ID = 'G-3ENWPW4HBF';
 const PLACE_ID = 'ChIJYzpO8W-XMioRBacY5JhlEwQ';
 const GOOGLE_REVIEW_URL = `https://search.google.com/local/writereview?placeid=${PLACE_ID}`;
 const GBP_URL = `https://www.google.com/maps/place/?q=place_id:${PLACE_ID}`;
-const TODAY = '2026-12-13';
+const TODAY = '2026-12-24';
 const AREA_NAMES = AREAS.map((area) => area.name);
 const AREA_SERVED = [...AREA_NAMES, 'Perth'];
 
@@ -437,6 +437,7 @@ const ARTICLES = [
     seoTitle: 'Colorbond vs Aluminium Fencing Perth',
     description: 'Compare Colorbond and aluminium fencing for Perth homes: privacy, strength, maintenance, cost and which material suits your block.',
     image: 'assets/double-gate.jpg',
+    imageAlt: 'Dark grey Colorbond double driveway gate and matching fence at a Perth home',
     labels: ['Fencing', 'Perth', 'Colorbond', 'Aluminium'],
     service: 'colorbond-fencing',
     date: '2026-12-09'
@@ -448,6 +449,7 @@ const ARTICLES = [
     seoTitle: 'Horizontal Slat Fencing for Perth Homes',
     description: 'Why horizontal slat fencing is popular in Perth, how slat width and spacing affect privacy and airflow, and how aluminium compares with timber.',
     image: 'assets/slat-gate.jpg',
+    imageAlt: 'Cream horizontal slat gate installed in a narrow side passage',
     labels: ['Slat Fencing', 'Privacy', 'Perth', 'Fencing'],
     service: 'aluminium-slat-fencing',
     date: '2026-12-09'
@@ -459,6 +461,7 @@ const ARTICLES = [
     seoTitle: 'Preparing Your Property for a New Fence',
     description: 'A simple checklist to prepare your property for a new fence: boundaries, access, underground services, pets, old fence removal and installation day.',
     image: 'assets/project-2.jpg',
+    imageAlt: 'Cream Colorbond fence enclosing the side yard of a new brick home',
     labels: ['Fencing', 'Home Improvement', 'Perth'],
     service: 'boundary-fencing-repairs',
     date: '2026-12-09'
@@ -638,7 +641,7 @@ ${articleMeta}  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="${imageUrl}">
   <meta name="twitter:image:alt" content="${esc(altText)}">
   <link rel="icon" href="/assets/logo.png" type="image/png">
-  <link rel="stylesheet" href="/styles.css?v=20261217">
+  <link rel="stylesheet" href="/styles.css?v=20261224">
   <script type="application/ld+json">${JSON.stringify(schema)}</script>
 </head>
 <body>
@@ -672,6 +675,7 @@ function header() {
         <a href="/blog/">Blog</a>
         <a href="/about/">About</a>
         <a href="/#contact">Contact</a>
+        <a href="/tools/fence-calculator/">Fence Cost Calculator</a>
         <a class="btn btn-small btn-accent" href="tel:${TEL}">${PHONE}</a>
       </nav>
     </div>
@@ -724,17 +728,17 @@ function breadcrumbs(items) {
   </nav>`;
 }
 
-function pageHero({ eyebrow, h1, lead, image, crumbs }) {
-  return `<section class="page-hero" style="--page-hero-image:url('/${webp(image)}'); --page-hero-image-mobile:url('/${imageVariant(image, 1200)}')">
+function pageHero({ eyebrow, h1, lead, image, crumbs, actions = true, compact = false }) {
+  return `<section class="page-hero${compact ? ' page-hero--compact' : ''}" style="--page-hero-image:url('/${webp(image)}'); --page-hero-image-mobile:url('/${imageVariant(image, 1200)}')">
       <div class="container">
         ${breadcrumbs(crumbs)}
         <p class="eyebrow">${esc(eyebrow)}</p>
         <h1>${esc(h1)}</h1>
-        <p class="page-lead">${esc(lead)}</p>
+        <p class="page-lead">${esc(lead)}</p>${actions ? `
         <div class="hero-actions">
           <a class="btn btn-accent" href="/#contact">Get a free quote</a>
           <a class="btn btn-ghost" href="tel:${TEL}">Call ${PHONE}</a>
-        </div>
+        </div>` : ''}
       </div>
     </section>`;
 }
@@ -1066,6 +1070,7 @@ function blogIndex() {
     description: 'Practical guides on Colorbond, aluminium slat fencing and gates, fence preparation and choosing the right fence for a Perth home.',
     urlPath: '/blog/',
     image: 'assets/slat-gate.jpg',
+    imageAlt: 'Cream horizontal slat gate installed in a narrow side passage',
     schema: schema(pageSchema)
   }) + pageHero({
     eyebrow: 'Fencing guides',
@@ -1254,13 +1259,15 @@ function calculatorPage() {
     ['How accurate is the fence cost calculator?', 'It gives a broad ballpark for planning only. The final price depends on the site measure, access, removal, ground conditions, gates and the exact specification.'],
     ['What is not included in the estimate?', 'Retaining walls, permits, engineering, asbestos removal and any repairs to services are not included. These are quoted separately when needed.'],
     ['Why is aluminium slat fencing more than Colorbond?', 'Slat fencing uses more individual components and takes longer to set out and assemble. It is usually chosen for the look and airflow rather than the lowest cost per metre.'],
-    ['Do you charge for a site measure?', 'No. We measure on site and give you a written quote with the scope and inclusions, with no obligation.']
+    ['Do you charge for a site measure?', 'No. We measure on site and give you a written quote with the scope and inclusions, with no obligation.'],
+    ['How much is Colorbond fencing per metre in Perth?', 'Standard Colorbond boundary fencing starts from $90 per metre installed, with a planning range of $90–$115 per metre depending on height, access, old fence removal and ground conditions. Colorbond gates start from $1,250. A site measure confirms the written quote.'],
+    ['Do neighbours pay half for a dividing fence in WA?', 'Not automatically. The Dividing Fences Act 1961 (WA) sets out how dividing fence costs can be shared, but a neighbour’s contribution depends on the existing fence, the proposed fence and whether it is a reasonable dividing fence. Use the calculator estimate as a starting point for the conversation, and get advice if you cannot agree.']
   ];
   const pageSchema = [
     {
       '@type': 'WebPage',
-      name: 'Colorbond fence cost calculator Perth',
-      description: 'A ballpark fencing cost calculator for Colorbond and aluminium slat fencing in Perth.',
+      name: 'Fence Cost Calculator Perth (2026)',
+      description: 'Estimate Colorbond and aluminium slat fencing costs in Perth with planning ranges including gates, removal and GST.',
       url: SITE + '/tools/fence-calculator/',
       inLanguage: 'en-AU',
       isPartOf: { '@id': SITE + '/#website' }
@@ -1268,23 +1275,27 @@ function calculatorPage() {
     breadcrumbSchema(crumbs),
     faqSchema(faqs)
   ];
+  const colourIntro = 'Choosing a fence colour as well as a budget? Read our <a href="/blog/colorbond-colour-guide-perth/">Colorbond colour guide</a> for help matching the fence to your roof, brick and paving.';
   return head({
-    title: 'Fence Cost Calculator Perth | Colorbond & Slat Prices',
-    description: 'Estimate Colorbond or aluminium slat fencing costs in Perth. Enter the length, gates and removal for a ballpark range, then book a free measure.',
+    title: 'Fence Cost Calculator Perth (2026) | Colorbond & Slat Prices',
+    description: 'Estimate your Perth fencing cost instantly. Calculate Colorbond and aluminium slat prices per metre including gates, removal and GST. Free written quotes.',
     urlPath: '/tools/fence-calculator/',
     image: 'assets/project-3.jpg',
+    imageAlt: 'Cream Colorbond fence around a newly built home in Perth',
     schema: schema(pageSchema)
   }) + pageHero({
     eyebrow: 'Planning tool',
-    h1: 'Colorbond fence cost calculator Perth',
-    lead: 'Get a ballpark range for Colorbond or aluminium slat fencing in Perth. Adjust the length, material and extras to see how the numbers move.',
+    h1: 'Fence Cost Calculator Perth: Instant Ballpark Pricing',
+    lead: 'Get an instant ballpark for Colorbond or aluminium slat fencing in Perth, including gates and old fence removal.',
     image: 'assets/project-3.jpg',
-    crumbs
+    crumbs,
+    actions: false,
+    compact: true
   }) + `
-    <section class="page-section">
+    <section class="page-section page-section--tight">
       <div class="container content-layout">
         <article class="prose">
-          <p class="note"><strong>This is a planning guide, not a quote.</strong> Fencing prices depend on the site measure, access, removal, ground conditions, gates and the exact specification. We confirm the real number on site.</p>
+          <p>Use our Perth fence cost calculator for an instant ballpark on Colorbond and aluminium slat fencing, including gates and removal. Rates reviewed December 2026 (includes GST) cover Southern River, Canning Vale, Gosnells, Harrisdale, Piara Waters, Armadale, Byford and nearby suburbs, confirmed by a free on-site measure.</p>
 
           <form class="calculator" id="fence-calculator">
             <div class="calculator-grid">
@@ -1311,25 +1322,51 @@ function calculatorPage() {
               </div>
             </div>
             <button class="btn btn-accent" type="submit">Estimate ballpark cost</button>
-            <p class="form-note">Indicative Perth pricing, reviewed December 2026. Includes GST. Excludes retaining, permits and engineering.</p>
+            <p class="form-note">Ballpark only, not a quote. Indicative Perth pricing reviewed December 2026, includes GST. Excludes retaining, permits, engineering and asbestos removal.</p>
           </form>
 
           <div class="calculator-result" id="calculator-result" role="status" aria-live="polite">
             <p class="eyebrow">Indicative range</p>
             <p class="calculator-total" id="calculator-total">$0 – $0</p>
             <ul class="calculator-breakdown" id="calculator-breakdown"></ul>
-            <p class="form-note">Every site is different. Book a free measure for a fixed written quote.</p>
-            <a class="btn btn-accent" href="/#contact">Get a fixed quote</a>
+            <div class="calculator-actions">
+              <a class="btn btn-accent" id="calc-whatsapp" href="${WHATSAPP}" target="_blank" rel="noopener">Send this estimate to Kapil</a>
+              <a class="btn btn-ghost" id="calc-email" href="mailto:${EMAIL}">Email this estimate</a>
+            </div>
+            <p class="form-note">Every site is different. <a href="/#contact">Book a free measure for a fixed written quote.</a></p>
           </div>
 
-          <h2>Colorbond fence cost per metre in Perth</h2>
-          <p>A standard Colorbond boundary fence starts from <strong>$90 per metre</strong>, depending on height, access, removal and ground conditions. Colorbond gates start from <strong>$1,250</strong> and aluminium slat gates from <strong>$1,800</strong>, depending on the opening and hardware. The calculator uses these figures as its starting point.</p>
+          <h2>Average fencing cost per metre in Perth (2026)</h2>
+          <p>These are the planning ranges used by the calculator for standard residential heights, supplied and installed, including GST:</p>
+          <table>
+            <thead>
+              <tr><th scope="col">Fence type</th><th scope="col">Typical height</th><th scope="col">Planning range (supply &amp; install)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Colorbond boundary fence</td><td>1.8 m</td><td><strong>$90 – $115/m</strong></td></tr>
+              <tr><td>Aluminium slat fence</td><td>1.5 m – 1.8 m</td><td><strong>$150 – $240/m</strong></td></tr>
+            </tbody>
+          </table>
+          <p>Colorbond gates start from <strong>$1,250</strong> and aluminium slat gates from <strong>$1,800</strong>, depending on the opening and hardware. Old fence removal is allowed at <strong>$20–$40 per metre</strong> in the calculator. For a fuller breakdown, read our <a href="/blog/colorbond-fencing-cost-perth/">Colorbond fencing cost guide</a>.</p>
+
+          <h2>What drives the final price of your Perth fence?</h2>
+          <ul>
+            <li><strong>Old fence removal and disposal.</strong> Removing rusted Colorbond, rotten timber or older sheeting adds labour and tip fees. The calculator allows $20–$40 per metre. Older fibre cement sheeting can contain asbestos, so if you suspect it, arrange a specialist assessment; asbestos removal is not included.</li>
+            <li><strong>Sloping blocks and retaining.</strong> Stepped or raked runs on sloping ground can need deeper footings, extra posts or a separate retaining wall, such as limestone or concrete sleepers. Retaining walls, engineering and permits are quoted separately.</li>
+            <li><strong>Custom gates and hardware.</strong> Standard side gates, double driveway gates, wider openings, lockable latches and keypads add to the total. The calculator uses a starting allowance of $1,250 for a Colorbond gate or $1,800 for an aluminium slat gate.</li>
+            <li><strong>Site access.</strong> Narrow side passages common in estates such as Canning Vale and Harrisdale mean materials are carried in by hand, which adds labour time. Tick “difficult access, slope or extra site work” to apply the calculator’s 10% planning allowance.</li>
+          </ul>
+
+          <h2>WA dividing fences and neighbour cost sharing</h2>
+          <p>The <strong>Dividing Fences Act 1961 (WA)</strong> sets out how dividing fence costs can be shared, but a neighbour does not automatically have to pay half. Contribution depends on the existing fence, the proposed fence and whether it is a reasonable dividing fence. Use the estimate above as a starting point for the conversation, then read our <a href="/blog/dividing-fence-neighbour-guide-wa/">dividing fence and neighbour guide for WA</a> before committing. It is general information, not legal advice.</p>
+
+          <p>Looking for local notes? See our suburb pages for <a href="/areas/southern-river/">Southern River fencing</a>, <a href="/areas/canning-vale/">Canning Vale fencing</a>, <a href="/areas/gosnells/">Gosnells fencing</a>, <a href="/areas/harrisdale/">Harrisdale fencing</a>, <a href="/areas/piara-waters/">Piara Waters fencing</a>, <a href="/areas/armadale/">Armadale fencing</a> and <a href="/areas/byford/">Byford fencing</a>.</p>
 
           <h2>What the fence price calculator includes</h2>
           <ul>
             <li>Supply and install of the selected fence type at a standard residential height.</li>
             <li>Concrete footings, posts, rails and panels or slats.</li>
-            <li>Gate allowance from $1,250 for Colorbond or $1,800 for aluminium slat, if selected.</li>
+            <li>Gate allowance of $1,250 for a Colorbond gate or $1,800 for an aluminium slat gate, if selected.</li>
             <li>Removal and disposal allowance, if selected.</li>
             <li>A planning allowance for difficult access or slope, if selected.</li>
           </ul>
@@ -1338,10 +1375,12 @@ function calculatorPage() {
           <p>Retaining walls, engineering, permits, asbestos removal, repairs to underground services, landscaping and painting are not included. These are priced separately when they apply.</p>
 
           <h2>How to use the range</h2>
-          <p>Use the range to compare materials and decide whether a project is worth pursuing, not to choose an installer on price alone. A cheap quote that leaves out removal, footings or gates is not comparable with a complete quote. Read <a href="/blog/colorbond-fencing-cost-perth/">what affects the cost of a Colorbond fence</a> for a fuller explanation.</p>
+          <p>Use the range to compare materials and decide whether a project is worth pursuing, not to choose an installer on price alone. A cheap quote that leaves out removal, footings or gates is not comparable with a complete quote. Read our <a href="/blog/colorbond-fencing-cost-perth/">Colorbond fencing cost guide</a> for a fuller explanation, and check <a href="/blog/fence-height-rules-wa/">WA fence height rules</a> if you are changing the fence height.</p>
+
+          ${colourRangeSection({ intro: colourIntro })}
           ${faqList(faqs)}
         </article>
-        ${sidebar({})}
+        ${sidebar({ currentService: 'colorbond-fencing' })}
       </div>
     </section>
     ${areaChips()}
@@ -1360,6 +1399,8 @@ function calculatorPage() {
         var result = document.getElementById('calculator-result');
         var total = document.getElementById('calculator-total');
         var breakdown = document.getElementById('calculator-breakdown');
+        var whatsappButton = document.getElementById('calc-whatsapp');
+        var emailButton = document.getElementById('calc-email');
         if (!form || !result || !total || !breakdown) return;
         var money = new Intl.NumberFormat('en-AU', { style: 'currency', currency: 'AUD', maximumFractionDigits: 0 });
         function round(value) { return Math.round(value / 50) * 50; }
@@ -1374,11 +1415,13 @@ function calculatorPage() {
           var gateRate = gateRates[material];
           var low = length * rate[0];
           var high = length * rate[1];
+          var materialLabel = material === 'aluminium' ? 'Aluminium slat fence' : 'Colorbond boundary fence';
+          var gateLabel = material === 'aluminium' ? 'aluminium slat' : 'Colorbond';
           var lines = [length + ' m of fencing at ' + money.format(rate[0]) + '–' + money.format(rate[1]) + ' per metre'];
           if (gates) {
             low += gates * gateRate;
             high += gates * gateRate;
-            lines.push(gates + ' ' + (material === 'aluminium' ? 'aluminium slat' : 'Colorbond') + ' gate' + (gates === 1 ? '' : 's') + ' from ' + money.format(gateRate) + ' each');
+            lines.push(gates + ' ' + gateLabel + ' gate' + (gates === 1 ? '' : 's') + ' from ' + money.format(gateRate) + ' each');
           }
           if (removal) {
             low += length * 20;
@@ -1390,8 +1433,29 @@ function calculatorPage() {
             high *= 1.1;
             lines.push('10% planning allowance for access, slope or extra site work');
           }
-          total.textContent = money.format(round(low)) + ' – ' + money.format(round(high));
+          var rangeText = money.format(round(low)) + ' – ' + money.format(round(high));
+          total.textContent = rangeText;
           breakdown.innerHTML = lines.map(function (line) { return '<li>' + line + '</li>'; }).join('');
+          var estimate = [
+            'Hi Kapil Construction and Fencing, I used the fence cost calculator and would like a free measure.',
+            '',
+            'Estimate: ' + rangeText,
+            'Fence: ' + materialLabel,
+            'Length: ' + length + ' m',
+            'Gates: ' + gates + (gates ? ' (' + gateLabel + ')' : ''),
+            'Old fence removal: ' + (removal ? 'Yes' : 'No'),
+            'Difficult access or slope: ' + (access ? 'Yes' : 'No'),
+            '',
+            'Name: ',
+            'Suburb: ',
+            'Preferred time: '
+          ].join('\\n');
+          if (whatsappButton) {
+            whatsappButton.href = 'https://wa.me/61404584062?text=' + encodeURIComponent(estimate);
+          }
+          if (emailButton) {
+            emailButton.href = 'mailto:${EMAIL}?subject=' + encodeURIComponent('Fence estimate from website: ' + rangeText) + '&body=' + encodeURIComponent(estimate);
+          }
           result.classList.add('is-visible');
         });
       })();
@@ -1513,7 +1577,7 @@ function privacyPage() {
           <p>The quote form on this website does not send data to a server we control. It opens WhatsApp with a prefilled message, and you decide whether to send it. WhatsApp's own privacy terms apply to that message.</p>
 
           <h2>Website analytics</h2>
-          <p>We use Google Analytics 4 to understand how visitors use the site. Analytics may collect information such as the pages viewed, approximate location, device and browser type, and interactions such as calls, WhatsApp link clicks or review link clicks. We use this to improve the site and measure which pages are useful.</p>
+          <p>We use Google Analytics 4 to understand how visitors use the site. Analytics may collect information such as the pages viewed, approximate location, device and browser type, and interactions such as calls, WhatsApp link clicks, email link clicks or review link clicks. We use this to improve the site and measure which pages are useful.</p>
           <p>Google's use of data is governed by Google's privacy policy. You can opt out of Google Analytics with the browser add-on Google provides, or by blocking analytics in your browser settings.</p>
 
           <h2>Cookies</h2>

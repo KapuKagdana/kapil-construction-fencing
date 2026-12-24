@@ -3,8 +3,8 @@
 **Live site:** https://kapilconstruction.com.au/
 
 Static website for Kapil Construction and Fencing (Southern River, Perth). It
-includes a homepage, five service pages, thirteen fencing guides, fifteen suburb
-pages, a fence cost calculator, an about page and a privacy policy.
+includes a homepage, five service pages, seventeen blog posts and guides, eighteen
+suburb pages, a fence cost calculator, an about page and a privacy policy.
 
 ## Pages
 
@@ -13,15 +13,15 @@ index.html                              Homepage
 services/index.html                     Services overview
 services/<service>/index.html           Five service pages
 blog/index.html                         Blog index
-blog/<article>/index.html               Thirteen fencing guides
+blog/<article>/index.html               Seventeen blog posts and guides
 areas/index.html                        Service-area overview
-areas/<suburb>/index.html               Fifteen suburb pages
-tools/fence-calculator/index.html       Interactive cost calculator
+areas/<suburb>/index.html               Eighteen suburb pages
+tools/fence-calculator/index.html       Interactive cost calculator and colour chart
 about/index.html                        About the business
 privacy/index.html                      Privacy policy
 404.html                                Custom not-found page
 feed.xml                                RSS feed for the guides
-sitemap.xml                             Search engine sitemap (40 URLs)
+sitemap.xml                             Search engine sitemap (47 URLs)
 robots.txt                              Crawler rules
 llms.txt                                Summary for AI search tools
 <indexnow-key>.txt                      IndexNow verification key
@@ -36,8 +36,9 @@ and rebuild; do not edit the generated HTML directly.
 
 - `tools/build.js` — page templates, service copy, calculator and sitemap
 - `tools/articles.js` — three original guide drafts
-- `tools/guides.js` — ten additional long-form guides
-- `tools/areas.js` — fifteen suburb pages
+- `tools/guides.js` — fourteen additional long-form guides
+- `tools/areas.js` — eighteen suburb pages
+- `tools/colours.js` — locked Colorbond colour data and swatch grid
 - `tools/images.js` — generates WebP versions of the project photos
 - `tools/check.js` — link, schema, canonical and sitemap checker
 
@@ -59,29 +60,29 @@ npm run check
 ```
 
 The checker verifies internal links, anchors, images, canonical URLs, unique
-page titles and descriptions, JSON-LD, the GTM snippet and sitemap entries.
+page titles and descriptions, JSON-LD and sitemap entries.
 
 ## Analytics
 
-Google Tag Manager container: `GTM-K4XN73K6`
+GA4 Measurement ID: `G-3ENWPW4HBF` (direct tag, no GTM container). The tag loads
+on first interaction or after a 6.5-second fallback.
 
-GA4 Measurement ID: `G-3ENWPW4HBF`
-
-The site pushes these events to the GTM data layer:
+The site sends these events to GA4:
 
 | Event | Trigger |
 |---|---|
 | `call_click` | Any `tel:` link click |
 | `whatsapp_click` | Any WhatsApp link click |
+| `email_click` | Any `mailto:` link click |
 | `quote_submit` | Quote form submitted |
+| `review_click` | Google review link clicked |
 
-Each event needs its own GTM **GA4 Event** tag with a matching **Custom Event**
-trigger. The GA4 Event Name must be exactly `call_click`, `whatsapp_click` or
-`quote_submit` — not the tag name. Mark the events as key events in GA4 once
-they are confirmed in Realtime.
+Mark the events as key events in GA4 once they are confirmed in Realtime.
 
-The quote form does not use a server. It opens WhatsApp with the details
-filled in. The privacy policy explains the analytics and enquiry handling.
+Neither the quote form nor the calculator uses a server. The quote form opens
+WhatsApp with the details filled in. The calculator estimate buttons open
+WhatsApp or email with the estimate prefilled; nothing is stored on the site.
+The privacy policy explains the analytics and enquiry handling.
 
 ## SEO setup
 
@@ -89,7 +90,7 @@ filled in. The privacy policy explains the analytics and enquiry handling.
 - One `h1` per page, descriptive titles and meta descriptions.
 - JSON-LD: `HomeAndConstructionBusiness`, `Service`, `FAQPage`,
   `BreadcrumbList`, `BlogPosting`, `AboutPage`, `WebPage` and `WebSite`.
-- 40 URLs in `sitemap.xml`; submit the sitemap in Google Search Console.
+- 47 URLs in `sitemap.xml`; submit the sitemap in Google Search Console.
 - `feed.xml` for RSS readers and syndication.
 - `llms.txt` for AI search and answer engines.
 - WebP project photos with JPG originals kept for social sharing.
@@ -157,7 +158,7 @@ everywhere. Do not publish the home address.
 - Service area: Southern River and across Perth. The home address is not
   published.
 - Phone: 0404 584 062
-- Email: k864057052@icloud.com
+- Email: k8684057052@icloud.com
 - Hours: Monday–Saturday, 6am–5pm; Sunday closed.
 - No licensing, ABN or review claims are made on the site. ABN is available on
   request.
