@@ -14,11 +14,12 @@ const PHONE = '0404 584 062';
 const TEL = '+61404584062';
 const EMAIL = 'k8684057052@icloud.com';
 const WHATSAPP = 'https://wa.me/61404584062';
+const FACEBOOK_URL = 'https://www.facebook.com/61575226607257/';
 const GA4_ID = 'G-3ENWPW4HBF';
 const PLACE_ID = 'ChIJYzpO8W-XMioRBacY5JhlEwQ';
 const GOOGLE_REVIEW_URL = `https://search.google.com/local/writereview?placeid=${PLACE_ID}`;
 const GBP_URL = `https://www.google.com/maps/place/?q=place_id:${PLACE_ID}`;
-const TODAY = '2026-12-24';
+const TODAY = '2026-12-26';
 const AREA_NAMES = AREAS.map((area) => area.name);
 const AREA_SERVED = [...AREA_NAMES, 'Perth'];
 
@@ -80,7 +81,7 @@ const BUSINESS = {
   url: SITE + '/',
   image: SITE + '/assets/double-gate.jpg',
   logo: SITE + '/assets/logo.png',
-  sameAs: [GBP_URL],
+  sameAs: [GBP_URL, FACEBOOK_URL],
   telephone: TEL,
   email: EMAIL,
   contactPoint: {
@@ -641,7 +642,7 @@ ${articleMeta}  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="${imageUrl}">
   <meta name="twitter:image:alt" content="${esc(altText)}">
   <link rel="icon" href="/assets/logo.png" type="image/png">
-  <link rel="stylesheet" href="/styles.css?v=20261224">
+  <link rel="stylesheet" href="/styles.css?v=20261226">
   <script type="application/ld+json">${JSON.stringify(schema)}</script>
 </head>
 <body>
@@ -692,16 +693,24 @@ function footer() {
           <span>Southern River, WA · Mon–Sat 6am–5pm</span>
         </div>
       </div>
-      <nav aria-label="Footer">
-        <a href="/services/">Services</a>
-        <a href="/areas/">Areas</a>
-        <a href="/blog/">Blog</a>
-        <a href="/tools/fence-calculator/">Fence calculator</a>
-        <a href="/about/">About</a>
-        <a href="/#contact">Contact</a>
-        <a href="/review/">Leave a review</a>
-        <a href="/privacy/">Privacy</a>
-      </nav>
+      <div class="footer-links">
+        <nav aria-label="Footer">
+          <a href="/services/">Services</a>
+          <a href="/areas/">Areas</a>
+          <a href="/blog/">Blog</a>
+          <a href="/tools/fence-calculator/">Fence calculator</a>
+          <a href="/about/">About</a>
+          <a href="/#contact">Contact</a>
+          <a href="/review/">Leave a review</a>
+          <a href="/privacy/">Privacy</a>
+        </nav>
+        <a class="facebook-btn" href="${FACEBOOK_URL}" target="_blank" rel="noopener" aria-label="Kapil Construction and Fencing on Facebook (opens in new tab)">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+            <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/>
+          </svg>
+          <span>Facebook</span>
+        </a>
+      </div>
       <p class="footer-copy">&copy; 2026 Kapil Construction and Fencing. All rights reserved.</p>
     </div>
   </footer>
@@ -1257,7 +1266,7 @@ function calculatorPage() {
   ];
   const faqs = [
     ['How accurate is the fence cost calculator?', 'It gives a broad ballpark for planning only. The final price depends on the site measure, access, removal, ground conditions, gates and the exact specification.'],
-    ['What is not included in the estimate?', 'Retaining walls, permits, engineering, asbestos removal and any repairs to services are not included. These are quoted separately when needed.'],
+    ['What is not included in the estimate?', 'Retaining walls, permits, engineering and any repairs to services are not included. Asbestos removal needs a suitably qualified specialist: the calculator only adds a planning allowance from $65 per metre, and the final cost is confirmed after assessment. Old Colorbond or timber removal is quoted on site.'],
     ['Why is aluminium slat fencing more than Colorbond?', 'Slat fencing uses more individual components and takes longer to set out and assemble. It is usually chosen for the look and airflow rather than the lowest cost per metre.'],
     ['Do you charge for a site measure?', 'No. We measure on site and give you a written quote with the scope and inclusions, with no obligation.'],
     ['How much is Colorbond fencing per metre in Perth?', 'Standard Colorbond boundary fencing starts from $90 per metre installed, with a planning range of $90–$115 per metre depending on height, access, old fence removal and ground conditions. Colorbond gates start from $1,250. A site measure confirms the written quote.'],
@@ -1267,7 +1276,7 @@ function calculatorPage() {
     {
       '@type': 'WebPage',
       name: 'Fence Cost Calculator Perth (2026)',
-      description: 'Estimate Colorbond and aluminium slat fencing costs in Perth with planning ranges including gates, removal and GST.',
+      description: 'Estimate Colorbond and aluminium slat fencing costs in Perth with planning ranges including gates, old fence removal options and GST.',
       url: SITE + '/tools/fence-calculator/',
       inLanguage: 'en-AU',
       isPartOf: { '@id': SITE + '/#website' }
@@ -1314,15 +1323,21 @@ function calculatorPage() {
                 <label for="calc-gates">Number of gates</label>
                 <input type="number" id="calc-gates" name="gates" min="0" max="10" step="1" value="0">
               </div>
-              <div class="field field-check">
-                <label><input type="checkbox" id="calc-removal" name="removal"> Remove and dispose of the old fence</label>
+              <div class="field">
+                <label for="calc-removal">Old fence removal</label>
+                <select id="calc-removal" name="removal">
+                  <option value="none">No old fence removal</option>
+                  <option value="hardie">Hardie / Super Six ($20–$30/m)</option>
+                  <option value="asbestos">Asbestos (from $65/m)</option>
+                  <option value="colorbond-timber">Old Colorbond/timber (quoted on site)</option>
+                </select>
               </div>
               <div class="field field-check">
                 <label><input type="checkbox" id="calc-access" name="access"> Difficult access, slope or extra site work</label>
               </div>
             </div>
             <button class="btn btn-accent" type="submit">Estimate ballpark cost</button>
-            <p class="form-note">Ballpark only, not a quote. Indicative Perth pricing reviewed December 2026, includes GST. Excludes retaining, permits, engineering and asbestos removal.</p>
+            <p class="form-note">Ballpark only, not a quote. Indicative Perth pricing reviewed December 2026, includes GST. Excludes retaining, permits and engineering. Asbestos removal requires specialist assessment; the $65/m starting allowance is a planning guide only. Old Colorbond or timber removal is quoted on site.</p>
           </form>
 
           <div class="calculator-result" id="calculator-result" role="status" aria-live="polite">
@@ -1330,7 +1345,7 @@ function calculatorPage() {
             <p class="calculator-total" id="calculator-total">$0 – $0</p>
             <ul class="calculator-breakdown" id="calculator-breakdown"></ul>
             <div class="calculator-actions">
-              <a class="btn btn-accent" id="calc-whatsapp" href="${WHATSAPP}" target="_blank" rel="noopener">Send this estimate to Kapil</a>
+              <a class="btn btn-accent" id="calc-whatsapp" href="${WHATSAPP}" target="_blank" rel="noopener">Get exact amount quote</a>
               <a class="btn btn-ghost" id="calc-email" href="mailto:${EMAIL}">Email this estimate</a>
             </div>
             <p class="form-note">Every site is different. <a href="/#contact">Book a free measure for a fixed written quote.</a></p>
@@ -1347,11 +1362,11 @@ function calculatorPage() {
               <tr><td>Aluminium slat fence</td><td>1.5 m – 1.8 m</td><td><strong>$150 – $240/m</strong></td></tr>
             </tbody>
           </table>
-          <p>Colorbond gates start from <strong>$1,250</strong> and aluminium slat gates from <strong>$1,800</strong>, depending on the opening and hardware. Old fence removal is allowed at <strong>$20–$40 per metre</strong> in the calculator. For a fuller breakdown, read our <a href="/blog/colorbond-fencing-cost-perth/">Colorbond fencing cost guide</a>.</p>
+          <p>Colorbond gates start from <strong>$1,250</strong> and aluminium slat gates from <strong>$1,800</strong>, depending on the opening and hardware. For old fence removal, the calculator allows <strong>$20–$30 per metre</strong> for Hardie or Super Six fencing and a planning allowance <strong>from $65 per metre</strong> for asbestos, which needs specialist assessment. Old Colorbond or timber removal is quoted after the site measure. For a fuller breakdown, read our <a href="/blog/colorbond-fencing-cost-perth/">Colorbond fencing cost guide</a>.</p>
 
           <h2>What drives the final price of your Perth fence?</h2>
           <ul>
-            <li><strong>Old fence removal and disposal.</strong> Removing rusted Colorbond, rotten timber or older sheeting adds labour and tip fees. The calculator allows $20–$40 per metre. Older fibre cement sheeting can contain asbestos, so if you suspect it, arrange a specialist assessment; asbestos removal is not included.</li>
+            <li><strong>Old fence removal and disposal.</strong> Hardie or Super Six fencing is allowed at $20–$30 per metre in the calculator. Asbestos fencing needs a suitably qualified specialist: the calculator adds a planning allowance from $65 per metre, with the final cost confirmed after assessment. Old Colorbond or timber fences are quoted on site because access, footing condition and disposal vary from job to job.</li>
             <li><strong>Sloping blocks and retaining.</strong> Stepped or raked runs on sloping ground can need deeper footings, extra posts or a separate retaining wall, such as limestone or concrete sleepers. Retaining walls, engineering and permits are quoted separately.</li>
             <li><strong>Custom gates and hardware.</strong> Standard side gates, double driveway gates, wider openings, lockable latches and keypads add to the total. The calculator uses a starting allowance of $1,250 for a Colorbond gate or $1,800 for an aluminium slat gate.</li>
             <li><strong>Site access.</strong> Narrow side passages common in estates such as Canning Vale and Harrisdale mean materials are carried in by hand, which adds labour time. Tick “difficult access, slope or extra site work” to apply the calculator’s 10% planning allowance.</li>
@@ -1367,12 +1382,13 @@ function calculatorPage() {
             <li>Supply and install of the selected fence type at a standard residential height.</li>
             <li>Concrete footings, posts, rails and panels or slats.</li>
             <li>Gate allowance of $1,250 for a Colorbond gate or $1,800 for an aluminium slat gate, if selected.</li>
-            <li>Removal and disposal allowance, if selected.</li>
+            <li>Old fence removal allowance: $20–$30/m for Hardie or Super Six, or a planning allowance from $65/m for asbestos (specialist assessment required).</li>
+            <li>Old Colorbond or timber removal quoted after the site measure, not included in the ballpark.</li>
             <li>A planning allowance for difficult access or slope, if selected.</li>
           </ul>
 
           <h2>What it does not include</h2>
-          <p>Retaining walls, engineering, permits, asbestos removal, repairs to underground services, landscaping and painting are not included. These are priced separately when they apply.</p>
+          <p>Retaining walls, engineering, permits, repairs to underground services, landscaping and painting are not included. Asbestos removal needs a suitably qualified specialist: the calculator’s from $65/m allowance is a planning guide only, and the final cost is confirmed after assessment. These are priced separately when they apply.</p>
 
           <h2>How to use the range</h2>
           <p>Use the range to compare materials and decide whether a project is worth pursuing, not to choose an installer on price alone. A cheap quote that leaves out removal, footings or gates is not comparable with a complete quote. Read our <a href="/blog/colorbond-fencing-cost-perth/">Colorbond fencing cost guide</a> for a fuller explanation, and check <a href="/blog/fence-height-rules-wa/">WA fence height rules</a> if you are changing the fence height.</p>
@@ -1395,6 +1411,12 @@ function calculatorPage() {
           colorbond: 1250,
           aluminium: 1800
         };
+        var removalLabels = {
+          none: 'No',
+          hardie: 'Hardie / Super Six fence ($20–$30/m)',
+          asbestos: 'Asbestos fence (from $65/m, specialist assessment required)',
+          'colorbond-timber': 'Old Colorbond or timber fence (quoted on site)'
+        };
         var form = document.getElementById('fence-calculator');
         var result = document.getElementById('calculator-result');
         var total = document.getElementById('calculator-total');
@@ -1409,7 +1431,7 @@ function calculatorPage() {
           var material = document.getElementById('calc-material').value;
           var length = Math.max(1, Number(document.getElementById('calc-length').value) || 0);
           var gates = Math.max(0, Math.min(10, Number(document.getElementById('calc-gates').value) || 0));
-          var removal = document.getElementById('calc-removal').checked;
+          var removal = document.getElementById('calc-removal').value;
           var access = document.getElementById('calc-access').checked;
           var rate = rates[material];
           var gateRate = gateRates[material];
@@ -1423,10 +1445,16 @@ function calculatorPage() {
             high += gates * gateRate;
             lines.push(gates + ' ' + gateLabel + ' gate' + (gates === 1 ? '' : 's') + ' from ' + money.format(gateRate) + ' each');
           }
-          if (removal) {
+          if (removal === 'hardie') {
             low += length * 20;
-            high += length * 40;
-            lines.push('Old fence removal at ' + money.format(20) + '–' + money.format(40) + ' per metre');
+            high += length * 30;
+            lines.push('Hardie / Super Six removal and disposal at ' + money.format(20) + '–' + money.format(30) + ' per metre');
+          } else if (removal === 'asbestos') {
+            low += length * 65;
+            high += length * 65;
+            lines.push('Asbestos removal planning allowance from ' + money.format(65) + ' per metre (specialist assessment required; final cost confirmed after assessment)');
+          } else if (removal === 'colorbond-timber') {
+            lines.push('Old Colorbond or timber removal: quoted on site (not included in this range)');
           }
           if (access) {
             low *= 1.1;
@@ -1443,7 +1471,7 @@ function calculatorPage() {
             'Fence: ' + materialLabel,
             'Length: ' + length + ' m',
             'Gates: ' + gates + (gates ? ' (' + gateLabel + ')' : ''),
-            'Old fence removal: ' + (removal ? 'Yes' : 'No'),
+            'Old fence removal: ' + (removalLabels[removal] || removalLabels.none),
             'Difficult access or slope: ' + (access ? 'Yes' : 'No'),
             '',
             'Name: ',
@@ -1767,6 +1795,7 @@ ${articles}
 - Phone: 0404 584 062
 - Email: ${EMAIL}
 - WhatsApp: https://wa.me/61404584062
+- Facebook: ${FACEBOOK_URL}
 - Website: ${SITE}/
 `;
 }
